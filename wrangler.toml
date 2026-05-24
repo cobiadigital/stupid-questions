@@ -1,0 +1,19 @@
+name = "research-publisher"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[[r2_buckets]]
+binding = "CONTENT"
+bucket_name = "research-publisher-content"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "research-publisher-db"
+database_id = "79053d9a-f81c-41b3-947f-fab66317087d"
+
+[vars]
+SITE_TITLE = "Ben Brenner Asks Stupid Questions"
+SITE_URL = "https://questions.brenner.social"
+PODCAST_AUTHOR = "Ben Brenner"
+PODCAST_EMAIL = "questions@brenner.social"
+BLUESKY_HANDLE = "@questions.brenner.social"
