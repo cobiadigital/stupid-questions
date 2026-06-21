@@ -6,6 +6,10 @@ export interface Env {
   PODCAST_AUTHOR: string;
   PODCAST_EMAIL: string;
   BLUESKY_HANDLE: string;
+  // atproto PDS/entryway base URL, e.g. https://bsky.social (optional override)
+  BLUESKY_SERVICE?: string;
+  // Bluesky app password (NOT your account password) — set via `wrangler secret put`
+  BLUESKY_PASSWORD?: string;
 }
 
 export interface Article {
@@ -30,6 +34,17 @@ export interface Article {
   thumbnail_url: string | null;
   feed: string;
   created_at: string;
+  // at:// URI of the Bluesky post once this article has been posted; null = not yet posted
+  bluesky_uri: string | null;
+}
+
+// Open Graph / Twitter card metadata for rendering a rich link preview
+// (this is what Bluesky reads to build the link card for a shared URL)
+export interface PageMeta {
+  description?: string;
+  image?: string;
+  url?: string;
+  type?: "website" | "article";
 }
 
 export interface Chapter {

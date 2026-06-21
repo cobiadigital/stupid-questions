@@ -48,6 +48,7 @@ export function articlePage(
   article: Article,
   renderedHtml: string,
   chapters: Chapter[],
+  discussUrl?: string,
 ): string {
   const categories = parseJsonArray(article.categories);
 
@@ -108,7 +109,7 @@ export function articlePage(
 
       <footer class="border-t border-gray-200 mt-12 pt-8 space-y-4">
         <div class="flex flex-wrap gap-4 text-sm">
-          <a href="https://bsky.app/profile/questions.brenner.social"
+          <a href="${discussUrl || "https://bsky.app/profile/questions.brenner.social"}"
             class="inline-flex items-center gap-1 text-blue-600 hover:text-blue-800 font-medium">
             Discuss on Bluesky &rarr;
           </a>

@@ -4,6 +4,7 @@ import { handleHome } from "./handlers/home";
 import { handleArticle } from "./handlers/article";
 import { handleCategory } from "./handlers/category";
 import { handleAudio, handleFeed, handleImage } from "./handlers/assets";
+import { publishNewArticles } from "./lib/publisher";
 
 const app = new Hono<{ Bindings: Env }>();
 
@@ -38,4 +39,14 @@ app.notFound((c) => {
   );
 });
 
-export default app;
+export default {
+  fetch: app.fetch,
+  // Cron Trigger: post any new articles to Bluesky. Schedule is set in wrangler.toml.
+  async scheduled(
+    _event: ScheduledController,
+    env: Env,
+    ctx: ExecutionContext,
+  ): Promise<void> {
+    ctx.waitUntil(publishNewArticles(env));
+  },
+};

@@ -5,7 +5,8 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "db:init": "wrangler d1 execute research-publisher-db --remote --file=schema/d1_init.sql",
-    "db:init:local": "wrangler d1 execute research-publisher-db --file=schema/d1_init.sql"
+    "db:init:local": "wrangler d1 execute research-publisher-db --file=schema/d1_init.sql",
+    "db:migrate:bluesky": "wrangler d1 execute research-publisher-db --remote --file=schema/0002_bluesky.sql"
   },
   "dependencies": {
     "hono": "^4.7.0",

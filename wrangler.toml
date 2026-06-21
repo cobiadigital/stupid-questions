@@ -2,6 +2,12 @@ name = "research-publisher"
 main = "src/index.ts"
 compatibility_date = "2025-01-01"
 
+# Cron Trigger: scans for new articles and posts them to Bluesky.
+# Runs every 30 minutes; the publisher only posts articles published in the
+# last couple of days that haven't been posted yet.
+[triggers]
+crons = ["*/30 * * * *"]
+
 [[r2_buckets]]
 binding = "CONTENT"
 bucket_name = "research-publisher-content"
@@ -17,3 +23,6 @@ SITE_URL = "https://questions.brenner.social"
 PODCAST_AUTHOR = "Ben Brenner"
 PODCAST_EMAIL = "questions@brenner.social"
 BLUESKY_HANDLE = "@questions.brenner.social"
+# BLUESKY_SERVICE is optional; defaults to https://bsky.social in code.
+# BLUESKY_PASSWORD is a SECRET — do not put it here. Set it with:
+#   wrangler secret put BLUESKY_PASSWORD

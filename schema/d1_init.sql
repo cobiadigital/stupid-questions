@@ -21,7 +21,8 @@ CREATE TABLE articles (
   thumbnail_prompt TEXT,
   thumbnail_url TEXT,
   feed          TEXT DEFAULT 'main',
-  created_at    TEXT DEFAULT (datetime('now'))
+  created_at    TEXT DEFAULT (datetime('now')),
+  bluesky_uri   TEXT                     -- at:// URI of the Bluesky post; NULL = not yet posted
 );
 
 CREATE TABLE chapters (
