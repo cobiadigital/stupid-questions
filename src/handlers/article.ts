@@ -3,6 +3,7 @@ import { Env, Article, Chapter } from "../lib/types";
 import { layout } from "../templates/layout";
 import { articlePage } from "../templates/article";
 import { renderMarkdown } from "../lib/markdown";
+import { articleUrl, articleImageUrl, blueskyPostWebUrl } from "../lib/url";
 
 export async function handleArticle(
   c: Context<{ Bindings: Env }>,
@@ -47,6 +48,19 @@ export async function handleArticle(
     .bind(slug)
     .all<Chapter>();
 
-  const content = articlePage(article, renderedHtml, chapters || []);
-  return c.html(layout(article.title, c.env.SITE_TITLE, content));
+  const content = articlePage(
+    article,
+    renderedHtml,
+    chapters || [],
+    blueskyPostWebUrl(c.env, article.bluesky_uri),
+  );
+  return c.html(
+    layout(article.title, c.env.SITE_TITLE, content, {
+      type: "article",
+      description:
+        article.description_short || article.subtitle || undefined,
+      url: articleUrl(c.env, article.id),
+      image: articleImageUrl(c.env, article),
+    }),
+  );
 }

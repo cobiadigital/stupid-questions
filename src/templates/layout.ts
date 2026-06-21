@@ -1,16 +1,37 @@
-import { escapeHtml } from "../lib/types";
+import { escapeHtml, PageMeta } from "../lib/types";
 
 export function layout(
   title: string,
   siteTitle: string,
   content: string,
+  meta: PageMeta = {},
 ): string {
+  const fullTitle = `${title} | ${siteTitle}`;
+  const description = meta.description || siteTitle;
+  const ogType = meta.type || "website";
+
+  // Open Graph / Twitter card tags. Bluesky (and other platforms) fetch these
+  // to build the rich link card shown when this URL is shared in a post.
+  const cardTags = `
+  <meta property="og:site_name" content="${escapeHtml(siteTitle)}">
+  <meta property="og:type" content="${ogType}">
+  <meta property="og:title" content="${escapeHtml(title)}">
+  <meta property="og:description" content="${escapeHtml(description)}">
+  ${meta.url ? `<meta property="og:url" content="${escapeHtml(meta.url)}">` : ""}
+  ${meta.image ? `<meta property="og:image" content="${escapeHtml(meta.image)}">` : ""}
+  <meta name="twitter:card" content="${meta.image ? "summary_large_image" : "summary"}">
+  <meta name="twitter:title" content="${escapeHtml(title)}">
+  <meta name="twitter:description" content="${escapeHtml(description)}">
+  ${meta.image ? `<meta name="twitter:image" content="${escapeHtml(meta.image)}">` : ""}`;
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeHtml(title)} | ${escapeHtml(siteTitle)}</title>
+  <title>${escapeHtml(fullTitle)}</title>
+  <meta name="description" content="${escapeHtml(description)}">
+  ${cardTags}
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="alternate" type="application/rss+xml" title="Podcast Feed" href="/feed.xml">
   <link rel="alternate" type="application/rss+xml" title="Overview Feed" href="/overview-feed.xml">
