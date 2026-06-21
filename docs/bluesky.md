@@ -26,21 +26,18 @@ entire archive. Only recent, not-yet-posted articles go out.
 1. **Create a Bluesky app password** (not your real password):
    Bluesky → Settings → App Passwords → Add. Copy the generated value.
 
-2. **Add the column to the production database:**
-   ```sh
-   npm run db:migrate:bluesky
-   ```
-   (Runs `schema/0002_bluesky.sql`. New databases get it from `d1_init.sql`.)
+2. **Store the app password as a Worker secret.** Either run
+   `wrangler secret put BLUESKY_PASSWORD`, or in the Cloudflare dashboard:
+   Worker → Settings → Variables and Secrets → add `BLUESKY_PASSWORD` as a
+   **Secret** (not a plain text variable).
 
-3. **Store the app password as a Worker secret:**
-   ```sh
-   wrangler secret put BLUESKY_PASSWORD
-   ```
+3. **Deploy** (`npm run deploy`, or merge if deploys run via Git integration).
+   This registers the Cron Trigger.
 
-4. **Deploy** (this also registers the Cron Trigger):
-   ```sh
-   npm run deploy
-   ```
+The `bluesky_uri` column is created automatically on the first cron run (see
+`ensureSchema` in `src/lib/publisher.ts`), so no manual migration is required.
+If you prefer to run it by hand anyway: `npm run db:migrate:bluesky` (or paste
+`schema/0002_bluesky.sql` into the D1 console in the dashboard).
 
 `BLUESKY_HANDLE` is already set in `wrangler.toml`. `BLUESKY_SERVICE` is
 optional and defaults to `https://bsky.social`.
