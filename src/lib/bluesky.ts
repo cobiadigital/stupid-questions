@@ -45,6 +45,45 @@ async function createSession(env: Env): Promise<Session> {
   return { accessJwt: data.accessJwt, did: data.did };
 }
 
+const IMAGE_MIME: Record<string, string> = {
+  png: "image/png",
+  jpg: "image/jpeg",
+  jpeg: "image/jpeg",
+  webp: "image/webp",
+};
+
+// Load the thumbnail's bytes. Our images live in the CONTENT R2 bucket and the
+// /images/* route is served by this very Worker, so fetching the site URL over
+// HTTP is a same-zone subrequest — Cloudflare blocks those, which is why cards
+// never got a thumbnail. Read straight from R2 for our own URLs; plain fetch
+// only for genuinely external ones.
+async function fetchImageBytes(
+  env: Env,
+  imageUrl: string,
+): Promise<{ bytes: ArrayBuffer; mime: string } | null> {
+  let path: string | null = null;
+  try {
+    path = new URL(imageUrl, env.SITE_URL).pathname;
+  } catch {
+    path = null;
+  }
+  if (path && path.startsWith("/images/")) {
+    const key = decodeURIComponent(path.replace(/^\/+/, ""));
+    const object = await env.CONTENT.get(key);
+    if (!object) return null;
+    const ext = key.split(".").pop()?.toLowerCase() || "";
+    const mime =
+      object.httpMetadata?.contentType || IMAGE_MIME[ext] || "image/jpeg";
+    return { bytes: await object.arrayBuffer(), mime };
+  }
+
+  const res = await fetch(imageUrl);
+  if (!res.ok) return null;
+  const mime = res.headers.get("content-type") || "image/jpeg";
+  if (!mime.startsWith("image/")) return null;
+  return { bytes: await res.arrayBuffer(), mime };
+}
+
 // Fetch an image and upload it as a blob so it can be used as the card thumbnail.
 // Returns null on any failure — a missing thumbnail should not block the post.
 async function uploadThumb(
@@ -54,11 +93,9 @@ async function uploadThumb(
 ): Promise<BlobRef | null> {
   if (!imageUrl) return null;
   try {
-    const img = await fetch(imageUrl);
-    if (!img.ok) return null;
-    const mime = img.headers.get("content-type") || "image/jpeg";
-    if (!mime.startsWith("image/")) return null;
-    const bytes = await img.arrayBuffer();
+    const img = await fetchImageBytes(env, imageUrl);
+    if (!img) return null;
+    const { bytes, mime } = img;
     // Bluesky rejects blobs larger than ~1MB for embeds.
     if (bytes.byteLength > 1_000_000) return null;
 
@@ -98,21 +135,23 @@ export async function postArticleToBluesky(
   const session = await createSession(env);
 
   const url = articleUrl(env, article.id);
-  const cardTitle = article.title;
-  const cardDescription =
-    article.description_short || article.subtitle || "";
 
   const thumb = await uploadThumb(env, session, articleImageUrl(env, article));
 
   const external: Record<string, unknown> = {
     uri: url,
-    title: truncate(cardTitle, 300),
-    description: truncate(cardDescription, 1000),
+    title: truncate(article.title, 300),
+    // Deliberately empty: the excerpt is the post text, so the card shows
+    // just image + title + domain and nothing repeats.
+    description: "",
   };
   if (thumb) external.thumb = thumb;
 
-  // Post text: the question/title. The link itself rides in the embed card.
-  const text = truncate(article.title, MAX_POST_TEXT);
+  // Post text: the hook/excerpt. Title, image, and link ride in the embed card.
+  const text = truncate(
+    article.description_short || article.subtitle || article.title,
+    MAX_POST_TEXT,
+  );
 
   const record = {
     $type: "app.bsky.feed.post",

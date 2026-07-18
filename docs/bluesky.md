@@ -1,9 +1,12 @@
 # Bluesky integration
 
 Each published article is automatically posted to Bluesky as an
-`app.bsky.feed.post` with a link-card back to the article. The card image,
-title, and description come from the Open Graph tags rendered on each article
-page.
+`app.bsky.feed.post` with a link-card back to the article. The post text is
+the article's hook (`description_short`, falling back to `subtitle`, then the
+title); the card shows the thumbnail image, the title, and the site domain —
+so nothing repeats between the two. The card thumbnail is read directly from
+the R2 bucket (a Worker can't HTTP-fetch its own `/images/*` route — that's a
+blocked same-zone subrequest) and must be under ~1MB or Bluesky rejects it.
 
 ## How it works
 
