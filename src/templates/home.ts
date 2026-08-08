@@ -17,33 +17,47 @@ const BLOG_POST_URL =
 
 // Site intro shown above the article list. Details drawn from the write-up at
 // BLOG_POST_URL, which explains how the pipeline works end to end.
-const intro = `<section class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-10">
-  <h1 class="text-3xl font-bold mb-4">Ben Brenner Asks Stupid Questions</h1>
-  <div class="text-gray-700 space-y-4 leading-relaxed">
+const intro = `<section class="bg-white rounded-lg shadow-sm border border-gray-200 p-5 md:p-6 mb-6 md:mb-10">
+  <h1 class="text-2xl md:text-3xl font-bold mb-3">Ben Brenner Asks Stupid Questions</h1>
+  <div class="text-gray-700 space-y-3 md:space-y-4 leading-relaxed">
     <p>
-      I get curious about something and ask a question about it &mdash; not the obvious question, but the
-      lateral ones around the subject. What are its origins? How does it fit inside the larger context?
-      A question about the filmmaker Mike White turned into the story of the &ldquo;Wesleyan Mafia.&rdquo;
-      A question about kolaches connected Czech immigrants, Lewis and Clark, and Cambodian-American
-      donut shop owners.
+      I ask a question I&rsquo;m curious about, hand it to Google Gemini Deep Research, and turn the
+      report that comes back into two things: an article you can read and a podcast episode you can
+      listen to. Every episode here exists both ways.
     </p>
-    <p>
-      Each question goes to Google Gemini Deep Research, which comes back with a long, heavily cited
-      report. Those reports are great on a screen and terrible in your ears, so every episode exists
-      twice: as the original research article you can read, and as a narrated podcast episode you can
-      listen to. The written version stays clean; the audio version is rewritten the way a person would
-      actually say it &mdash; data tables become spoken summaries, and sections get real pauses between
-      them &mdash; then narrated paragraph by paragraph by Gemini&rsquo;s text-to-speech model, stitched
-      together with Python, and published here on Cloudflare Workers and R2.
-    </p>
-    <p>
-      The full build &mdash; and why a chain of small, single-purpose tools beat one clever prompt &mdash;
-      is written up in
-      <a href="${BLOG_POST_URL}" class="text-blue-600 hover:underline">How I Turned Gemini Deep Research
-      Into a Podcast</a>.
-    </p>
+    <details id="intro-more" open class="space-y-3 md:space-y-4">
+      <summary class="md:hidden cursor-pointer text-blue-600 font-medium py-2">How this works</summary>
+      <p>
+        The questions are the lateral ones, not the obvious ones. What are its origins? How does it
+        fit inside the larger context? A question about the filmmaker Mike White turned into the story
+        of the &ldquo;Wesleyan Mafia.&rdquo; A question about kolaches connected Czech immigrants,
+        Lewis and Clark, and Cambodian-American donut shop owners.
+      </p>
+      <p>
+        Deep Research reports are great on a screen and terrible in your ears, so the written version
+        stays clean while the audio version gets rewritten the way a person would actually say it
+        &mdash; data tables become spoken summaries, sections get real pauses &mdash; then narrated
+        paragraph by paragraph by Gemini&rsquo;s text-to-speech model, stitched together with Python,
+        and published here on Cloudflare Workers and R2.
+      </p>
+      <p>
+        The full build &mdash; and why a chain of small, single-purpose tools beat one clever prompt
+        &mdash; is written up in
+        <a href="${BLOG_POST_URL}" class="text-blue-600 hover:underline">How I Turned Gemini Deep
+        Research Into a Podcast</a>.
+      </p>
+    </details>
   </div>
-</section>`;
+</section>
+<script>
+  // Progressive enhancement: the detail paragraphs render open so they are always
+  // present without JS and on desktop, where the summary is hidden by md:hidden.
+  // On a phone the intro is taller than the viewport, so collapse it behind the
+  // summary and let the reader get to the articles.
+  if (window.matchMedia("(max-width: 767px)").matches) {
+    document.getElementById("intro-more")?.removeAttribute("open");
+  }
+</script>`;
 
 export function homePage(articles: Article[]): string {
   if (articles.length === 0) {
@@ -101,7 +115,7 @@ export function homePage(articles: Article[]): string {
     .join("\n");
 
   return `${intro}
-    <h2 class="text-2xl font-bold mb-8">Recent Articles</h2>
+    <h2 class="text-xl md:text-2xl font-bold mb-4 md:mb-8">Recent Articles</h2>
     <div class="grid gap-6 md:grid-cols-2">
       ${cards}
     </div>`;

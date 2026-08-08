@@ -56,17 +56,17 @@ export function layout(
 <body class="bg-gray-50 text-gray-900 min-h-screen">
   <header class="bg-white border-b border-gray-200">
     <a href="/">
-      <img src="/images/ben-brenner-asks-stupid-questions-header.jpg" alt="${escapeHtml(siteTitle)}" class="w-full h-48 object-cover">
+      <img src="/images/ben-brenner-asks-stupid-questions-header.jpg" alt="${escapeHtml(siteTitle)}" class="w-full h-24 sm:h-36 md:h-48 object-cover">
     </a>
-    <nav class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="/" class="text-xl font-bold text-gray-900 hover:text-blue-600">${escapeHtml(siteTitle)}</a>
+    <nav class="max-w-5xl mx-auto px-4 py-3 md:py-4 flex items-center justify-between gap-3">
+      <a href="/" class="text-lg md:text-xl font-bold text-gray-900 hover:text-blue-600">${escapeHtml(siteTitle)}</a>
       <div class="flex gap-4 text-sm text-gray-600">
         <a href="/" class="hover:text-blue-600">Home</a>
         <a href="/feed.xml" class="hover:text-blue-600">RSS</a>
       </div>
     </nav>
   </header>
-  <main class="max-w-5xl mx-auto px-4 py-8">
+  <main class="max-w-5xl mx-auto px-4 py-6 md:py-8">
     ${content}
   </main>
   <footer class="border-t border-gray-200 mt-12">
