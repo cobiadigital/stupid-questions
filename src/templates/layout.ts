@@ -75,8 +75,6 @@ export function layout(
       <a href="/feed.xml" class="hover:text-blue-600">RSS Feed</a>
       &middot;
       <a href="https://bsky.app/profile/questions.brenner.social" class="hover:text-blue-600">Bluesky</a>
-      &middot;
-      <a href="https://try.elevenlabs.io/al2p2usj5fxp" class="hover:text-blue-600">Powered by ElevenLabs</a>
     </div>
   </footer>
 </body>
