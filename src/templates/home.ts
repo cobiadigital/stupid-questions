@@ -33,8 +33,8 @@ const intro = `<section class="bg-white rounded-lg shadow-sm border border-gray-
       twice: as the original research article you can read, and as a narrated podcast episode you can
       listen to. The written version stays clean; the audio version is rewritten the way a person would
       actually say it &mdash; data tables become spoken summaries, and sections get real pauses between
-      them &mdash; then narrated paragraph by paragraph by a text-to-speech model, stitched together with
-      Python, and published here on Cloudflare Workers and R2.
+      them &mdash; then narrated paragraph by paragraph by Gemini&rsquo;s text-to-speech model, stitched
+      together with Python, and published here on Cloudflare Workers and R2.
     </p>
     <p>
       The full build &mdash; and why a chain of small, single-purpose tools beat one clever prompt &mdash;
