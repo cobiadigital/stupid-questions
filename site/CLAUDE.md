@@ -41,7 +41,7 @@ only useful for confirming DOM order — check styling against a real deploy
 - `npm run dev` — local Worker via `wrangler dev`
 - `npm run deploy` — deploy to Cloudflare
 - `npx tsc --noEmit` — type check (no test suite in this repo)
-- `npm run db:init` / `db:init:local` — apply `schema/d1_init.sql`
+- `npm run db:init` / `db:init:local` — apply `../schema/d1_init.sql` (schema lives at the repo root, shared with the pipeline)
 
 ## Layout of the code
 

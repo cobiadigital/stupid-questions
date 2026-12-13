@@ -1,12 +1,15 @@
 {
   "name": "research-publisher",
+  "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "db:init": "wrangler d1 execute research-publisher-db --remote --file=schema/d1_init.sql",
-    "db:init:local": "wrangler d1 execute research-publisher-db --file=schema/d1_init.sql",
-    "db:migrate:bluesky": "wrangler d1 execute research-publisher-db --remote --file=schema/0002_bluesky.sql"
+    "db:init": "wrangler d1 execute research-publisher-db --remote --file=../schema/d1_init.sql",
+    "db:init:local": "wrangler d1 execute research-publisher-db --file=../schema/d1_init.sql",
+    "db:migrate:bluesky": "wrangler d1 execute research-publisher-db --remote --file=../schema/0002_bluesky.sql",
+    "db:migrate:0003": "wrangler d1 execute research-publisher-db --remote --file=../schema/0003_question_and_costs.sql",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "hono": "^4.7.0",

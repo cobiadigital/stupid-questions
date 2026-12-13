@@ -1,0 +1,21 @@
+# Paywalled papers Ben supplies are read during a run and never committed.
+*.pdf
+episodes/*/sources/
+
+# Render outputs live in R2, not git.
+episodes/*/audio/
+episodes/*/images/
+*.mp3
+*.wav
+
+# Secrets
+.env
+*.env
+.dev.vars
+
+# Tooling
+node_modules/
+.wrangler/
+__pycache__/
+*.pyc
+.venv/

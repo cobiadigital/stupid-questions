@@ -40,7 +40,7 @@ entire archive. Only recent, not-yet-posted articles go out.
 The `bluesky_uri` column is created automatically on the first cron run (see
 `ensureSchema` in `src/lib/publisher.ts`), so no manual migration is required.
 If you prefer to run it by hand anyway: `npm run db:migrate:bluesky` (or paste
-`schema/0002_bluesky.sql` into the D1 console in the dashboard).
+`schema/0002_bluesky.sql` (at the repo root) into the D1 console in the dashboard).
 
 `BLUESKY_HANDLE` is already set in `wrangler.toml`. `BLUESKY_SERVICE` is
 optional and defaults to `https://bsky.social`.
