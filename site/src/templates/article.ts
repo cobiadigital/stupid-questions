@@ -44,7 +44,7 @@ function renderChapters(chapters: Chapter[]): string {
   </div>`;
 }
 
-// Ben's question, shown as he asked it. Plain text with "- " list lines;
+// Ben's question (lightly copy-edited at packaging). Plain text with "- " list lines;
 // everything is escaped, nothing is rendered as HTML.
 export function renderQuestion(question: string | null | undefined): string {
   if (!question || !question.trim()) return "";
@@ -71,8 +71,10 @@ export function renderQuestion(question: string | null | undefined): string {
     }
   }
   flush();
-  return `<section class="mb-8 rounded-lg border-l-4 border-blue-600 bg-blue-50 px-4 py-4 text-base text-gray-800">
-      <h2 class="text-sm font-semibold uppercase tracking-wide text-blue-700 mb-2">Ben asked</h2>
+  // Quiet footnote under the article: the episode answers it, so it no
+  // longer needs to sit above the fold.
+  return `<section class="mt-10 border-t border-gray-200 pt-6 text-base text-gray-600">
+      <h2 class="text-sm font-semibold uppercase tracking-wide text-gray-500 mb-2">The question Ben asked</h2>
       <div class="space-y-3">${blocks.join("")}</div>
     </section>`;
 }
@@ -135,11 +137,12 @@ export function articlePage(
 
       ${audioPlayer}
       ${overviewSection}
-      ${renderQuestion(article.question)}
 
       <div class="prose max-w-none">
         ${renderedHtml}
       </div>
+
+      ${renderQuestion(article.question)}
 
       <footer class="border-t border-gray-200 mt-12 pt-8 space-y-4">
         <div class="flex flex-wrap gap-4 text-sm">

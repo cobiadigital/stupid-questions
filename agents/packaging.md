@@ -22,6 +22,7 @@ Inputs in `episodes/<slug>/`: `question.md`, `outline.md`, `script.md`,
   "categories": ["1–3 broad topics"],
   "tags": ["5–10 specific keywords"],
   "theme": "The one-sentence theme from outline.md.",
+  "question_display": "Ben's question from question.md, lightly copy-edited for the website.",
   "shape": "narrative | explainer",
   "research_date": "YYYY-MM-DD, when research finished",
   "read_time_minutes": 0,
@@ -45,6 +46,11 @@ Inputs in `episodes/<slug>/`: `question.md`, `outline.md`, `script.md`,
 }
 ```
 
+- `question_display`: Ben's words from `question.md`, copy-edited only:
+  fix typos, spelling, capitalization, punctuation and song or album titles
+  (in quotes). Keep his wording, voice, order and `- ` list lines. Don't
+  rephrase, add or drop anything. It is shown under the article; the raw
+  `question.md` stays as he wrote it.
 - `chapters` must match the `## Chapter N: <title>` headings in `script.md`,
   in order and word for word.
 - `read_time_minutes`: words in `article.md` ÷ 230, rounded.

@@ -146,7 +146,9 @@ def publish(d: Path, info: dict, feed: str, publish_date: str | None) -> str:
     print("publish: uploading to R2", flush=True)
     pub.upload(files, slug)
 
-    question = (d / "question.md").read_text(encoding="utf-8").strip()
+    # The copy-edited question from packaging; Ben's raw words as a fallback.
+    question = (meta.get("question_display") or "").strip() or \
+        (d / "question.md").read_text(encoding="utf-8").strip()
     date = publish_date or datetime.now(timezone.utc).strftime("%Y-%m-%d")
     row = pub.article_row(meta, question, date, feed, info["listen_minutes"], site_url)
     if not cover.exists():
