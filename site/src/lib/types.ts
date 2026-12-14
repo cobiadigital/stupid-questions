@@ -10,6 +10,8 @@ export interface Env {
   BLUESKY_SERVICE?: string;
   // Bluesky app password (NOT your account password) — set via `wrangler secret put`
   BLUESKY_PASSWORD?: string;
+  // Key for /admin/costs — set via `wrangler secret put ADMIN_KEY` or the dashboard
+  ADMIN_KEY?: string;
 }
 
 export interface Article {
@@ -36,6 +38,8 @@ export interface Article {
   created_at: string;
   // at:// URI of the Bluesky post once this article has been posted; null = not yet posted
   bluesky_uri: string | null;
+  // The question as Ben asked it (markdown-ish text); null for pre-agent episodes
+  question?: string | null;
 }
 
 // Open Graph / Twitter card metadata for rendering a rich link preview

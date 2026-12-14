@@ -1,12 +1,10 @@
 {
   "_comment": [
     "Fixed cover-art style, carried over from research-to-podcast's live image",
-    "stage (pipeline/stages/image_gen.py). The packaging agent fills in only",
-    "`subject`, `marginal_sketches` and `accent` in episode.json; everything",
-    "else here stays the same for every episode. The render step draws onto",
-    "base_image with gemini-3-pro-image."
+    "stage (pipeline/stages/image_gen.py), which sends this prompt as text only.",
+    "The packaging agent fills in only `subject`, `marginal_sketches` and",
+    "`accent` in episode.json; everything else stays the same for every episode."
   ],
-  "base_image": "empty_sketchbook_spread.jpg",
   "model": "gemini-3-pro-image",
   "style": "pen and ink sketch on cream sketchbook paper, raw, sketchy, minimalist, quick, rushed",
   "ink": "Scattered black ink splotches and bleed marks across both pages",

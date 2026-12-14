@@ -105,9 +105,10 @@ words a minute. Don't pad. A tight 22 minutes beats a baggy 35.
 
 ## article.md
 
-The same episode for reading. Start from the finished script and adapt it:
+The same episode for reading. The site already shows the title, subtitle and
+Ben's question above it, so start straight in. Adapt the finished script:
 
-- `# <working title>` then the question as a blockquote.
+- No `#` title and no copy of the question.
 - `##` headings for chapters, matching the script's chapter titles.
 - Inline links to sources where a reader would want them.
 - A `## Sources` list at the end built from `research/sources.md`: every

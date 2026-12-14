@@ -44,6 +44,39 @@ function renderChapters(chapters: Chapter[]): string {
   </div>`;
 }
 
+// Ben's question, shown as he asked it. Plain text with "- " list lines;
+// everything is escaped, nothing is rendered as HTML.
+export function renderQuestion(question: string | null | undefined): string {
+  if (!question || !question.trim()) return "";
+  const blocks: string[] = [];
+  let items: string[] = [];
+  const flush = () => {
+    if (items.length) {
+      blocks.push(`<ul class="list-disc pl-5 space-y-1">${items.join("")}</ul>`);
+      items = [];
+    }
+  };
+  for (const raw of question.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line) {
+      flush();
+      continue;
+    }
+    const bullet = line.match(/^[-*]\s+(.*)$/);
+    if (bullet) {
+      items.push(`<li>${escapeHtml(bullet[1])}</li>`);
+    } else {
+      flush();
+      blocks.push(`<p>${escapeHtml(line)}</p>`);
+    }
+  }
+  flush();
+  return `<section class="mb-8 rounded-lg border-l-4 border-blue-600 bg-blue-50 px-4 py-4 text-base text-gray-800">
+      <h2 class="text-sm font-semibold uppercase tracking-wide text-blue-700 mb-2">Ben asked</h2>
+      <div class="space-y-3">${blocks.join("")}</div>
+    </section>`;
+}
+
 export function articlePage(
   article: Article,
   renderedHtml: string,
@@ -102,6 +135,7 @@ export function articlePage(
 
       ${audioPlayer}
       ${overviewSection}
+      ${renderQuestion(article.question)}
 
       <div class="prose max-w-none">
         ${renderedHtml}

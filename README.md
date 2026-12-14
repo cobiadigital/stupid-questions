@@ -26,6 +26,10 @@ schema/      D1 schema and migrations, shared by the site and the publish step
 3. A GitHub Action renders audio, uploads to R2, writes D1 and reports cost.
 4. The Worker serves it, and its cron posts to Bluesky.
 
+## Rendering
+
+See `docs/render-setup.md` for the render-and-publish Action and its secrets.
+
 ## Deploys
 
 The Worker deploys through **Workers Builds** connected to this repo:

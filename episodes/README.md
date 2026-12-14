@@ -18,6 +18,7 @@ episodes/<slug>/
   episode.json    Metadata: title, short name, descriptions, tags, categories,
                   theme, research date, chapters, lexicon additions, image prompt
   costs.json      Usage and dollars per stage per run (pipeline/costs.py)
+  render.json     Written by the render Action: duration, chapter markers
 ```
 
 `python -m pipeline.episode new|status|check` scaffolds a folder, shows which

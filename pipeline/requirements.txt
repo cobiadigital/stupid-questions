@@ -1,0 +1,6 @@
+# Render and publish only. pipeline/costs.py and pipeline/episode.py use the
+# standard library and need none of these.
+httpx>=0.27
+boto3>=1.34
+google-genai>=1.0,<4
+Pillow>=10.0
