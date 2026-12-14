@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "_comment": [
+    "Project-wide pronunciation lexicon. Hand-curated and durable: this is where",
+    "a correction goes to become permanent across every future episode.",
+    "",
+    "Each entry in `terms`:",
+    "  term          (required) literal text to match, whole-word, case-insensitive.",
+    "                May be a multi-word phrase and may contain punctuation, e.g.",
+    "                \"Kiss All the Time. Disco, Occasionally\".",
+    "  say           (required unless skip) what to send to the TTS engine instead.",
+    "  skip          true = never substitute this term. Use in an episode's",
+    "                overrides to switch off a global entry for one episode.",
+    "  note          why this entry exists. Free text, for humans.",
+    "  exclude_near  words that, if they appear within a few words of the match,",
+    "                suppress the substitution. Only for genuine homographs where",
+    "                the two readings are different words. Use sparingly: it makes",
+    "                pronunciation context-dependent, which is what we otherwise",
+    "                work hard to avoid.",
+    "",
+    "Casing: if `say` contains any uppercase letter it is treated as deliberate",
+    "phonetic casing (\"shah-DAY\") and used verbatim. If `say` is all lowercase",
+    "(\"base\") it inherits the capitalization of the text it replaces.",
+    "",
+    "Precedence when the same term appears in more than one place:",
+    "  episode overrides  >  this file  >  model proposals"
+  ],
+  "terms": [
+    {
+      "term": "bass",
+      "say": "base",
+      "note": "The musical instrument and the frequency range. TTS engines default to the fish.",
+      "exclude_near": [
+        "fish",
+        "fishing",
+        "fisherman",
+        "sea",
+        "striped",
+        "largemouth",
+        "smallmouth",
+        "trout",
+        "angler",
+        "caught"
+      ]
+    }
+  ]
+}

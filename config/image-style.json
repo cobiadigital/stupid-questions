@@ -1,0 +1,123 @@
+{
+  "base_image": "empty_sketchbook_spread.jpg",
+  "spread": {
+    "width": 1.0,
+    "height": 1.0,
+    "gutter": 0.50
+  },
+  "style": {
+    "text": "none — absolutely no words, labels, titles, annotations or lettering of any kind anywhere on the page. Pure illustration only.",
+    "medium": "pen and ink with watercolor wash",
+    "ink_color": "#2C1810",
+    "accent_color": "#1B2A4A",
+    "accent_name": "indigo",
+    "paper": "aged cream",
+    "aesthetic": "naturalist expedition field journal, Darwin Beagle notebooks"
+  },
+  "elements": [
+    {
+      "id": "hero",
+      "section": "The Architecture of Power: Machiavelli, The Prince, and the Subversion of the Medieval Order",
+      "subject": "Machiavelli half-portrait half-anatomical diagram, face divided vertically, left side naturalist portrait, right side cross-section showing gears and mechanisms inside the skull",
+      "position": { "x": 0.20, "y": 0.15, "w": 0.28, "h": 0.50 },
+      "render": "pen_ink_primary",
+      "wash": true,
+      "wash_position": { "x": 0.15, "y": 0.35, "w": 0.20, "h": 0.20 },
+      "annotation": "arrow pointing to mechanical interior"
+    },
+    {
+      "id": "geopolitical",
+      "section": "The Geopolitical Crucible: Fragmentation and Foreign Domination",
+      "subject": "fragment of Italian peninsula map, borders drawn as cracked fracture lines, foreign armies indicated by small marching figures at edges",
+      "position": { "x": 0.55, "y": 0.08, "w": 0.30, "h": 0.28 },
+      "render": "pen_ink_secondary",
+      "wash": false,
+      "annotation": "arrows indicating invasion routes from north and south"
+    },
+    {
+      "id": "medieval",
+      "section": "Rupturing the Medieval Paradigm: The Rejection of Natural Law",
+      "subject": "Gothic cathedral archway with a single diagonal crack running through its keystone, light breaking through the fracture",
+      "position": { "x": 0.06, "y": 0.62, "w": 0.16, "h": 0.28 },
+      "render": "pen_ink_secondary",
+      "wash": false,
+      "annotation": "small arrow pointing to crack"
+    },
+    {
+      "id": "lucretian",
+      "section": "The Lucretian Turn: Atomism, Materialism, and the Atheist Critique",
+      "subject": "scattered falling particles and atoms in the void, Epicurean diagram style, small spheres with motion trails falling at varying angles",
+      "position": { "x": 0.06, "y": 0.06, "w": 0.12, "h": 0.20 },
+      "render": "pen_ink_tertiary",
+      "wash": false,
+      "annotation": "none"
+    },
+    {
+      "id": "deception",
+      "section": "The Politics of Deception: Subversion and the Republican Trap",
+      "subject": "Venetian mask, front-facing, one side detailed and finished, other side unfinished sketch revealing blank face beneath",
+      "position": { "x": 0.72, "y": 0.62, "w": 0.14, "h": 0.18 },
+      "render": "pen_ink_secondary",
+      "wash": false,
+      "annotation": "none"
+    },
+    {
+      "id": "gramsci",
+      "section": "Gramsci, the Modern Prince, and the Standardization of the Masses",
+      "subject": "small crowd of identical simplified figures in procession, viewed from slight elevation, geometric and repetitive",
+      "position": { "x": 0.53, "y": 0.42, "w": 0.26, "h": 0.14 },
+      "render": "pen_ink_tertiary",
+      "wash": false,
+      "annotation": "bracket indicating the mass, arrow pointing forward"
+    },
+    {
+      "id": "realism",
+      "section": "The Genesis of Political Realism and the Architecture of the Secular State",
+      "subject": "chess rook piece, side elevation, rendered with architectural cross-section detail showing internal structure",
+      "position": { "x": 0.30, "y": 0.72, "w": 0.10, "h": 0.16 },
+      "render": "pen_ink_secondary",
+      "wash": false,
+      "annotation": "none"
+    },
+    {
+      "id": "fox",
+      "section": "The Enduring Implications of the Machiavellian Paradigm",
+      "subject": "fox walking, mid-stride, glancing backward over its shoulder toward the viewer",
+      "position": { "x": 0.55, "y": 0.72, "w": 0.18, "h": 0.14 },
+      "render": "pen_ink_secondary",
+      "wash": false,
+      "annotation": "none"
+    },
+    {
+      "id": "lion",
+      "section": "supporting symbol: the prince must be lion and fox",
+      "subject": "lion head, front-facing, mane detailed with fine cross-hatching",
+      "position": { "x": 0.38, "y": 0.60, "w": 0.12, "h": 0.14 },
+      "render": "pen_ink_secondary",
+      "wash": false,
+      "annotation": "none"
+    }
+  ],
+  "render_order": [
+    "lucretian",
+    "geopolitical", 
+    "medieval",
+    "hero",
+    "gramsci",
+    "realism",
+    "lion",
+    "fox",
+    "deception"
+  ],
+  "crop_map": {
+    "header_image": { "x": 0.0, "y": 0.0, "w": 1.0, "h": 1.0 },
+    "section_architecture": { "x": 0.10, "y": 0.10, "w": 0.45, "h": 0.55 },
+    "section_geopolitical": { "x": 0.50, "y": 0.05, "w": 0.45, "h": 0.38 },
+    "section_medieval": { "x": 0.05, "y": 0.55, "w": 0.25, "h": 0.40 },
+    "section_lucretian": { "x": 0.05, "y": 0.05, "w": 0.20, "h": 0.28 },
+    "section_deception": { "x": 0.62, "y": 0.55, "w": 0.33, "h": 0.40 },
+    "section_gramsci": { "x": 0.50, "y": 0.35, "w": 0.45, "h": 0.25 },
+    "section_realism": { "x": 0.22, "y": 0.62, "w": 0.25, "h": 0.33 },
+    "section_enduring": { "x": 0.50, "y": 0.60, "w": 0.45, "h": 0.35 }
+  }
+}
