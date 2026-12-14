@@ -85,8 +85,15 @@ python -m pipeline.costs check <slug>
 
 Both must pass. Commit the episode folder on a branch named
 `episode/<slug>` and open a PR titled with the slug only (the title must not
-give the angle away). The render-and-publish Action takes it from there
-(phase 3). When it reports back, post the final note in the thread:
+give the angle away). After it merges, start the **Render and publish
+episode** Action for the slug with publish on (see `docs/render-setup.md`):
+
+```
+gh api -X POST repos/cobiadigital/stupid-questions/actions/workflows/render.yml/dispatches \
+  -f ref=main -f 'inputs[slug]=<slug>' -f 'inputs[publish]=true' -f 'inputs[feed]=main'
+```
+
+When the run finishes, post the final note in the thread:
 
 > Published: <play link>. <output of `python -m pipeline.costs summary <slug>`>
 
