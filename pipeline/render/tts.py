@@ -6,13 +6,19 @@ from __future__ import annotations
 
 import base64
 import hashlib
+import json
 import os
 import re
 import tempfile
 import time
 from pathlib import Path
 
+from pipeline.costs import REPO_ROOT
 from pipeline.render import audio
+
+# The narrator voice is not a secret, so it lives in the repo where it can be
+# changed with a commit. The ELEVENLABS_VOICE_ID env var is only a fallback.
+VOICE_PATH = REPO_ROOT / "config" / "voice.json"
 
 API_BASE = "https://api.elevenlabs.io/v1/text-to-speech"
 MODEL_ID = "eleven_multilingual_v2"
@@ -57,11 +63,21 @@ def chunk_text(text: str, max_chars: int = MAX_CHARS) -> list[str]:
     return chunks
 
 
+def voice_id(path: Path = VOICE_PATH) -> str:
+    """config/voice.json's elevenlabs_voice_id, else the ELEVENLABS_VOICE_ID env var."""
+    try:
+        configured = json.loads(path.read_text()).get("elevenlabs_voice_id", "").strip()
+    except FileNotFoundError:
+        configured = ""
+    return configured or os.environ.get("ELEVENLABS_VOICE_ID", "").strip()
+
+
 def _config() -> tuple[str, str]:
     key = os.environ.get("ELEVENLABS_API_KEY", "")
-    voice = os.environ.get("ELEVENLABS_VOICE_ID", "")
+    voice = voice_id()
     if not key or not voice:
-        raise RuntimeError("ELEVENLABS_API_KEY and ELEVENLABS_VOICE_ID must be set")
+        raise RuntimeError("ELEVENLABS_API_KEY must be set, and a voice id in "
+                           "config/voice.json (or ELEVENLABS_VOICE_ID)")
     return key, voice
 
 

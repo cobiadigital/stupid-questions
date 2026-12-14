@@ -1,0 +1,4 @@
+{
+  "elevenlabs_voice_id": "R3QJYqqioGZ3Zw1ia9En",
+  "note": "The show's ElevenLabs narrator voice (ElevenLabs > Voices > the voice > Copy voice ID). Empty means use the ELEVENLABS_VOICE_ID secret."
+}

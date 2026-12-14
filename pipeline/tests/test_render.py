@@ -73,6 +73,19 @@ class ChunkTests(unittest.TestCase):
             self.assertEqual(tts.synthesize_cached("hello!", out, synth), 6)
         self.assertEqual(calls, ["hello", "hello!"])
 
+    def test_voice_id_prefers_config_over_env(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "voice.json"
+            with mock.patch.dict("os.environ", {"ELEVENLABS_VOICE_ID": "from-env"}):
+                self.assertEqual(tts.voice_id(path), "from-env")  # no file
+                path.write_text('{"elevenlabs_voice_id": ""}')
+                self.assertEqual(tts.voice_id(path), "from-env")  # empty
+                path.write_text('{"elevenlabs_voice_id": " abc123 "}')
+                self.assertEqual(tts.voice_id(path), "abc123")
+
+    def test_repo_voice_config_is_valid_json(self):
+        self.assertIsInstance(tts.voice_id(), str)
+
 
 class ImagePromptTests(unittest.TestCase):
     def test_prompt_uses_fixed_style_and_episode_subject(self):
