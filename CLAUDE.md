@@ -19,6 +19,7 @@ layout and `site/CLAUDE.md` for the Worker's own rules (mobile-first design,
 - **Never commit PDFs** or anything under `episodes/*/sources/`.
 - **Never show Ben the angle, outline, script or audio before publish.**
   Research findings and digests are fine to share.
+- **Episodes** are produced by following `agents/runbook.md`.
 - **Every stage logs cost** with `python -m pipeline.costs` (see
   `agents/README.md`). Exit code 3 means over the ceiling: stop and ask.
 

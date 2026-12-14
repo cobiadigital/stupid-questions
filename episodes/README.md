@@ -12,11 +12,16 @@ episodes/<slug>/
   outline.md      Story editor: angles considered, the chosen one, the
                   one-sentence theme, and the arc mapped to chapters
   article.md      The written article (markdown, published to R2)
-  script.md       The spoken script: intro, chapters, outro
+  script.md       The spoken script: ## Intro, ## Chapter N: <title>, ## Outro
+                  (source ids kept in <!-- S1 S2 --> comments, never spoken)
+  factcheck.md    Fact-checker's findings, ending VERDICT: PASS or REVISE
   episode.json    Metadata: title, short name, descriptions, tags, categories,
                   theme, research date, chapters, lexicon additions, image prompt
   costs.json      Usage and dollars per stage per run (pipeline/costs.py)
 ```
+
+`python -m pipeline.episode new|status|check` scaffolds a folder, shows which
+stages are done, and checks that an episode is ready to render.
 
 Not committed (see the root `.gitignore`): `sources/` for PDFs Ben uploads,
 and rendered `audio/` and `images/`, which go to R2.
