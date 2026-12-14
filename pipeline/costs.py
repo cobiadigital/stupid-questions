@@ -351,7 +351,7 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("log", help="record exact counts for one stage")
     episode_arg(p)
     p.add_argument("--stage", required=True)
-    p.add_argument("--model", required=True, help="model id or service (elevenlabs, gemini-3-pro-image)")
+    p.add_argument("--model", required=True, help="model id or service (elevenlabs, gemini-nano-banana-3)")
     p.add_argument("--input", type=int, default=0, dest="input_tokens")
     p.add_argument("--output", type=int, default=0, dest="output_tokens")
     p.add_argument("--cache-write", type=int, default=0, dest="cache_write_tokens")

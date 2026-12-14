@@ -96,6 +96,24 @@ class ImagePromptTests(unittest.TestCase):
         self.assertIn("deep indigo", image.build_prompt({"subject": "x", "accent": "pink"}))
 
 
+class SavePngTests(unittest.TestCase):
+    def test_jpeg_bytes_saved_as_png(self):
+        import io
+
+        from PIL import Image
+
+        buf = io.BytesIO()
+        Image.new("RGB", (8, 8), "white").save(buf, format="JPEG")
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "thumbnail.png"
+            image.save_png(buf.getvalue(), out)
+            self.assertEqual(out.read_bytes()[:8], b"\x89PNG\r\n\x1a\n")
+
+    def test_configured_model_has_a_price(self):
+        prices = json.loads((costs.REPO_ROOT / "config" / "prices.json").read_text())
+        self.assertIn(image.load_style()["model"], prices["services"])
+
+
 class PublishRowTests(unittest.TestCase):
     def test_row_matches_existing_url_shapes(self):
         row = publish.article_row(META, "Why?", "2026-12-14", "test", 31, "https://questions.brenner.social")
