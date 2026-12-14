@@ -13,7 +13,7 @@ repository secret. These are the same values the old pipeline kept in
 | Secret | What it is |
 |---|---|
 | `ELEVENLABS_API_KEY` | ElevenLabs API key |
-| `ELEVENLABS_VOICE_ID` | The show's narrator voice |
+| `ELEVENLABS_VOICE_ID` | Optional fallback. The narrator voice id now lives in `config/voice.json` (not a secret) |
 | `GOOGLE_API_KEY` | Gemini key, used only for the cover image |
 | `CF_ACCOUNT_ID` | Cloudflare account id |
 | `CF_API_TOKEN` | Cloudflare API token with D1 edit permission |

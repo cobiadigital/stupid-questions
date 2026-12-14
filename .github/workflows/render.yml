@@ -57,7 +57,7 @@ jobs:
       - name: Check secrets are set
         run: |
           missing=()
-          for name in ELEVENLABS_API_KEY ELEVENLABS_VOICE_ID GOOGLE_API_KEY; do
+          for name in ELEVENLABS_API_KEY GOOGLE_API_KEY; do
             [ -n "${!name}" ] || missing+=("$name")
           done
           if [ "${{ inputs.publish }}" = "true" ]; then
@@ -95,8 +95,14 @@ jobs:
           args=("$SLUG")
           if [ "${{ inputs.publish }}" = "true" ]; then args+=(--publish --feed "${{ inputs.feed }}"); fi
           if [ "${{ inputs.redo_image }}" = "true" ]; then args+=(--redo-image); fi
-          python -m pipeline.render "${args[@]}" | tee render.log
-          { echo '### Render'; echo '```'; cat render.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          # Keep the render's own exit code: without this, `tee` succeeds and a
+          # failed render shows up as a green run.
+          set +e
+          python -m pipeline.render "${args[@]}" 2>&1 | tee render.log
+          status=${PIPESTATUS[0]}
+          set -e
+          { echo '### Render'; echo '```'; tail -n 60 render.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
 
       - name: Keep the MP3 and cover for 14 days
         if: always()
