@@ -1,0 +1,41 @@
+{
+  "rendered_at": "2026-12-14T02:11:27Z",
+  "duration_s": 1613.23,
+  "listen_minutes": 27,
+  "chapters": [
+    {
+      "title": "Introduction",
+      "start_s": 0.0
+    },
+    {
+      "title": "Thank You to Gotye",
+      "start_s": 74.575
+    },
+    {
+      "title": "Urgent and Unique",
+      "start_s": 240.746
+    },
+    {
+      "title": "Release First, Paper Later",
+      "start_s": 477.602
+    },
+    {
+      "title": "Get a License or Do Not Sample",
+      "start_s": 757.076
+    },
+    {
+      "title": "The Half That Was Cleared",
+      "start_s": 1039.913
+    },
+    {
+      "title": "Personal, or Paperwork?",
+      "start_s": 1323.352
+    },
+    {
+      "title": "Outro",
+      "start_s": 1574.828
+    }
+  ],
+  "tts_characters_billed": 22412,
+  "pronunciation_changes": 17
+}
