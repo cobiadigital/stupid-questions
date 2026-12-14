@@ -1,4 +1,4 @@
-The answer starts with one word that two people used very differently. The word is "cleared."
+In February 2026, Doechii thanked Gotye for clearing the sample at the heart of her hit "Anxiety." Ten months later, he sued her for using it without a license. The whole dispute turns on one word that the two sides used very differently. The word is "cleared."
 
 ## Thank You to Gotye
 
