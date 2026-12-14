@@ -5,6 +5,7 @@ import { handleArticle } from "./handlers/article";
 import { handleCategory } from "./handlers/category";
 import { handleAudio, handleFeed, handleImage } from "./handlers/assets";
 import { publishNewArticles } from "./lib/publisher";
+import { handleAdminCosts } from "./handlers/admin";
 
 const app = new Hono<{ Bindings: Env }>();
 
@@ -13,9 +14,12 @@ app.get("/", handleHome);
 app.get("/article/:slug", handleArticle);
 app.get("/category/:name", handleCategory);
 
-// RSS feeds (proxied from R2)
+// RSS feeds: main is built from D1, overview is proxied from R2
 app.get("/feed.xml", (c) => handleFeed(c, "main"));
 app.get("/overview-feed.xml", (c) => handleFeed(c, "overview"));
+
+// Private cost report (needs ?key=ADMIN_KEY)
+app.get("/admin/costs", handleAdminCosts);
 
 // Asset proxies (from R2)
 app.get("/audio/:filename", handleAudio);

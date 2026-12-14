@@ -7,7 +7,7 @@ export async function handleHome(
   c: Context<{ Bindings: Env }>,
 ): Promise<Response> {
   const { results } = await c.env.DB.prepare(
-    "SELECT * FROM articles ORDER BY publish_date DESC LIMIT 50",
+    "SELECT * FROM articles WHERE feed = 'main' ORDER BY publish_date DESC LIMIT 50",
   ).all<Article>();
 
   const content = homePage(results || []);

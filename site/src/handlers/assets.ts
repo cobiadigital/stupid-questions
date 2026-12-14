@@ -1,5 +1,6 @@
 import { Context } from "hono";
 import { Env } from "../lib/types";
+import { buildFeed } from "../lib/rss";
 
 export async function handleAudio(
   c: Context<{ Bindings: Env }>,
@@ -97,6 +98,20 @@ export async function handleFeed(
   c: Context<{ Bindings: Env }>,
   feedType: "main" | "overview",
 ): Promise<Response> {
+  if (feedType === "main") {
+    // Built from D1 so test episodes (feed = 'test') stay unlisted. Falls back
+    // to the last feed the old pipeline wrote to R2 if D1 is unavailable.
+    try {
+      return new Response(await buildFeed(c.env), {
+        headers: {
+          "Content-Type": "application/xml; charset=utf-8",
+          "Cache-Control": "public, max-age=900",
+        },
+      });
+    } catch (err) {
+      console.error("[feed] D1 feed failed, serving R2 copy:", err);
+    }
+  }
   const r2Key = feedType === "main" ? "feeds/main.xml" : "feeds/overview.xml";
   const object = await c.env.CONTENT.get(r2Key);
 

@@ -11,7 +11,7 @@ export async function handleCategory(
   // categories column stores JSON arrays as text, e.g. '["Neuroscience","Psychology"]'
   // The double quotes in the LIKE pattern prevent partial matches
   const { results } = await c.env.DB.prepare(
-    'SELECT * FROM articles WHERE categories LIKE ? ORDER BY publish_date DESC',
+    "SELECT * FROM articles WHERE feed = 'main' AND categories LIKE ? ORDER BY publish_date DESC",
   )
     .bind(`%"${name}"%`)
     .all<Article>();

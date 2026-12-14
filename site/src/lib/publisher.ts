@@ -38,6 +38,7 @@ export async function publishNewArticles(env: Env): Promise<void> {
   const { results } = await env.DB.prepare(
     `SELECT * FROM articles
        WHERE bluesky_uri IS NULL
+         AND feed = 'main'
          AND date(publish_date) >= date('now', ?)
        ORDER BY publish_date ASC
        LIMIT ?`,

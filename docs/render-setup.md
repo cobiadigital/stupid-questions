@@ -43,3 +43,15 @@ the segments whose text changed. The run commits `render.json` and
 pip install -r pipeline/requirements.txt   # plus ffmpeg
 python -m pipeline.render <slug> [--publish --feed test]
 ```
+
+## Site settings
+
+- **Test episodes** (`feed = test`) are hidden from the home page, category
+  pages, the RSS feed and Bluesky, but their article page works by direct
+  link: `https://questions.brenner.social/article/<slug>`.
+- **Costs page:** add a Worker secret named `ADMIN_KEY` (Cloudflare dashboard →
+  the Worker → Settings → Variables and Secrets) with any long random value,
+  then open `https://questions.brenner.social/admin/costs?key=<that value>`.
+- The podcast RSS feed (`/feed.xml`) is now built from D1 on each request
+  (cached 15 minutes), with the same guids and fields as the old R2 file. If D1
+  fails it falls back to the last R2 copy.
