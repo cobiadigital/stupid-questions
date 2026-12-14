@@ -54,6 +54,17 @@ def soften(prompt: str) -> str:
     return prompt
 
 
+def save_png(data: bytes, out: Path) -> None:
+    """Write image bytes as a real PNG. Newer models return JPEG, and the
+    site serves the cover as thumbnail.png."""
+    import io
+
+    from PIL import Image
+
+    with Image.open(io.BytesIO(data)) as im:
+        im.save(out, format="PNG")
+
+
 def generate(image: dict, out: Path) -> int:
     """Generate the cover PNG. Returns the number of images billed."""
     from google import genai
@@ -72,7 +83,7 @@ def generate(image: dict, out: Path) -> int:
         billed += 1
         for part in response.parts or []:
             if part.inline_data is not None:
-                part.as_image().save(str(out))
+                save_png(part.inline_data.data, out)
                 return billed
         prompt = soften(prompt)
     raise RuntimeError("image model returned no image")

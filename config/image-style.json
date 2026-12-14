@@ -5,7 +5,7 @@
     "The packaging agent fills in only `subject`, `marginal_sketches` and",
     "`accent` in episode.json; everything else stays the same for every episode."
   ],
-  "model": "gemini-3-pro-image",
+  "model": "gemini-nano-banana-3",
   "style": "pen and ink sketch on cream sketchbook paper, raw, sketchy, minimalist, quick, rushed",
   "ink": "Scattered black ink splotches and bleed marks across both pages",
   "watercolor": "single watercolor wash accent in {accent}, loosely applied, not on every element",

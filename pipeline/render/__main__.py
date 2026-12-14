@@ -84,6 +84,16 @@ def render(d: Path, *, redo_image: bool = False, skip_image: bool = False) -> di
     (audio_dir / "pronunciation.txt").write_text("\n".join(changes) + "\n", encoding="utf-8")
 
     log = costs.CostLog(d)
+
+    # The cover goes first: it is cheap, and a key or quota problem should
+    # stop the run before any narration is paid for.
+    cover = d / "images" / "thumbnail.png"
+    if not skip_image and (redo_image or not cover.exists()):
+        from pipeline.render import image
+        print("image: generating cover", flush=True)
+        n = image.generate(meta["image"], cover)
+        log.record("image", image.load_style()["model"], {"images": n})
+
     # Refuse to start narration that would cross the ceiling.
     chars = pending_chars(plan)
     projected = log.total() + costs.price_usage({"tts_characters": chars}, "elevenlabs", log.prices)
@@ -102,13 +112,6 @@ def render(d: Path, *, redo_image: bool = False, skip_image: bool = False) -> di
                 for i in range(len(script.chapters))]
     markers = audio.assemble(plan[0][1], chapters, plan[-1][1], final, audio_dir / "work")
     seconds = audio.duration(final)
-
-    cover = d / "images" / "thumbnail.png"
-    if not skip_image and (redo_image or not cover.exists()):
-        from pipeline.render import image
-        print("image: generating cover", flush=True)
-        n = image.generate(meta["image"], cover)
-        log.record("image", image.load_style()["model"], {"images": n})
 
     notes = show_notes(meta, markers)
     (d / "audio" / "show_notes.md").write_text(notes, encoding="utf-8")
