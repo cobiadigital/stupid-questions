@@ -1,0 +1,104 @@
+# Episode runbook
+
+How one episode goes from Ben's question to a finished episode folder. The
+Claude session running the episode thread (the **producer**) follows this
+file. It runs each stage as a subagent with the model named below, so the
+heavy reading stays out of the producer's own context. This file is the
+standing instruction to use subagents for these stages.
+
+## The two rules that override everything
+
+1. **Fresh listen.** Ben must hear the finished episode without having seen
+   its angle, outline, script or article. Never post them, quote them, or
+   describe the chosen angle in the thread. Research findings are fine to
+   share; the story built from them is not.
+2. **Strictly true.** Every scene detail, quote, number and action in the
+   finished episode traces to a note in `research/`, and every note cites a
+   source in `research/sources.md`. Nothing is invented to make a scene work.
+
+## Stages
+
+| # | Stage | Brief | Model | Writes |
+|---|---|---|---|---|
+| 0 | Set up | this file | producer | `question.md`, `costs.json` |
+| 1 | Research | `research.md` | Sonnet | `research/` |
+| 2 | Digest and steer window | `research.md` | Sonnet, then producer | `research/digest.md` |
+| 3 | Story editor | `story-editor.md` | **Opus** | `outline.md` |
+| 4 | Writer | `writer.md` | **Opus** | `script.md`, `article.md` |
+| 5 | Fact-check and coverage | `fact-checker.md` | Sonnet (Opus rules on disputes) | `factcheck.md` |
+| 6 | Packaging | `packaging.md` | Sonnet | `episode.json` |
+| 7 | Hand off to render | this file | producer | commit, then the publish Action |
+
+### 0. Set up
+
+```
+python -m pipeline.episode new <slug> --question-file <file with Ben's words>
+```
+
+The slug is short, lowercase and hyphenated, from the question's subject
+(`why-do-cats-knead`). `question.md` keeps Ben's words exactly, typos included;
+the writer tidies them only where they are read aloud. The command also starts
+a new cost run.
+
+### 1. Research
+
+Spawn the research subagent with `agents/research.md`, the slug, and the
+question. For a question with several parts it may fan out one Sonnet
+subagent per sub-question, then a final pass merges `sources.md` and chases
+the 2–3 strongest tangents.
+
+### 2. Digest and steer window
+
+The research subagent writes `research/digest.md`. The producer posts it in
+the episode thread as one message, then waits **one hour** (schedule a
+wake-up; don't hold the session in a loop). During the window Ben may:
+
+- **steer** ("dig into the clearance agent") → run a focused research pass on
+  that, append to the notes, and post a two-line note of what was added;
+- **upload PDFs or links** → save PDFs to `episodes/<slug>/sources/` (never
+  committed), have a Sonnet subagent read them into notes with page numbers,
+  and mark those sources `full text` in `sources.md`;
+- **say nothing** → carry on when the hour is up.
+
+After the window, the producer says one line in the thread ("Writing now. Next
+you'll hear it.") and from here on posts nothing about content.
+
+### 3–6. Story editor, writer, fact-check, packaging
+
+Run each stage's subagent in order with its brief. Each brief ends with the
+command that logs its cost. After the fact-check:
+
+- If `factcheck.md` ends with `VERDICT: PASS`, go on to packaging.
+- If it ends with `VERDICT: REVISE`, run the writer **once** more with
+  `factcheck.md` as its instructions, then the fact-checker once more.
+- If the second check still fails, **stop**. Tell Ben in the thread that the
+  episode is held because claims couldn't be verified, without saying which
+  claims or what the story is, and ask whether to publish with the failing
+  passages cut or to drop the episode.
+
+### 7. Hand off
+
+```
+python -m pipeline.episode check <slug>
+python -m pipeline.costs check <slug>
+```
+
+Both must pass. Commit the episode folder on a branch named
+`episode/<slug>` and open a PR titled with the slug only (the title must not
+give the angle away). The render-and-publish Action takes it from there
+(phase 3). When it reports back, post the final note in the thread:
+
+> Published: <play link>. <output of `python -m pipeline.costs summary <slug>`>
+
+## Cost ceiling
+
+Every stage logs its cost. If any `pipeline.costs` command exits with code 3,
+the run is over `ceiling_usd` in `config/prices.json`. Stop, tell Ben the total
+so far and which stage pushed it over, and wait for a go-ahead.
+
+## Models in practice
+
+The producer runs on whatever model the thread uses. When spawning a stage,
+pass `model: "sonnet"` or `model: "opus"` as the table says. Briefs are
+written so a subagent needs nothing but the brief, the slug and the files in
+the episode folder.
