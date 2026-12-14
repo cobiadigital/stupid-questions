@@ -1,5 +1,5 @@
 {
-  "rendered_at": "2026-12-14T02:11:27Z",
+  "rendered_at": "2026-12-14T02:25:01Z",
   "duration_s": 1613.23,
   "listen_minutes": 27,
   "chapters": [
@@ -36,6 +36,6 @@
       "start_s": 1574.828
     }
   ],
-  "tts_characters_billed": 22412,
+  "tts_characters_billed": 0,
   "pronunciation_changes": 17
 }
