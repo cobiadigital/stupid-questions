@@ -105,9 +105,18 @@ words a minute. Don't pad. A tight 22 minutes beats a baggy 35.
 
 ## article.md
 
-The same episode for reading. The site already shows the title, subtitle and
-Ben's question above it, so start straight in. Adapt the finished script:
+The same episode for reading. The site shows the title and subtitle above
+it and Ben's question only as a footnote below it, so the article must stand
+on its own for a reader who never sees the question. Adapt the finished
+script:
 
+- Open with a paragraph that sets up the subject from scratch (who, what,
+  why it matters), the way a magazine piece would. Never open with "the
+  answer", "the short version" or anything else that assumes the reader
+  knows what was asked.
+- Don't refer to "Ben's question", "you asked" or "the question" anywhere.
+  Where the script says "Ben asked how…", the article just asks it ("How
+  did two A-list artists…?") or states the point directly.
 - No `#` title and no copy of the question.
 - `##` headings for chapters, matching the script's chapter titles.
 - Inline links to sources where a reader would want them.
