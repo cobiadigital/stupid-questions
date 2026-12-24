@@ -16,6 +16,19 @@ standing instruction to use subagents for these stages.
    finished episode traces to a note in `research/`, and every note cites a
    source in `research/sources.md`. Nothing is invented to make a scene work.
 
+## Two ways in
+
+- **From a question** (the default): Ben asks; stage 1 researches from
+  scratch and the writer writes both the script and the article.
+- **From a Gemini Deep Research report**: Ben ran Deep Research himself and
+  exported the result from Google Docs as `.md`. The report **is** the
+  article: it is published word for word as `article.md`. It replaces stage 1
+  (use `report-intake.md` instead of `research.md`), and the writer writes
+  only `script.md`, under all the usual rules. Ben may send the file in the
+  thread, attach it, or share it through Google Drive (read it with the
+  Drive connector's download tool, as markdown). Save his message's question,
+  or the report's own question if he gives none, as `question.md`.
+
 ## Stages
 
 | # | Stage | Brief | Model | Writes |
@@ -35,6 +48,11 @@ standing instruction to use subagents for these stages.
 python -m pipeline.episode new <slug> --question-file <file with Ben's words>
 ```
 
+From a report, add `--report-file <path to the .md>`: it is saved as
+`research/report.md` and, byte for byte, as `article.md`. Never edit either
+afterwards; `pipeline.episode check` fails if `article.md` drifts from the
+report.
+
 The slug is short, lowercase and hyphenated, from the question's subject
 (`why-do-cats-knead`). `question.md` keeps Ben's words exactly, typos included;
 the writer tidies them only where they are read aloud. The command also starts
@@ -47,7 +65,17 @@ question. For a question with several parts it may fan out one Sonnet
 subagent per sub-question, then a final pass merges `sources.md` and chases
 the 2–3 strongest tangents.
 
+From a report, spawn a Sonnet subagent with `agents/report-intake.md`
+instead. It builds `sources.md` from the report's works-cited list, writes
+notes, spot-checks the load-bearing claims and fills scene gaps.
+
 ### 2. Digest and steer window
+
+From a report, Ben has already read the research, so post the digest (only
+what's new beyond the report) and carry straight on unless he asked for a
+steer window. If `research/verification.md` lists **errors in the report**,
+say so in the digest: they will be published in the article as-is, so Ben
+can fix the report and resend, or accept them.
 
 The research subagent writes `research/digest.md`. The producer posts it in
 the episode thread as one message, then waits **one hour** (schedule a

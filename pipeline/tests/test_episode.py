@@ -118,6 +118,23 @@ class EpisodeFolderTests(unittest.TestCase):
         self.assertIn("image.accent", probs)
         self.assertIn("PDFs outside sources/", probs)
 
+    def test_report_mode_publishes_report_verbatim(self):
+        report = "# **Sampling and the Law**\n\nBody with a footnote.[1]\n\n#### **Works cited**\n\n1. x\n"
+        d = episode.new_episode("report-ep", "Why?", root=self.root, report=report)
+        self.assertTrue(episode.is_report_mode(d))
+        self.assertEqual((d / "article.md").read_text(), report)
+        self.assertEqual((d / "research" / "report.md").read_text(), report)
+        with self.assertRaises(ValueError):
+            episode.new_episode("empty-report", "Why?", root=self.root, report="  ")
+
+    def test_check_requires_article_to_match_report(self):
+        d = self.make_ready()
+        (d / "research" / "report.md").write_text("# Report\n")
+        (d / "article.md").write_text("# Report\n")
+        self.assertEqual(episode.check(d), [])
+        (d / "article.md").write_text("# Report, edited\n")
+        self.assertIn("verbatim", "\n".join(episode.check(d)))
+
     def test_status(self):
         d = episode.new_episode("why-cats-knead", "q", root=self.root)
         st = dict(episode.status(d))
