@@ -1,0 +1,41 @@
+{
+  "rendered_at": "2026-12-24T21:03:30Z",
+  "duration_s": 3334.95,
+  "listen_minutes": 56,
+  "chapters": [
+    {
+      "title": "Introduction",
+      "start_s": 0.0
+    },
+    {
+      "title": "The Scriblerian Triumvirate",
+      "start_s": 39.12
+    },
+    {
+      "title": "The Early Eighteenth-Century Crucible",
+      "start_s": 467.227
+    },
+    {
+      "title": "The Political Economy of Authorship",
+      "start_s": 1396.788
+    },
+    {
+      "title": "A Transformed Britain",
+      "start_s": 1870.712
+    },
+    {
+      "title": "Johnson and Goldsmith",
+      "start_s": 2244.139
+    },
+    {
+      "title": "An Enduring Literary Lineage",
+      "start_s": 3169.306
+    },
+    {
+      "title": "Outro",
+      "start_s": 3317.491
+    }
+  ],
+  "tts_characters_billed": 49578,
+  "pronunciation_changes": 44
+}
