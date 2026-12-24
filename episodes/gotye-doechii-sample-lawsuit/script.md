@@ -2,164 +2,178 @@
 
 Welcome to Ben Brenner Asks Stupid Questions.
 
-Today's question: The news portrayed the December 11 lawsuit between Gotye and Doechii as if "Somebody That I Used to Know" was used without permission. But the details paint a very interesting picture of the current legal situation of sampling in music creation. So, from reports and court filings, what is this dispute actually about? What is the legal precedent for claiming royalties when a song uses your previously produced work, like the Rolling Stones and "Bitter Sweet Symphony"? Explain the two lines of clearance, publishing and master. How much money is at stake, from streams, physical copies and licensing? What are the possible explanations for the deal breaking down? How do two A-list artists with labels and lawyers mess up so badly? Is this a personal issue, or a legal hurdle that the media is portraying as a personal slight? And what is the cautionary tale for artists in the future?
+Today's question starts with a hunch. The news made the December 11th lawsuit between Gotye and Doechii sound as if "Somebody That I Used to Know" was used without permission. But the details paint a much more interesting picture of where the law on sampling in music stands right now. So: from the reports and the court filings, what is this dispute actually about? What's the legal precedent for claiming royalties when a song uses your earlier work, from the Rolling Stones and "Bitter Sweet Symphony" on down? What are the two lines of clearance, publishing and master? How much money is at stake, across streams, physical copies and licensing? Why might the deal have broken down? How do two A-list artists, with labels and lawyers, mess up this badly? Is this a personal issue, or a legal hurdle being portrayed in the media as a personal slight? And what's the cautionary tale for artists in the future?
 
-The answer starts with one word that two people used very differently. The word is "cleared."
+The story behind the headline isn't really about two famous musicians. It's about a handful of emails, a man in Australia with a contract that wouldn't let him say yes, and a song that came out two days after the request reached him.
 
-## Chapter 1: Thank You to Gotye
+## Chapter 1: Thank you for clearing the sample
 
-February 2026. The Grammy Awards. Doechii's song "Anxiety" has just won Best Music Video. Backstage, talking to the press, she says this: "I also wanted to say thank you to Gotye for clearing the sample and supporting my record." <!-- S3 S27 S1 -->
+On February 1st, 2026, "Anxiety" won the Grammy for Best Music Video. Doechii, the rapper behind it, had something to add. "I also wanted to say thank you to Gotye for clearing the sample and supporting my record." Accounts differ on where she said it. Some outlets put it backstage, in the press room. Others put it in the acceptance speech itself. The words are the same either way. <!-- S120 S111 S112 S126 -->
 
-It's a gracious line. It's also a line that would be read back to her ten months later. <!-- S27 S6 S7 -->
+Ten months later, on December 11th, 2026, Gotye sued her. <!-- S110 -->
 
-On December 11, 2026, Gotye's lawyers file a lawsuit in federal court in Los Angeles. The first sentence reads: "This is as straight-forward a case of copyright infringement as they come." A few paragraphs on, it says that to this day Gotye has not received "a single dollar" for the sample. <!-- S1 S4 S25 -->
+The complaint was filed in federal court in Los Angeles. The plaintiffs are Gotye, whose legal name is Wouter De Backer, and a company called Samples 'N' Seconds Records. The defendants are Doechii herself, her label Top Dawg Entertainment, and the Universal side: Capitol Records and two Universal Music companies. The first line of the argument doesn't hedge. "This is as straight-forward a case of copyright infringement as they come." And a little later: "To this day, Plaintiffs have not received a single dollar from Defendants for the Sample." <!-- S110 -->
 
-So who are these two? Gotye is the stage name of Wouter De Backer, a songwriter and producer. In 2012 he released "Somebody That I Used to Know." It spent eight straight weeks at number one on the Billboard Hot 100, and fifty-nine weeks on the chart. It won Record of the Year at the Grammys in 2013. According to the complaint, it now has more than two and a half billion streams on Spotify alone. <!-- S1 S11 S26 -->
+So what's the sample? If you've heard "Anxiety", you've heard it. The complaint calls the piece of "Somebody That I Used to Know" in it "the entire instrumental foundation" of Doechii's recording. <!-- S110 -->
 
-Doechii's real name is Jaylah Hickmon. She's a rapper and singer signed to Top Dawg Entertainment and Capitol Records. "Anxiety" began as something she put up on YouTube herself, back in 2019. It sat there for years. Then, in early 2025, it went viral on TikTok, and the official version, with her vocals re-recorded, came out on March 4, 2025. It went top ten on the Hot 100, number nine according to the complaint, and it now has more than six hundred and forty million Spotify streams. <!-- S10 S1 S4 -->
+Both songs are enormous. By the time of the lawsuit, the complaint counts more than six hundred and forty million Spotify streams for "Anxiety", more than seventy-nine million video views, and a peak of number nine on the Billboard Hot 100. "Somebody That I Used to Know" is bigger still: more than two point six billion Spotify streams, and certified seventeen times platinum in the United States. <!-- S110 S24 -->
 
-What does "Anxiety" have to do with "Somebody That I Used to Know"? A lot. The complaint calls Gotye's recording "the entire instrumental foundation" of "Anxiety," with Doechii's lyrics layered on top. And it says that no defendant has disputed that the sample is there. <!-- S1 -->
+Now, Ben's hunch was that the coverage made this sound like a simple theft, a song taken without asking. The record is stranger than that. Nobody in this story was hiding the sample. In the emails the complaint quotes, the people on Doechii's side keep using the word "clear". They wanted to "clear" it. They wanted to "close out" the clearance. Doechii thanked Gotye for clearing it. The fight isn't about whether anyone asked. It's about whether the asking ever turned into a deal. <!-- S110 S120 -->
 
-When the lawsuit landed, the headlines kept it simple. The FADER called it an "uncleared" sample. TMZ said she'd used the song "without his permission." That's roughly where Ben started, too. <!-- S2 S8 -->
+One thing to hold onto all the way through: a complaint is one side's account. Everything in it is an allegation, and so far no court has ruled on any of it. <!-- S110 S2 -->
 
-But now we have two statements on the record. Doechii thanked Gotye for clearing the sample. Gotye says it was never cleared. To see how both of those can be sincere, we have to go back to two days before the song came out. <!-- S3 S1 S27 -->
+So how does a sample get thanked for at the Grammys and go unpaid in the same year? To answer that, we have to go back almost two years, to an email that landed in Australia two days before "Anxiety" came out. <!-- S110 S120 -->
 
-## Chapter 2: Urgent and Unique
+## Chapter 2: Urgent and unique
 
-Before we go on, one thing to keep in mind for the rest of this story. Almost everything we know about the negotiation comes from Gotye's complaint, as filed by his lawyers and reported by Billboard and The New York Times. Those are allegations. Doechii, Capitol, Universal and Top Dawg haven't filed an answer and haven't said anything publicly. So when you hear what someone wrote in an email, you're hearing it the way Gotye's side tells it. <!-- S1 S26 S27 S25 S28 -->
+March 2nd, 2025. John Watson runs Eleven, Gotye's label in Australia. That day, he gets a message from a sample clearance agency called DMG Clearances. The complaint describes the request as "urgent and unique". It quotes DMG's pitch: "Doechii and her label want to do the right thing and clear the sample properly." And it says the song is due out in two days. <!-- S110 -->
 
-March 2, 2025. According to the complaint, an email arrives for a man named John Watson. Watson runs Eleven, Gotye's record label in Australia. The email comes from DMG Clearances, a firm that, the complaint says, Capitol hired to clear the sample. It calls this an "urgent and unique" request. And it says: "Doechii and her label want to do the right thing and clear the sample properly." <!-- S1 S26 -->
+Who hired DMG is itself in dispute. The complaint says Capitol did, though it says so only "on information and belief", which is the legal way of saying "we think so". Doechii's company, Top Dawg Entertainment, says it was them: TDE and Doechii retained DMG. Keep that in mind. It matters at the end. <!-- S110 S120 S121 -->
 
-"Anxiety" is due out in two days. <!-- S1 S26 -->
+Watson has a problem before he's even read the numbers. According to the complaint, his company can't issue a worldwide sample license, and it can't issue any license at all without Gotye's written approval. So whatever happens on this call, he can't just say yes. <!-- S110 -->
 
-DMG isn't some beginner. It was founded in 1996 by Deborah Mannis-Gardner, who has cleared music for clients including Drake and Eminem. This is what she does for a living. <!-- S12 S26 -->
+He makes an opening ask anyway. Watson wants eighty percent. DMG asks him to "consider" fifty. Watson calls fifty a "definite nonstarter". All of that happens on the first day. <!-- S110 -->
 
-Watson makes an opening ask. Because the sample is so much of the song, he proposes that 80 percent of the royalties on "Anxiety" go to Gotye's recording. DMG asks him to consider 50 percent instead. Watson's answer, in the complaint's quote, is that 50 percent is a "definite nonstarter." <!-- S1 S26 S6 -->
+And that same day, Watson reaches out for help. Gotye's American label is Republic Records, which the plaintiffs say, again on information and belief, is owned or controlled by Universal. So Watson turns to a contact at UMe, a Universal subsidiary according to the complaint. The contact's name, as the filing gives it, is Quincy Jones. Watson went to him "given Mr. De Backer's relationship with Republic." Remember that. The man Watson asked for help is about to become the person relaying the other side's offers. <!-- S110 -->
 
-And there's a catch. According to the complaint, Eleven's contract with Gotye doesn't let the label issue a worldwide sample license. In fact it can't issue any sample license at all without Gotye's written approval. So the man answering the urgent email can't say yes on his own. <!-- S1 -->
+Before we go further, it helps to know what's actually being cleared, because there are two things here, not one.
 
-To understand why that matters, and to get to Ben's question about the two lines of clearance, we need a little background. <!-- S20 -->
+Every recorded song has two copyrights. One is the composition: the melody, the chords, the lyrics, the song as written. That side is called publishing, and it belongs to the songwriters and their publishers. The other is the master: one particular recording of that song, the actual sound captured on tape. <!-- S115 -->
 
-Every recorded song is really two copyrights stacked on top of each other. The first is the composition: the words, the music, the melody. That's the songwriting side, and it's handled by the songwriters and their music publishers. That's what people mean by "publishing." The second is the master: one specific recording of that song, the actual sound waves. Spotify's own guide for artists puts it plainly. The master license is "separate from the publishing license." <!-- S20 S9 -->
+If you lift a piece of someone's actual recording, the standard practice is that you need both licenses: one from the publishers for the song, one from the master owner for the sound. If you hire musicians to replay the part instead, which is called an interpolation, you only need the publishing side. <!-- S115 report -->
 
-If you lift the actual audio, as Doechii's track does, you need both. Billboard reported that Mannis-Gardner said exactly this about "Anxiety": consent came from both sides because the track was sampled, not re-played. <!-- S20 S9 S1 -->
+On the publishing side, "Anxiety" looks settled, at least on paper. The Mechanical Licensing Collective, the MLC, is the American body that collects certain songwriting royalties, and its database lists three writers. Gotye has forty percent. Doechii, under her legal name, Hickmon, has twenty. And the other forty percent belongs to Luiz Bonfa. Hold onto that name; he'll come back at the end. A registration is a claimed share, though, not proof that anyone signed a license. <!-- S113 -->
 
-What does a normal sample deal look like? According to that Spotify guide, a publisher might charge a flat fee of fifteen hundred to three thousand dollars, the record label might want several thousand more, and the publisher might also take a piece of the new song. Billboard's industry sources describe something similar: a percentage of the copyright, plus a one-time fee of at least a few thousand dollars. One clearance expert in the guide recommends allowing "at least a couple of months." <!-- S20 S9 -->
+Either way, the lawsuit isn't about publishing at all. It makes one claim, about the master, the recording itself. <!-- S110 -->
 
-This one had two days. <!-- S1 -->
+Now, how long is clearing a master supposed to take? A guide on Spotify's site for artists says it can take "at least a couple of months". This one had two days. The complaint links the rush to a Grammy Doechii had just won, on February 2nd, 2025. <!-- S115 S110 tangents -->
 
-And on this record, the master belongs to SNS Records, an Australian company that holds it by assignment from Gotye. So the master side runs through Gotye's label, Eleven, and through SNS, and ultimately, under that contract, it needs Gotye's signature. <!-- S1 -->
+The deal wasn't done in two days. The song came out anyway. On March 4th, 2025, "Anxiety" went up on Spotify and Apple Music. According to the complaint, there was no license agreement in place. <!-- S110 -->
 
-Two days later, the song is out. There's no license. <!-- S1 S26 S4 -->
+## Chapter 3: Fifteen points and four hundred dollars
 
-## Chapter 3: Release First, Paper Later
+Release day, March 4th. Quincy Jones relays an offer for Gotye's side. It has three parts. Fifteen percent on physical copies and downloads. A fifteen-thousand-dollar advance. And seventy-five percent of Doechii's net receipts from streaming. <!-- S110 -->
 
-March 4, 2025. "Anxiety" goes up on Spotify, Apple Music and the other streaming services. In the complaint's words, it's released "without a finalized license agreement in place." <!-- S1 S4 S26 -->
+Those terms need a little translating. The fifteen percent is what the industry calls "points", a royalty rate on records and downloads sold. The advance is money up front, paid against future royalties. And the streaming piece is a share of what Doechii herself receives as the artist from streams. Not seventy-five percent of all the streaming money the song brings in, just of the artist's cut. <!-- S110 -->
 
-The bargaining carries on anyway, and it gets complicated fast, so let's take it one step at a time. <!-- S1 -->
+March 5th. The defendants reject that offer and counter: twelve percent, a twenty-thousand-dollar advance, and sixty percent of the streaming share. <!-- S110 -->
 
-Watson has brought in help. Gotye is signed in the United States to Republic Records, which the complaint says is owned or controlled by Universal Music Group. So Watson reaches out to Universal's licensing arm, Universal Music Enterprises, or UMe, and to its director of audio licensing. His name is Quincy Jones. A different Quincy Jones from the one you may be thinking of: this one handles licensing deals at UMe. <!-- S1 -->
+Then, March 6th, something odd happens. DMG writes to "confirm" the deal. But the terms it confirms aren't its own counteroffer from the day before. They're the March 4th numbers, the ones Gotye's side proposed and DMG's side had rejected: fifteen percent, fifteen thousand dollars, seventy-five percent. DMG adds one item, a four-hundred-dollar fee for the American Federation of Musicians, the musicians' union. The union's sampling fee is a flat "$400 for the first sample". <!-- S110 S28 -->
 
-On March 4, the day of release, Jones relays a set of terms to DMG from Gotye's side. Fifteen percent of the dealer price on physical copies. A fifteen-thousand-dollar advance. And 75 percent of Doechii's net receipts from streaming. According to the complaint, Doechii's side says no. <!-- S1 S26 -->
+According to the complaint, Jones didn't pass those March 6th messages on to Watson at the time. <!-- S110 -->
 
-March 5. The counteroffer comes back: 12 percent on physical, a twenty-thousand-dollar advance, and 60 percent of her streaming receipts. Watson rejects it. <!-- S1 S26 -->
+Meanwhile the song is doing what hit songs do. By March 8th, four days in, "Anxiety" has nearly thirteen million Spotify streams. That day, Jones tells Watson that the defendants have "confirmed" the March 6th offer. Thirty minutes later, Watson asks for the paperwork for it, and explains that Gotye's legal team still needs to "formally approve" any license. Jones also mentions another wrinkle. Universal's affiliate in the United Kingdom needs "to paper this agreement in some way". <!-- S110 -->
 
-March 6. DMG sends an email to "confirm" a quote. The terms it confirms are the March 4 terms, the ones the complaint says Doechii's side had already turned down, plus a new four-hundred-dollar fee for the musicians' union. In the same email, DMG says it's still "in the process of securing licensing details" and will send them along in writing. According to the complaint, Jones doesn't pass this email on to Watson at the time. <!-- S1 -->
+In the following days, Watson sounds like a man watching a clock. He writes to Jones that he "can't stress enough how important it is to get your engagement here". And then: "There are a lot of details which his lawyer needs to resolve and the longer the silence, the harder that will be." <!-- S110 -->
 
-March 8. By now, four days after release, "Anxiety" has close to thirteen million streams on Spotify alone. Jones tells Watson that the other side has "confirmed." Watson asks for the paperwork. Then he writes: "ultimately the artist and their lawyer still need to sign off on them." He says there are complexities about which company is licensing it, how credits will work, and "master performance splits." <!-- S1 -->
+He spells out what one email can't settle. "Ultimately the artist and their lawyer still need to sign off on them and there are complexities around whether it's being licensed out of his company and how credits will work and master performance splits and all sorts of details that are currently unaddressed by one brief email." <!-- S110 -->
 
-That same day, according to the complaint, Jones tells Watson that Universal's UK arm "need[s] to paper this agreement in some way," and that he hasn't "completed a sample license agreement yet." On March 21, he writes that "The UK is insist[ing] that they clear this sample separately." <!-- S1 -->
+Clearance is meant to happen before release, while the owner can still say no. That Spotify guide warns the artist doing the sampling what happens otherwise. "Once the album's already out, you have absolutely no leverage." Billboard, covering this case, says prominent samples on major-label releases are "essentially always cleared before release." <!-- S115 S112 -->
 
-Ben asked how two A-list artists, with labels and lawyers, could mess this up so badly. Here's what the record shows, at least as one side tells it. Look at the chain. DMG, working for Doechii's label, talks to Quincy Jones at UMe. Jones talks to Watson at Eleven. Watson talks to Gotye's lawyer. And Gotye's lawyer talks to Gotye. That's a long game of telephone. <!-- S1 -->
+There's one more knot in the people. Count the Universals. A Universal company is a defendant. Universal, the plaintiffs believe, owns Gotye's American label. And Universal's UMe employs the go-between carrying offers back and forth. Those are the complaint's claims, and no source we found goes further into how those roles were managed. But it's a lot of one company in one negotiation. <!-- S110 tangents -->
 
-And look at who's in it. Doechii's labels, Capitol and Top Dawg, are defendants alongside two Universal companies. Gotye's U.S. label is Republic, which the complaint says Universal controls. And the go-between passing offers back and forth works at a Universal company too. So, as the complaint tells it, Universal is on both sides of the paperwork. <!-- S1 -->
+So now there's a question that will run all the way to the courtroom. The defendants' side would come to say a deal was struck on March 6th, on Gotye's own numbers. Gotye's side says an offer you've already rejected can't be accepted the next day. Which was it? <!-- S110 -->
 
-One more thing about those emails. Neither artist appears in any of them. The people quoted are label and licensing staff, a lawyer, and the clearance firm. Doechii and Gotye aren't in the room, at least not in any message that's public. <!-- S1 -->
+## Chapter 4: Not approved at this time
 
-March 17. Jones puts a new offer on the table, including making Gotye a featured artist on the song. Watson answers that it's still only "an outline of some key terms," and that things like "master performance income, approval processes, royalty base definitions" are "all currently unclear." And earlier that same day, Jones himself writes this: "I cannot move forward until the terms have been approved." <!-- S1 S26 -->
+On March 17th, Jones writes again, and it doesn't sound like a done deal. "Now in regard to the sample license agreement, I cannot move forward until the terms have been approved. Can you let me know if the artist and lawyer have signed off on the terms that we presented?" He also proposes adding Gotye as a featured artist. <!-- S110 -->
 
-The song is a hit. And the man passing the offers back and forth is saying, in writing, that there's no deal yet. <!-- S1 -->
+Watson answers with a list of what's still open. "Credits would be one but, for example, master performance income, approval processes, royalty base definitions, treatment of the underlying sample and the entities executing the license are all currently unclear." <!-- S110 -->
 
-## Chapter 4: Get a License or Do Not Sample
+Later that same day, Jones sends fuller terms. Gotye would be credited as a featured artist, upon approval, and the fifteen percent would come with no deductions. Income from performances of the master would split seventy-five to twenty-five. And twenty-seven and a half percent of Gotye's own receipts would go to UMe and Verve. Hold onto that last one; we'll come back to it. <!-- S110 -->
 
-The next few weeks bring a new name into the story. David Vodicka is Gotye's transactional lawyer. On March 23 he asks Jones for details of Doechii's royalty rates, so he can advise Gotye on the offer. On March 31, Jones checks in on "how we have progressed on approvals." Vodicka replies that "this use is not approved at this time." On April 9, Jones writes back, confirming the offer. <!-- S1 -->
+March 21st. Jones passes on news from Britain. "The UK is insisting that they clear this sample separately from us." <!-- S110 -->
 
-So the song is streaming everywhere, and the paperwork is stuck. What happens, legally, to people who sample without a signed deal? Ben asked about precedent, so here are the big ones. A note first: for each of these court cases, we read summaries, not the full court opinions. <!-- S17 S18 S19 -->
+March 31st. Gotye's lawyer, David Vodicka, sends the line that gives this chapter its title. "We're still considering the position here, and note that this use is not approved at this time." By then the song had been out for nearly four weeks. <!-- S110 -->
 
-Start in 1991. The rapper Biz Markie samples Gilbert O'Sullivan's song "Alone Again, Naturally." A lawsuit follows. A federal judge in New York, Kevin Thomas Duffy, grants an injunction against the album. And here's the part that stings. Biz Markie's side had tried to get a license first. The judge treated that as evidence that they knew they needed one. He wrote that "the defendants knew that they were violating the plaintiff's rights," and he referred the case to federal prosecutors. No charges followed. Biz Markie's next album was titled "All Samples Cleared!" <!-- S18 -->
+Vodicka also asks whether the offer is being made only for Gotye's share of the sampled work. On April 9th, Jones confirms that it is. <!-- S110 -->
 
-Then there's the case Ben mentioned. The Verve's "Bitter Sweet Symphony" came out in the late nineties. It's built on a four-second piece of a 1965 orchestral recording of the Rolling Stones song "The Last Time." The Verve cleared the recording. They didn't clear the composition, the songwriting side, which was controlled by Allen Klein's company, ABKCO. The fight settled out of court. According to Billboard, ABKCO ended up with 100 percent of the song's publishing. The Verve's Richard Ashcroft, who wrote the song, got a thousand dollars. The songwriting credit went to Mick Jagger and Keith Richards. <!-- S15 S16 -->
+Then May 30th. The defendants ask whether they can "close out this sample clearance". That's their word again: clearance. <!-- S110 -->
 
-That held until 2019, when Ashcroft said at the Ivor Novello Awards, "Mick Jagger and Keith Richards agreed to give me their share of the song Bitter Sweet Symphony." He called it "a kind and magnanimous gesture from Mick and Keith." An NPR report on the saga was one source we couldn't get to, so that account comes from Billboard and Stereogum. <!-- S16 S15 -->
+And after that, according to the complaint, Universal's in-house lawyers take a firm position: the March 6th terms were agreed. Done. The plaintiffs say Universal then "refused to engage substantively". The complaint's own conclusion is flat: "the parties have not agreed to the terms of any license." <!-- S110 -->
 
-Notice the shape of that story. The Verve had the master and not the publishing. Hold on to that, because this case may turn out to be the mirror image. <!-- S15 S1 S29 -->
+So, legally, who's right? That's exactly what a court would have to decide, and none has. A Dutch law firm that wrote up the case lays out the knot. Generally, a counteroffer kills the earlier offer. Once DMG's side countered on March 5th, the March 4th offer was off the table, and you can't accept something that's no longer there. California's rule is similar. But courts also look at what each side could reasonably read into the emails, and into how everyone behaved. The firm's verdict is that the outcome is open. Lawyers on the defendants' side can also point to cases holding that a license can arise from emails or conduct, without a formal signed contract. <!-- S134 report -->
 
-Two more cases set the rules for how much you can take. In 2005, a federal appeals court called the Sixth Circuit heard a case called Bridgeport Music versus Dimension Films. Its message about sampling a recording fits in five words: "Get a license or do not sample." Even a tiny piece counted. <!-- S17 -->
+Meanwhile, in public, it looked done. In June 2025, Deborah Mannis-Gardner of DMG talked to Billboard about "Anxiety". She said, in Billboard's paraphrase, that because the song took directly from the recording, DMG got consent from both the master owner and the publishing owners. She called clearance an "emotional business", and said it's "not based on a rate sheet". <!-- S116 -->
 
-In 2016, another appeals court, the Ninth Circuit, disagreed. In a case about a horn hit lasting less than a quarter of a second in Madonna's "Vogue," it ruled that a snippet so brief a general audience wouldn't recognize it can be too small to count. Lawyers call that "de minimis." Los Angeles, where Gotye filed, falls under that Ninth Circuit. But "Anxiety" isn't a split-second horn hit. The complaint says the sample is the whole instrumental foundation of the song, and no source says anyone has tried a too-small-to-count defense here. <!-- S19 S17 S1; that C.D. Cal. sits in the Ninth Circuit is general knowledge, not in sources -->
+That same Billboard piece estimated that "Anxiety" had earned about one point one seven million dollars in the United States so far, master and publishing together. It also ran a what-if: if Gotye's and Bonfa's publishers had negotiated thirty percent, that could mean nearly seventy-two thousand dollars each, though industry sources thought their real cuts were likely smaller. The registry we heard about earlier shows forty percent apiece. <!-- S116 S113 -->
 
-And there's one more twist, and it's about Gotye himself. "Somebody That I Used to Know" is built on a sample, too: "Seville," a 1967 piece by the Brazilian guitarist Luiz Bonfá. A French music site reported in 2013 that Gotye agreed to give Bonfá's heirs 45 percent of the song's royalties. An Australian music outlet said in 2017 that it was 50 percent. Either way, Gotye has been on the other side of this deal, and by those reports he paid a large share. <!-- S11 S21 S22 -->
+There are things the record just doesn't tell us. It doesn't say why no money was paid even on the terms Universal says were agreed. The complaint's only explanation for the rush is its belief that the defendants wanted to capitalize on that February Grammy win. It doesn't say whether any lawyer advised releasing without a signature. <!-- S110 S134 -->
 
-Back in 2025, the spring turns into summer, and on May 30, according to the complaint, Doechii's side sends Vodicka and Watson an email. They want to know whether they can "close out this sample clearance." <!-- S1 -->
+The emails in the complaint stop there. The song didn't. <!-- S110 -->
 
-Close out what? If it was already cleared? <!-- S1 S3 -->
+## Chapter 5: Solely responsible
 
-## Chapter 5: The Half That Was Cleared
+Doechii's year kept climbing. In April 2025, her album Alligator Bites Never Heal climbed to number ten on the Billboard 200, her first top ten album. That fall she went on the road. The Live from the Swamp tour ran twenty shows, from October to December. And in February 2026 came that Grammy night, and the thank-you to Gotye "for clearing the sample". <!-- S132 S60 S120 -->
 
-June 2025. Billboard runs a piece on "Anxiety" and its money. In it, Deborah Mannis-Gardner of DMG says that consent came from both the owners of the master and the owners of the publishing. She won't discuss the terms. We read Billboard's June story only through a syndicated copy, not on Billboard's own site. <!-- S9 -->
+There's a quiet detail in that Grammy season too. "Anxiety" was up for Song of the Year, and Doechii was the only nominee named. That's not a snub. Under the Recording Academy's rules, writers of sampled material can't be nominees, so Gotye and Bonfa, who hold eighty percent of the song on the registry, couldn't share the nomination. <!-- S127 S31 tangents -->
 
-Meanwhile, according to the complaint, Vodicka is getting nowhere with Jones. So he goes over to Universal's in-house lawyers, trying to settle it. The complaint says Universal "falsely insisted" that the parties had already agreed to the March 6 terms, the ones in DMG's "confirm" email, and so nothing more was needed. The FADER reports that Gotye "vehemently denies" that any deal was made. <!-- S1 S2 S26 -->
+Then the lawsuit. Gotye's side asks for an accounting of the defendants' profits, which, the complaint says, "publicly available information suggests is no less than $10 million". That's the plaintiffs' estimate of what the defendants earned, not a fixed bill. If you saw headlines saying eighteen million, that's the same figure, converted into New Zealand dollars. <!-- S110 S3 -->
 
-That's the fork in the road. Either Universal is right, and there's a deal on the March 6 terms. Or Gotye's side is right, and there never was one. We don't have the license drafts or the full clearance emails. They aren't public. All we have is what the complaint chose to quote. <!-- S1 -->
+The complaint also tries to set a tone. The plaintiffs say they sued "regretfully". They say they tried repeatedly to settle on terms "that honor the contributions of both Mr. De Backer and Ms. Hickmon". That's Gotye and Doechii, by their legal names. <!-- S110 -->
 
-But there's a public record that helps answer Ben's question about the two lines of clearance. It's the registry run by the Mechanical Licensing Collective, the MLC, the body that collects certain songwriting royalties in the United States. Look up Doechii's "Anxiety" there and you'll find three writers. Gotye, through his publisher Op Shop Songs, administered by Kobalt, has 40 percent. Luiz Bonfá, through Warner Chappell, has 40 percent. Doechii has 20 percent. <!-- S29 -->
+To see what Gotye's side is reaching for, it helps to look at how these fights have gone before.
 
-So on the songwriting side, the two men she sampled are registered with four-fifths of her song. One honest caveat: a registration shows the shares people have claimed. It isn't, by itself, proof that a signed publishing license exists. <!-- S29 -->
+Ben mentioned the most famous one: "Bitter Sweet Symphony". It used a piece of an orchestral version of the Rolling Stones' "The Last Time". The record company Virgin got permission from Decca for the master. What it didn't get was permission from Allen Klein's company ABKCO, which controlled the composition. So it's the mirror image of this case: master cleared, song not. The song's writer, Richard Ashcroft, ended up with a thousand dollars. It took until 2019 for ABKCO, Mick Jagger and Keith Richards to hand back the credit and the royalties. That same year Billboard estimated the song had earned almost five million dollars in publishing. That's all the publishing money, not a tally of what Ashcroft lost. <!-- S35 -->
 
-Now look at the lawsuit again. It has exactly one claim, and that claim is about the sound recording. The complaint never asks for publishing money at all. <!-- S1 -->
+The case that sits closest to this one is much newer. In May 2026, a federal jury in Los Angeles ordered Ye, the rapper formerly known as Kanye West, and three of his companies to pay four hundred and thirty-eight thousand, five hundred and fifty-eight dollars. He'd used a recording called "MSD PT2" in an early version of his song "Hurricane", played at a livestreamed listening party. Here's the twist. Ye had credited the track's four creators, among twenty-seven co-writers on "Hurricane", and they'd been taking royalties. The jury didn't care. Credit isn't a license. <!-- S128 S129 -->
 
-Put those side by side, and a picture comes into focus. The composition, the songwriting half, looks settled. Gotye is credited as a writer, and he's registered for his share. It's the master, the recording half, that's in dispute. So when Doechii thanked Gotye for clearing the sample, she may have been right about one copyright and wrong about the other. The record doesn't say for sure. But it fits. It's the Verve story flipped over: there, the recording was cleared and the song wasn't. Here, the song looks sorted and the recording isn't. <!-- S29 S1 S3 S15 S9 -->
+Then there's Tracy Chapman and Nicki Minaj. That one was about a composition only, not a sampled recording. Minaj won on fair use for her experimenting with Chapman's song in the studio. Chapman's other claim was about the track getting distributed anyway, and she accepted an offer of four hundred and fifty thousand dollars to end it. <!-- S130 -->
 
-There's even an earlier clue. Before Doechii's own version came out, the rapper Sleepy Hallow released a song also called "Anxiety," featuring Doechii, which samples her demo. It's registered with the MLC too, and it already lists Gotye and Bonfá among its writers. <!-- S10 S30 -->
+Accounts of this area of law also point to older cases. One court in 2005 put the rule as "Get a license or do not sample." A later ruling from the Ninth Circuit, the federal appeals court that covers Los Angeles, allows samples so small they're trivial. The complaint says this one is the entire instrumental foundation. <!-- report S110 -->
 
-So how much money is at stake? <!-- S1 -->
+As for the real money at stake: what's knowable is the offers, Billboard's 2025 estimate, and the stream counts. What isn't knowable from the outside is how much "Anxiety" has actually earned, how many physical copies sold, or what it's been paid for in film, TV and ads. Nobody has published those numbers. <!-- S110 S116 -->
 
-The complaint asks for Doechii's side to hand over its profits from the song, which it says "publicly available information suggests is no less than ten million dollars." It also asks for damages, licensing fees, interest and lawyers' fees. <!-- S1 S4 S27 -->
+Five days after the lawsuit, on December 16th, the defense started talking. And it didn't speak with one voice.
 
-The only outside estimate we found is early. Billboard, in that June 2025 piece, figured "Anxiety" had brought in a little under one point two million dollars in U.S. master and publishing revenue so far that year. It flagged that as an estimate, not a confirmed figure. And its guess for what Gotye's and Bonfá's publishers might earn assumed they had a 30 percent share. The registry now shows 80. <!-- S9 S29 -->
+Several of the big American outlets' stories on what came next, Billboard's, Rolling Stone's, Variety's and The Hollywood Reporter's stories among them, were out of our reach, so the wording here comes from other outlets quoting the statements.
 
-Since then, the song has kept going. More than six hundred and forty million Spotify streams. Platinum in the United States and in the United Kingdom. <!-- S1 S10 -->
+Top Dawg Entertainment spoke for itself and for Doechii. It said that it and Doechii had hired DMG, and that written clearance was obtained before release. Then it turned on its own co-defendant. "Capitol Records was solely responsible for making the required payments to Gotye for licensing the sample." And: "Only after reading the complaint did TDE and Doechii learn that Capitol Records had failed to make those payments." <!-- S120 S121 S122 S123 -->
 
-What we can't tell you is how much "Anxiety" earned from physical sales, or from licensing it to film and TV, or how much of the song's value comes from Gotye's recording rather than Doechii's words. No source we found puts a number on any of those. <!-- S1 S9 -->
+What that written clearance actually is, nobody has said. The document hasn't been made public. It might be that March 6th email. It might be something else. <!-- S134 -->
 
-Universal says there was a deal. Gotye's side says there wasn't. And about eighteen months after that "close out" email, his lawyers go to court. <!-- S1 S26 -->
+Capitol answered with two sentences. "Contrary to some public statements, Capitol is working with the relevant parties to honor the agreed clearance terms." And: "We have enormous respect for Gotye, Doechii, and TDE, and are committed to achieving an amicable resolution to this matter." Notice what it doesn't say. It doesn't accept TDE's point about payment, and it doesn't deny it either. <!-- S121 S123 -->
 
-## Chapter 6: Personal, or Paperwork?
+The contract that divides payment duties between Capitol and Top Dawg isn't public, so there's no way to check who's right. And the complaint has already covered that angle in its own way: it says every defendant acted as an agent for every other one. <!-- S110 t-tde-vs-capitol -->
 
-December 11, 2026. The complaint is filed in the federal court for the Central District of California, in Los Angeles. The plaintiffs are Gotye and his company, SNS Records. The defendants are Capitol Records, two Universal companies, Top Dawg Entertainment, and Doechii herself. They ask for a jury trial. By the end of that day, the court's docket has ten entries, all filed that same day. There's no answer from the defendants and no judge listed. <!-- S1 S25 S28 -->
+Then social media. The same day, TDE's president, Terrence "Punch" Henderson, posted: "They want us to lose SO BAD. Y'all should try to do something positive with that hateful energy." People didn't like it. So he posted again. "Lol. Y'all didn't like that last one, huh? Y'all at the house like grrrrrr!!" Doechii's only reported reaction of her own was a video of Miley Cyrus. <!-- S124 S125 -->
 
-Read the complaint and the tone is less angry than the headlines. It says Gotye's side tried to resolve this on terms "that honor the contributions of both Mr. De Backer and Ms. Hickmon," and that they were left with no choice but to, quote, "regretfully" file suit. It also says the defendants "stonewalled." <!-- S1 -->
+As far as we could find, Gotye hasn't responded to any of it. <!-- t-tde-vs-capitol -->
 
-So, Ben's question: is this personal, or is it a legal hurdle being dressed up as a personal slight? <!-- S1 -->
+So is this a feud? There's a Grammy thank-you, a lawsuit, a label boss posting through it. It has every ingredient of one. But who in this story has actually spoken to whom?
 
-Here's what the record shows. The headlines say "Gotye sues Doechii." But she's one of five named defendants, and the other four are companies. The complaint is a story about reps and lawyers. It never quotes the two artists speaking to each other, and we found no source that says they've had any direct contact. Billboard, which broke the story, wrote that Doechii "may not be aware of the dispute." <!-- S1 S26 S3 S2 -->
+## Chapter 6: Two downbeats and two offbeats
 
-As for what the two sides are saying now, it's very little. Gotye's lawyers told Complex, "We don't have anything additional to add at this time." The New York Times says Doechii, Capitol, Universal and Top Dawg didn't respond to requests for comment. DMG declined to comment on pending litigation. So there is no statement from Doechii's side, and no answer in court, to set against Gotye's account. <!-- S6 S27 S25 -->
+Go back through every email the complaint quotes. Not one of the messages it quotes is from Gotye. Not one is from Doechii. It's representatives, all the way down. <!-- S110 -->
 
-One more piece of context, and it's only context. In a 2017 interview, Gotye said he wasn't "interested in selling my music." He was talking about not running ads on his YouTube channel, not about Doechii, and the article doesn't connect the two. <!-- S22 -->
+Doechii herself told ELLE magazine in May 2025 that she hadn't spoken directly to Gotye or to Kimbra. But she said they "did give us permission and rights to use the record." We've only seen that interview through other sites quoting it, not ELLE's own page. <!-- S1 S2 -->
 
-What about the other half of Ben's question: why did the deal fall apart? Nobody involved has explained it publicly. But the complaint documents the friction points, and they stack up. The request came two days before release. The two sides opened far apart, 80 percent against 50. The first person asked couldn't sign without Gotye. Universal was on both sides of the table. Universal's UK arm wanted its own separate deal. And on credits and splits, the terms were still open. What no source explains is the one thing at the center: why the song went out before anyone signed. <!-- S1 S26 -->
+When she thanked Gotye at the Grammys, Billboard read it as a sign that "she may not be aware of the dispute." Her company now says the same thing: TDE and Doechii only learned about the missing payments from the complaint. <!-- S112 S121 -->
 
-And the cautionary tale? The people who do this for a living have been saying it for years. That Spotify guide for artists puts it bluntly: "Once the album's already out, you have absolutely no leverage." And an uncleared sample, it warns, will "always catch up with you." The Sixth Circuit said it in five words: "Get a license or do not sample." Even Billboard, reporting the lawsuit, noted that a prominent sample on a major-label release is "essentially always cleared before release." If Gotye's complaint is right, this one wasn't, at least not all of it. <!-- S20 S17 S26 -->
+And Gotye? He's not quoted in the complaint at all. But he talked about this kind of thing in 2017. "If someone wants to use it commercially I look at what the budget is and the creativity of the project." He also said, about disputes over his own music: "In the end I decided it made more sense to focus on creative things and not get hung up on money and lawyers and courts." Now, nearly a decade later, his side describes its "historically protective approach" to its copyrights. <!-- S117 S110 -->
 
-How does it end? It hasn't. As of mid-December 2026, there's no answer from the defendants, no ruling, and no settlement. <!-- S25 S28 -->
+So, Ben's question: personal, or legal? On the record, it's a fight about paperwork and payment between people who represent the artists. Neither artist speaks in any of the quoted emails. That kind of fight makes a headline that looks personal, because the headline needs two famous names. What either artist actually feels about it, nobody has said beyond those few quotes. <!-- S110 S1 S2 q7 -->
 
-So Doechii stood backstage at the Grammys and thanked Gotye for clearing the sample. And ten months later, Gotye's lawyers wrote that it was never cleared. Both of those can be sincere. Because on this record, "cleared" was only ever half true. <!-- S3 S27 S1 S29 -->
+There's one more layer, and it's the one that makes this story fold back on itself.
+
+"Somebody That I Used to Know" was made in a barn on Gotye's parents' property near Melbourne. In an interview with Sound on Sound magazine around 2012, he explained how it began. "I started with the Luiz Bonfa sample, then I found the drums." The piece he took from a Bonfa recording called "Seville" was "just two downbeats and two offbeats". The magazine called it the song's "first spark". And it left a mark you can measure. The track's mixer, Francois Tetaz, said: "Because of the sample, the track is 30 cents flat." That's thirty cents as in fractions of a musical note, not money. The whole song sits slightly off standard pitch, because the sample did. <!-- S131 S24 -->
+
+So Gotye's hit is itself built on someone else's recording. Bonfa had died in 2001. According to Wikipedia, his family objected, and a 2011 settlement out of court gave him a co-writer credit and about forty-five percent of the song. Gotye, in 2017, put the share at half, and said, "There's never been lawsuits." The sources don't agree on the number. The accounts don't line up on how that went, and we couldn't establish when the deal was signed compared with when the song came out. <!-- S24 S117 t-seville -->
+
+But here's where it connects. Bonfa is on "Anxiety" too. That's him on the registry, with forty percent of the composition. Remember the March 17th term sending twenty-seven and a half percent of Gotye's receipts to UMe and Verve? Jones's message filed it under "treatment of the underlying sample", the very thing Watson had just listed as unclear. The sample in Doechii's song has another sample inside it. <!-- S113 S112 S110 -->
+
+So what's the cautionary tale? The sources don't moralize, but the lessons are sitting in plain view. Once a record is out, the person who needs the license has lost the leverage, and here the song was out two days after the first email. Credit is not a license; Ye's "Hurricane" verdict showed that. And a clearance can be announced by the agent and thanked for by the artist while the owner says no license was ever agreed. <!-- S115 S128 S116 S120 S110 -->
+
+Two more. Who pays and who checks matters. TDE says it hired the agent, Capitol was meant to pay, and TDE only found out from the complaint that the money never went out. And publishing and master are separate tracks. Here, the songwriters' shares are registered, while the recording is in court. <!-- S120 S121 S113 S110 -->
+
+So where does it stand? As of this recording, on December 24th, 2026, we found no ruling and no settlement. We couldn't find the court docket past December 13th, and no formal answer from the defendants has turned up. Their side so far is press statements, not court filings. <!-- S120 S12 S110 -->
+
+Back in March 2025, with "Anxiety" already out, John Watson wrote that "the longer the silence, the harder that will be." It's been twenty-one months. <!-- S110 -->
 
 ## Outro
 
-A song is two copyrights, and a sample needs both. On "Anxiety," the songwriting half looks settled, and the recording half went out the door two days after the first email, with the paperwork still open. "Cleared" turned out to be a word people said, not a contract anyone signed. <!-- S1 S29 S20 -->
+A sample isn't safely cleared because the people who want it say so, or because the artist using it says thank you. The safe version is the owner's signature before release. "Anxiety" has lived its whole life as a hit in the gap between those two things, and no one yet knows who will pay to close it.
 
-Sources for this episode include the complaint filed in the Central District of California, Billboard, and The New York Times, and a full list is available at questions.brenner.social.
+Sources for this episode include the complaint filed in federal court in Los Angeles, Billboard, and The New York Times, and a full list is available at questions.brenner.social.
 
 Thanks for listening! Tune in again next time for answers to more stupid questions.

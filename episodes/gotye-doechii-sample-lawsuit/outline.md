@@ -1,263 +1,170 @@
 # Outline: gotye-doechii-sample-lawsuit
 
-Story editor notes. All facts below come from `research/`; source ids refer to
-`research/sources.md`. The research has no SCENE: lines, so scenes are built
-from dated, quoted moments in the complaint [S1] and the press [S26, S27, S3].
+Ben has already read the Deep Research report (published as the article). The
+episode must not re-read it. It tells the story of the clearance as a sequence
+of emails and people, and it brings in what the report lacks: the defendants'
+Dec 16 statements, TDE pointing at Capitol, the Hurricane verdict and "Seville".
+Where `research/verification.md` says the report is wrong, the episode follows
+the sources (see "Corrections the script must carry" at the end).
 
-**Standing caution for the writer:** nearly all of the negotiation detail comes
-from the plaintiffs' complaint [S1], as relayed by Billboard and NYT [S26, S27].
-These are allegations. The defendants have filed nothing and said nothing
-[S25, S28, S27]. Attribute the negotiation story to "according to Gotye's
-complaint" often enough that the listener never forgets whose account it is.
+## Angles
 
-## Angles considered
+**1. The man who got the email: John Watson (picked).** Protagonist: John
+Watson, who runs Eleven, Gotye's Australian label. On March 2, 2025 he gets an
+"urgent and unique" request from a clearance agency: Doechii's team wants to
+"do the right thing" and clear the sample, and the song comes out in two days
+[q1, S110 paras 23-24]. His complication: his contract does not let him license
+the sample worldwide or without Gotye's written approval [q3, S110 para 23]. The
+song goes out on March 4 anyway [q1, S110 para 27], and from then on he is
+negotiating a deal for something already streaming, through a go-between at a
+Universal company [q6, S110 para 26]. He pleads for engagement ("the longer the
+silence, the harder that will be") [q5, S110 para 32], his lawyer says the use
+"is not approved at this time" [q5, S110 para 40], and Universal's lawyers decide
+it was agreed on March 6 [q5, S110 para 42]. Resolution: it never closed. Twenty-one
+months later Gotye sues; five days after that, Doechii's company says Capitol
+was meant to pay [q1, S110, S120-S123]. No ruling yet. Answers q1, q3, q4, q5, q6
+directly, and sets up q2, q7, q8.
 
-**Angle A: The label boss who couldn't say yes (John Watson).**
-Protagonist: John Watson, head of Eleven, Gotye's small Australian label. He
-gets an "urgent and unique" email on March 2, 2025, asking to clear Gotye's
-recording for a Doechii single due out in two days [S1, pp. 4, 7-8; S26].
-Complication: his contract with Gotye doesn't let him license a sample
-without Gotye's written approval [S1, p. 7]. Then the song comes out anyway,
-the streams pile up, and offers move through a chain of go-betweens, several
-of them inside Universal, the same company that owns Doechii's label
-[S1, pp. 8-11]. Resolution: no signature ever; 21 months later Gotye sues
-[S1, p. 13]. Answers q1, q3, q5, q6 directly and sets up q4, q7, q8. Fully
-sourced, but only from one side, and the record holds Watson's emails, not
-his feelings.
+**2. The artist who said thank you: Doechii.** Protagonist: Doechii, who thanked
+Gotye "for clearing the sample" at the Grammys [q7, S120] and, per her company,
+learned only from the complaint that he hadn't been paid [q1, S121]. Strong
+dramatic irony, but the notes record almost nothing she did or said herself: no
+quotes in the negotiation [q7, S110], one secondhand ELLE quote [S1, S2], a
+Miley Cyrus video [S125]. Her inner life would have to be invented. Better used
+as the counterpoint inside angle 1.
 
-**Angle B: Gotye, on both sides of the sample.**
-Protagonist: Gotye. His biggest hit is built on Luiz Bonfá's "Seville," and
-he gave Bonfá's heirs a large cut of it [S11, S21, S22]. Complication:
-now his recording is the foundation of someone else's hit, and the
-recording side of the deal is never signed [S1]. Resolution: the composition
-is registered with him and Bonfá holding 80% [S29], but the recording goes to
-court [S1]. Answers q2, q3, q8 well. Weakness: no source records anything Gotye
-said or did in the 2025 negotiation; he's a name in other people's emails
-[S1, pp. 7-11]. The arc would have to be made up from what's missing.
+**3. The sampler sampled: Gotye.** Protagonist: Gotye, whose own hit began with
+a Luiz Bonfa sample that was settled with Bonfa's family later [t-seville, S131,
+S24, S117]. Complication and resolution are thin: the notes can't say when the
+Bonfa deal was signed and warn against saying he released without permission
+[t-seville]. Works as the closing mirror, not as the spine.
 
-**Angle C: The sample's journey (explainer-leaning).**
-Follow the recording itself: "Seville" (1967) to "Somebody That I Used to
-Know" to Doechii's 2019 YouTube demo to Sleepy Hallow's 2022/23 record to the
-2025 single to the 2026 complaint [S11, S10, S30, S1]. Clear, lively,
-organised around the surprise that the songwriting side was sorted out and the
-recording side wasn't [S29, S1]. No protagonist, so it's an explainer.
-
-**Choice: Angle A, using B and C as background.** Watson is the minor figure
-with a clear, dated problem, and his quoted emails ("definite nonstarter," "the
-artist and their lawyer still need to sign off") let the writer show the
-deal-making instead of summarizing it [S1, pp. 8-9]. Gotye's own sampling
-history (B) and the two-copyrights split (C) are exactly the background a
-listener will want at the suspense points of A's timeline. It has to stay
-honest about being one side's account.
+**Pick: angle 1.** Watson is the only person in the record with a clear problem,
+a ticking clock and his own words at every step; the complaint gives us his
+emails, so no feelings need inventing. Following him answers the "what is this
+about", "two clearances", "why did it break down" and "how do pros mess up"
+questions as events rather than as explanations, and the newer material (TDE vs
+Capitol, Hurricane, Seville) arrives as the story's payoff.
 
 ## Theme
 
-"Cleared" is a word people say, not a contract: one hit had two sets of
-rights, one got sorted and one didn't, and a record that went out before the
-paperwork left a celebrated sample unpaid and headed for court.
+A sample isn't cleared when the people who want it say so, or when the person
+using it says thank you; it's cleared when the owner signs, and a hit can live
+its whole life in the gap between those two things.
 
-## Chapter 1: "Thank you to Gotye for clearing the sample"
+## Chapter 1: Thank you for clearing the sample
 Arc point: exposition
 Scenes:
-- Grammys, February 2026: "Anxiety" wins Best Music Video; backstage Doechii
-  says "I also wanted to say thank you to Gotye for clearing the sample and
-  supporting my record" [S3, S27; q1, q7 files]. Venue: NYT says backstage
-  [S27], TheWrap says press room [S3]; both point the same way. Don't say
-  acceptance speech.
-- Ten months later, Dec 11, 2026: the complaint opens, "This is as
-  straight-forward a case of copyright infringement as they come," and says
-  Gotye hasn't received "a single dollar" [S1, pp. 2, 5, 12; S4].
+- February 1, 2026: after "Anxiety" wins Best Music Video, Doechii says "I also wanted to say thank you to Gotye for clearing the sample and supporting my record." [q7, S120; verification: venue differs, backstage/press room per S111, S120 vs acceptance speech per S112, S126. Say "at the Grammys" and, if the venue is mentioned, say accounts differ.]
+- December 11, 2026: Gotye and his company sue Capitol, two Universal entities, Top Dawg and Doechii in federal court in Los Angeles: "This is as straight-forward a case of copyright infringement as they come." "To this day, Plaintiffs have not received a single dollar from Defendants for the Sample." [q1, S110 paras 1, 8, p. 1]
 Background:
-- Who the two artists are, quickly. "Somebody That I Used to Know": 8 weeks
-  at No. 1, 59 weeks on the Hot 100, 2.6 billion+ Spotify streams [S1, p. 2;
-  S26]. "Anxiety": a 2019 YouTube demo that went viral on TikTok and came out
-  officially March 4, 2025 with re-recorded vocals; Hot 100 top 10; 640
-  million+ Spotify streams [S10, S1, p. 3]. (Peak is No. 9 per the complaint;
-  Wikipedia gives both 9 and 10 [S10]. Use "top 10" or "No. 9, per the
-  complaint.")
-- The complaint calls the sample "the entire instrumental foundation" of
-  "Anxiety," and says no defendant disputes it's there [S1, p. 3].
-- How the press framed it: "uncleared," "without his permission" [S2, S8],
-  matching Ben's starting impression.
-Answers: q1 (the dispute, in brief)
-Ends on: Both statements are on the record. Doechii thanked Gotye for clearing
-it, and Gotye says it was never cleared. How can both be true? Go back to
-two days before the song came out.
+- What "Anxiety" uses: the complaint calls the sample "the entire instrumental foundation" [q1, S110 para 3]. Scale: 640M+ Spotify streams, 79M+ video views, Hot 100 peak No. 9 [q4, S110 para 2]; the original's 2.6bn+ Spotify, 17x Platinum [verification, S110 paras 1-2, S24].
+- Ben's framing: coverage made it sound like the song was used without permission. The record is stranger: everyone involved used the word "clear", and the fight is over whether it ever happened. The complaint itself uses "clear" only in the defendants' own emails [verification, S110 paras 4, 24, 41].
+- These are allegations; no court has ruled [q1, S2, S110].
+Answers: q1
+Ends on: How can a sample be thanked for at the Grammys and unpaid in the same year? Go back to an email that arrived two days before the song came out.
 
-## Chapter 2: "Urgent and unique"
+## Chapter 2: Urgent and unique
+Arc point: exposition into rising action
+Scenes:
+- March 2, 2025: DMG Clearances writes to John Watson of Eleven with an "urgent and unique" request: "Doechii and her label want to do the right thing and clear th[e] sample properly." Release is two days away. [q1, S110 paras 23-24; q6, S110 para 23]
+- Watson's limit: Eleven cannot issue worldwide sample licenses, or any license without Gotye's written approval [q3, S110 para 23].
+- Same day: Watson asks for 80%; DMG asks him to "consider" 50%; he calls that a "definite nonstarter" [q5, S110 para 25].
+- Same day: Watson turns for help to Quincy Jones at UMe, "given Mr. De Backer's relationship with Republic", Gotye's US label, which plaintiffs say "on information and belief" Universal owns or controls. Jones ends up relaying the defendants' offers. [q6, S110 paras 9, 26, 36]
+Background:
+- The two lines of clearance: the composition (publishing) and the specific recording (master) are licensed separately; a sample needs both, a replayed part needs only publishing [q3, S115; the sample/interpolation rule is report, uncited, so state it as general practice].
+- The publishing side looks settled on paper: the MLC lists Gotye 40%, Luiz Bonfa 40%, Doechii 20%. A registration is a claimed share, not proof of a signed license. [q3, S113] Plant Bonfa's name here for chapter 6.
+- The lawsuit is only about the recording [q3, S110 paras 44-47].
+- Industry guide: clearance can take "at least a couple of months" [q6, S115]. Two days is the problem.
+- Who hired DMG is disputed: the complaint says Capitol "on information and belief"; TDE says TDE and Doechii did [verification #5, S110 para 4, S120, S121]. Say both.
+Answers: q3, q6 (start)
+Ends on: March 4. With no license agreement in place, "Anxiety" goes up on Spotify and Apple Music [q1, S110 para 27].
+
+## Chapter 3: Fifteen points and four hundred dollars
 Arc point: rising action
 Scenes:
-- March 2, 2025: DMG Clearances (Deborah Mannis-Gardner), hired by Capitol
-  according to the complaint, emails John Watson at Eleven: an "urgent and
-  unique" request; "Doechii and her label want to do the right thing and
-  clear th[e] sample properly" [S1, pp. 4, 7-8; S26].
-- Watson asks that 80% of royalties go to Gotye's recording. DMG asks him to
-  consider 50%. Watson: a "definite nonstarter" [S1, p. 8; S26].
-- The catch: Eleven can't issue a worldwide sample license, or any sample
-  license, without Gotye's written approval [S1, p. 7].
-Background (the two lines of clearance, Ben's q3, landing where the listener
-now needs it):
-- A song has two copyrights. The composition (words, melody), handled by
-  publishers and songwriters. The master, the specific recording, usually a
-  label's [S20, S13]. Sampling a recording means you need both [S9, S20].
-- What a normal deal looks like: a fee of a few thousand dollars plus a share
-  of the new song [S20, S9]. Clearance experts say to allow "at least a couple
-  of months" [S20]. This one had two days.
-- Who's who on this record: the recording belongs to SNS Records, Gotye's own
-  company [S1, pp. 5, 12]. Mannis-Gardner is a veteran clearer for Drake,
-  Eminem and others [S12], so this isn't amateurs.
-Answers: q3, q1
-Ends on: Two days later the song is out. No license.
-
-## Chapter 3: Release first, paper later
-Arc point: rising action
-Scenes:
-- March 4: "Anxiety" released on Spotify, Apple Music and elsewhere
-  "without a finalized license" [S1, p. 8; S4, S26].
-- The offers, step by step [S1, pp. 8-9; S26]. 75% of streaming net receipts,
-  15% of physical, $15,000 advance (the March 4 offer, relayed through UMe's
-  Quincy Jones). Counter: 60% / 12% / $20,000. March 6: DMG emails to
-  "confirm" the March 4 terms plus a $400 union fee.
-  Note: Billboard frames the 75/15/$15k as Gotye's reps' offer [S26]; the
-  complaint calls it the "March 4 Offer" relayed by Jones [S1, p. 8]. Say
-  "Gotye's side put forward."
-- March 8: nearly 13 million Spotify streams in four days [S1, p. 9]. Jones
-  passes on that the other side has "confirmed." Watson writes back that "the
-  artist and their lawyer still need to sign off" and lists the open issues:
-  credits, "master performance splits," which company licenses it [S1, p. 9].
-- UMG's UK arm says it needs to "paper this agreement in some way" and later
-  insists on clearing the sample "separately" [S1, pp. 9-10].
-Background (q6, how pros end up here):
-- The chain: DMG to Jones (UMe, Universal's licensing arm) to Watson (Eleven)
-  to Gotye's lawyer to Gotye [S1, pp. 7-11]. Jones was brought in because Gotye
-  is signed in the US to Republic, which the complaint says is Universal
-  [S1, pp. 5, 8]. Doechii's labels, Capitol and Top Dawg, are Universal-linked
-  defendants too [S1, p. 1]. So Universal is on both sides of the paperwork,
-  as the complaint tells it.
-- Neither artist appears in any of the quoted negotiating emails [S1, pp. 7-11].
-Answers: q1, q4 (the offers), q5, q6
-Ends on: March 17, Jones himself writes: "I cannot move forward until the
-terms have been approved" [S1, p. 10]. The song is a hit, and the man passing
-on the offers says there's no deal yet.
-
-## Chapter 4: What happens to people who sample without a deal
-Arc point: rising action (background-heavy pause before the crisis)
-Scenes:
-- Short return to the timeline: March 23 to April 9, Gotye's lawyer David
-  Vodicka asks for royalty-rate details and says the use "is not approved at
-  this time" [S1, p. 11].
-Background (q2, precedent; summaries only, say so):
-- Grand Upright (1991): Biz Markie samples Gilbert O'Sullivan; the judge
-  grants an injunction and refers it for possible prosecution; the fact that
-  Markie's side had asked for a license counted against them. Markie's next
-  album was titled *All Samples Cleared!* [S18].
-- Bitter Sweet Symphony: the Verve cleared the recording but not the
-  composition, and lost 100% of the publishing; Ashcroft got $1,000; Jagger and
-  Richards gave him their share back in 2019 [S15, S16]. Here it's the mirror
-  image (see ch. 5).
-- Bridgeport (6th Cir. 2005): "Get a license or do not sample." VMG Salsoul
-  (9th Cir. 2016): a tiny, unrecognizable snippet can be de minimis
-  [S17, S19]. The Gotye sample is pleaded as the whole instrumental foundation
-  [S1, p. 3], and no source says a de minimis defense has been raised. (That
-  C.D. Cal. sits in the Ninth Circuit is not in the sources; if the writer
-  uses it, it must be stated as general knowledge, not cited.)
-- The twist on Gotye: "Somebody" is itself built on Luiz Bonfá's "Seville"
-  (1967); reports say Bonfá's heirs got 45% [S21] or 50% [S22] of royalties.
-  Give both figures. He's been on the other side of this deal.
-Answers: q2, q8 (setup)
-Ends on: May 30, 2025, the other side asks whether they can "close out this
-sample clearance" [S1, p. 11]. Close out what, if it was already cleared?
-
-## Chapter 5: The half that was cleared
-Arc point: crisis
-Scenes:
-- June 2025: Billboard reports that Mannis-Gardner said consent came from both
-  the master and publishing owners; she wouldn't discuss terms [S9].
-- After talks stall, Vodicka goes to Universal's in-house lawyers, who,
-  according to the complaint, "falsely insisted" the March 6 terms had been
-  agreed. Gotye "vehemently denies" it [S1, p. 11; S2]. This is the
-  could-go-either-way moment: a deal, or a lawsuit.
-Background (q3 resolved, q4 money):
-- The registry: the MLC lists "Anxiety" as 40% Gotye (Op Shop Songs/Kobalt),
-  40% Bonfá (Warner Chappell), 20% Doechii [S29]. The songwriters she sampled
-  own four-fifths of her song's composition. Caveat to say on air: a
-  registration shows claimed shares, not proof of a signed license [S29 notes].
-- The lawsuit is only about the recording. The complaint never asks for
-  publishing [S1, pp. 12-13]. So "cleared" may have been true of one copyright
-  and not the other. The record doesn't say for sure.
-- Bonfá again: he's credited and earning on "Anxiety" too [S29, S9]. And
-  Sleepy Hallow's 2022 "Anxiety" with Doechii already credits Gotye and Bonfá
-  as writers [S30].
-- Money: the claim is "no less than $10 million" in profits [S1, p. 13] (one
-  outlet's $15M is unsourced [S23]). Billboard's early estimate: about $1.165
-  million in US revenue by June 2025, and they flagged it as an estimate
-  [S9]. Its publisher estimate assumed a 30% share, while the registered share
-  is 80% [S9, S29]. Scale: 640M+ streams, Platinum in US and UK [S1, S10].
-- Can't answer from research: physical sales, sync or licensing income, and
-  how much of the song's value comes from the sample. Say so in one sentence
-  [q4 file].
-Answers: q3, q4, q1
-Ends on: Universal says there was a deal. Gotye's side says there wasn't.
-Eighteen months on from the "close out" email, his lawyers file.
-
-## Chapter 6: Personal, or paperwork?
-Arc point: climax and resolution
-Scenes:
-- Dec 11, 2026: complaint filed in federal court in Los Angeles, case
-  2:26-cv-14420; Gotye and SNS Records against Capitol, UMG, Top Dawg and
-  Doechii; jury trial demanded. Docket entries 1-10, all that day; no answer,
-  no judge listed [S1, S25, S28].
-- The plaintiffs write that they sue "regretfully," wanting terms "that honor
-  the contributions of both Mr. De Backer and Ms. Hickmon" [S1, p. 5].
+- March 4: Jones relays an offer for Gotye's side: 15% of physical and download sales, a $15,000 advance, 75% of Doechii's net receipts on streaming [q4, S110 paras 28-29].
+- March 5: the defendants reject it and counter at 12%, $20,000, 60% [q4, S110 paras 28-29].
+- March 6: DMG writes to "confirm" the March 4 numbers, the ones Gotye's side had proposed, plus a $400 AFM fee [q4, S110 para 30]. Jones does not pass these messages to Watson at the time [q5, S110 para 30].
+- By March 8: nearly 13 million Spotify streams [verification, S110 para 31]. Jones says Universal's UK affiliate needs "to paper this agreement in some way" [q3, S110 para 33].
+- Watson to Jones: "Can't stress enough how important it is to get your engagement here on . . . licensing Quincy. There are a lot of details which his lawyer needs to resolve and the longer the silence, the harder that will be." [q5, S110 para 32]
+- Watson: "ultimately the artist and their lawyer still need to sign off on them and there are complexities around whether it's being licensed out of his company and how credits will work and master performance splits and all sorts of details that are currently unaddressed by one brief email." [q5, S110 para 34]
 Background:
-- q7: The complaint is about reps and lawyers; neither artist is quoted to the
-  other [S1, pp. 7-11]. Billboard says Doechii "may not be aware of the
-  dispute" [S26]. Headlines say "Gotye sues Doechii"; there are four corporate
-  co-defendants [S1, p. 1]. Gotye's lawyers: nothing to add [S6]. Doechii,
-  Capitol, UMG, TDE: no response [S27]. Gotye's 2017 remark that he isn't
-  "interested in selling my music" is context only, and the source doesn't tie
-  it to this case [S22].
-- q5, q6: The writer lists the documented friction points (two days' notice,
-  80 vs 50, a label that couldn't sign, Universal on both sides, a UK arm
-  wanting its own deal, open terms on credits and splits) and says plainly
-  that no source explains why the song shipped before signature [q5, q6
-  files].
-- q8, the cautionary tale, in sourced words: "Once the album's already out,
-  you have absolutely no leverage," and it'll "always catch up with you"
-  [S20]; "Get a license or do not sample" [S17]; and Billboard's note that
-  prominent major-label samples are "essentially always cleared before
-  release" [S26].
-Answers: q7, q5, q6, q8, q1
-Ends on: How it came out: it hasn't. No answer, no ruling, no settlement as of
-mid-December 2026 [S25, S28]. Close on the theme: the Grammy thanks and the
-complaint can both be sincere, because "cleared" was only ever half true.
+- What the numbers mean: "points" on physical/downloads, an advance, a share of the artist's streaming receipts (not of all streaming money) [q4, S110]. The AFM sample fee is a flat "$400 for the first sample" [q4, S28].
+- Leverage: "Once the album's already out, you have absolutely no leverage." [q8, S115] Billboard: prominent samples on major-label releases are "essentially always cleared before release" [q6, S112].
+- Universal on several sides: defendant, alleged owner of Gotye's US label, employer of the go-between [q6, tangents #5, S110 paras 9, 26, 36]. Present as the complaint's allegations; no source goes further.
+Answers: q4 (the offers), q5, q6
+Ends on: The defendants now say the deal was struck on March 6. Watson's side says an offer you've rejected can't be accepted later. Which was it?
 
-## Sub-question coverage
+## Chapter 4: Not approved at this time
+Arc point: rising action into crisis
+Scenes:
+- March 17, Jones: "Now in regard to the sample license agreement, I cannot move forward until the terms have been approved. Can you let me know if the artist and lawyer have signed off on the terms that we presented ?" [q5, S110 para 35]
+- Same day, new terms: Gotye as featured artist (upon approval), a 75/25 split of master performance income, 15% with no deductions, and 27.5% of Gotye's receipts to UMe/Verve [q4, S110 para 36; verification #3].
+- Watson's list: "credits would be one but, for example, master performance income, approval processes, royalty base definitions, treatment of the underlying sample and the entities executing the license are all currently unclear." [q3, S110 para 35]
+- March 21, Jones: "The UK is insist[ing] that they clear this sample separately from us" [q3, S110 para 38].
+- March 31, Gotye's lawyer David Vodicka: "[w]e're still considering the position here, and note that this use is not approved at this time." [q5, S110 para 40]
+- April 9: Jones confirms the offer is for Gotye's share only [q3, S110 para 40].
+- May 30: the defendants ask whether they can "close out this sample clearance" [q1, S110 para 41].
+- Then Universal's in-house lawyers take the position that March 6 was agreed and, plaintiffs say, "refused to engage substantively" [q5, S110 para 42].
+Background:
+- The legal knot: a counteroffer generally kills the earlier offer, and California's rule is similar, but courts also look at what each side could infer from emails and conduct, so the outcome is open [q2, S134]. The idea that a license can arise from emails or conduct comes from the report's case citations, uncited in the notes: attribute it ("lawyers point to cases holding...") or keep it general.
+- Meanwhile, publicly, it looks done: in June 2025 Deborah Mannis-Gardner of DMG tells Billboard consent came from both master and publishing owners (paraphrase), calls clearance an "emotional business", "not based on a rate sheet" [q3, S116; verification]. Billboard estimates about $1.165M in US revenue so far and up to about $72,000 to publishers, assuming a 30% writer share; the MLC actually registers 80% to the sampled writers [q4, S116, S113].
+- The record doesn't say why nothing was paid even on the terms Universal called agreed, or why Capitol released before signature [q5, S134, S110]. Say so.
+Answers: q5, q6, q2 (contract side), q4 (revenue estimates)
+Ends on: The emails stop in the complaint. The song doesn't: an album in the top 10, a tour, and a Grammy [S132, S60, S120].
 
-- q1 dispute: ch. 1, 2, 3, 5, 6
-- q2 precedent: ch. 4
-- q3 two clearances: ch. 2 (definitions), ch. 5 (how it played out)
-- q4 money: ch. 3 (offers), ch. 5 (stakes). Physical sales, sync income and
-  the sample's share of value are not in the research; say so in one sentence.
-- q5 breakdown: ch. 3, 6. Only the plaintiffs' account exists; no source gives
-  a reason for releasing before signature.
-- q6 how pros mess up: ch. 3, 6. Structural facts only; no source assigns
-  blame.
-- q7 personal vs legal: ch. 6
-- q8 cautionary tale: ch. 4, 6
+## Chapter 5: Solely responsible
+Arc point: climax
+Scenes:
+- The song's year: Alligator Bites Never Heal reaches No. 10 [verification, S132]; Live from the Swamp tour, 20 shows, Oct-Dec 2025 [verification, S60]; February 2026 Grammy thank-you (callback to chapter 1) [S120].
+- Grammy rules: writers of sampled material can't be nominees, so Doechii was the only Song of the Year nominee named [tangents #6, S127, S31].
+- December 11: the suit. Profits "publicly available information suggests is no less than $10 million". This is the plaintiffs' estimate of defendants' profits, not a fixed demand; the "$18m" headlines are the same figure in New Zealand dollars [q4, S110 p. 13, S3; verification]. Plaintiffs say they sued "regretfully" and want terms "that honor the contributions of both Mr. De Backer and Ms. Hickmon" [q7, S110 para 8].
+- December 16: TDE: "Capitol Records was solely responsible for making the required payments to Gotye for licensing the sample." "Only after reading the complaint did TDE and Doechii learn that Capitol Records had failed to make those payments." [t-tde-vs-capitol, S121, S123]
+- Capitol: "Contrary to some public statements, Capitol is working with the relevant parties to honor the agreed clearance terms." and "We have enormous respect for Gotye, Doechii, and TDE, and are committed to achieving an amicable resolution to this matter." It doesn't accept or deny the payment point. [q1, t-tde-vs-capitol, S121, S123]
+- Same day, TDE president Punch posts "They want us to lose SO BAD. Y'all should try to do something positive with that hateful energy.", is criticized, then posts "Lol. Y'all didn't like that last one, huh? Y'all at the house like grrrrrr!!" [q1, t-tde-vs-capitol, S124]. Doechii posts a Miley Cyrus video [S125].
+- The complaint pleads that every defendant acted as agent for the others [t-tde-vs-capitol, S110 para 18].
+Background:
+- Precedent, briefly, as stories:
+  - Bitter Sweet Symphony is the mirror image: Virgin cleared Decca's master, not ABKCO's composition. Ashcroft got $1,000, and in 2019 the credit and royalties came back. About $5 million is Billboard's 2019 estimate of all the publishing revenue, not Ashcroft's loss. [q2, S35; verification]
+  - Hurricane: in May 2026 an LA federal jury made Ye pay $438,558 for using a recording, though he had credited its four creators among 27 co-writers and they had taken royalties. Credit isn't a license. [q2, S128, S129]
+  - Chapman v. Maraj: composition only. Minaj won fair use on the experimentation; Chapman took a $450,000 offer of judgment [q2, S130].
+  - Grand Upright, Bridgeport ("Get a license or do not sample"), VMG Salsoul (de minimis, Ninth Circuit) are from the report's account only [q2, report uncited]. One sentence at most, attributed. A whole instrumental bed is far from trivial [S110 para 3].
+- Money: what's knowable (the offers, Billboard's 2025 estimate, the streams) and what isn't (actual revenue, physical sales, sync fees) [q4, S110, S116]. Don't use the report's scenario table as fact. If it's mentioned, say it's the report's own model and that its base case is under $10M [verification #4].
+Answers: q1, q2, q4, q6 (who pays and who checks)
+Ends on: So is this a feud? Two artists, a Grammy thank-you, a lawsuit, a label boss posting. Who in this story has actually spoken to whom?
 
-## Notes for the writer
+## Chapter 6: Two downbeats and two offbeats
+Arc point: resolution
+Scenes:
+- No artist speaks in the complaint's exchanges; it's all representatives [q7, S110 paras 23-42]. Doechii told ELLE she hadn't spoken directly to Gotye or Kimbra and that they "did give us permission and rights to use the record" (seen only via secondary pages) [q7, S1, S2]. Billboard: the thank-you suggests "she may not be aware of the dispute" [q7, S112]; TDE now says the same [S121].
+- Gotye in 2017: "If someone wants to use it commercially I look at what the budget is and the creativity of the project." And: "In the end I decided it made more sense to focus on creative things and not get hung up on money and lawyers and courts." [q7, S117] Plaintiffs cite their "historically protective approach" [q7, S110 para 42].
+- The mirror: in a barn on his parents' property near Melbourne, "I started with the Luiz Bonfa sample, then I found the drums." The sample was "just two downbeats and two offbeats", and it was the "first spark". Mixer Francois Tetaz: "Because of the sample, the track is 30 cents flat." [t-seville, S131]
+- Bonfa's share was settled out of court with co-writer credit: about 45% per Wikipedia, half per Gotye in 2017, who said "There's never been lawsuits." Bonfa earns on "Anxiety" too (MLC 40%), and the March 17 terms routed 27.5% to UMe/Verve for "treatment of the underlying sample". [t-seville, S24, S117, S112, S113; q4, S110 paras 35-36] Don't say Gotye released without permission. When the Bonfa deal was signed is unknown [t-seville].
+Background:
+- Personal or legal: on the record it's a paperwork and payment dispute between representatives, which made a personal-looking headline [q7]. Don't claim either artist's feelings beyond the quotes.
+- The cautionary points, from sources: no leverage after release [S115]; a credit or blessing isn't a license [S128]; a clearance can be announced by the agent and the artist while the owner says nothing was agreed [S116, S120, S110 para 43]; who pays and who checks matters [S120, S121]; publishing and master are separate tracks [S113, S110] [q8]. The report's playbook items are the report's advice; attribute them if used.
+- Where it stands: no ruling or settlement found as of Dec 24, 2026; no court answer found; the "written clearance" document isn't public [q8, S120, S12; verification].
+Answers: q7, q8
+Ends on: The open ending. Watson's line, "the longer the silence, the harder that will be", against a case that, as of this recording, nobody has answered in court.
 
-- Complaint para. 2 says "Anxiety" followed an August 2024 album "the
-  following month." That conflicts with its own para. 27 and every other
-  source (March 4, 2025). Use March 4, 2025 and skip the discrepancy.
-- The "UMe/Verve ... 27.5%" term in the March 17 email [S1, p. 10] is
-  unexplained in every source. Leave it out, or say only that the source
-  doesn't explain it. Don't guess that it's about Bonfá.
-- Kohen Avocats [S14] and sherafy [S13] are low authority. Don't build on them.
-- Don't invent Watson's or anyone's state of mind. Use quoted emails only.
+## Corrections the script must carry (report vs sources)
+- The defendants have answered publicly (Dec 16 statements, not court filings) [verification #1].
+- The March 4/6 numbers were Gotye's side's own offer, not terms he rejected as too low [verification #2]. Don't use the report's "artist net receipts trap" as the reason talks failed.
+- Featured credit and a 75/25 performance split were offered on March 17; approvals had no reply shown [verification #3].
+- $10M is the plaintiffs' estimate of profits; the report's base case doesn't reach it [verification #4].
+- Who hired DMG is disputed [verification #5].
+- Chapman was composition-only; Bitter Sweet's $5M is total publishing revenue [verification, smaller points].
 
-Theme: "Cleared" is a word people say, not a contract: one hit had two sets of rights, one got sorted and one didn't, and a record that went out before the paperwork left a celebrated sample unpaid and headed for court.
+## Gaps to say on air
+- Why no money moved even on the terms Capitol calls agreed; why the song was released unsigned; whether any lawyer advised it: the record doesn't say [q5, q6].
+- What the "written clearance" TDE cites actually is [q1, S134].
+- The contract dividing payment duties between TDE and Capitol [t-tde-vs-capitol].
+- Any Gotye response to the Dec 16 statements: none found.
+- Actual revenue, physical sales and sync fees for "Anxiety" [q4].
+- Doechii's 2019 origin of "Anxiety" and its TikTok revival appear only in the older research pass, not the current notes. Leave them out unless the producer adds a current note.
+
+Theme: A sample isn't cleared when the people who want it say so, or when the person using it says thank you; it's cleared when the owner signs, and a hit can live its whole life in the gap between those two things.
 Shape: narrative
-Unavailable sources to mention on air: any answer or statement from Doechii, Capitol, UMG or Top Dawg (none filed or given); the license drafts and full clearance emails (not public); Billboard's original June 2025 article (only a syndicated copy was read); NPR's Bitter Sweet Symphony report (blocked); the full court opinions in Grand Upright, Bridgeport and VMG Salsoul (summaries only)
-Target length: 30 minutes
+Unavailable sources to mention on air: Rolling Stone, Variety (US), Hollywood Reporter and Billboard stories on the Dec 16 responses (statements quoted via other outlets); the DMG "written clearance" document; the court docket after Dec 13 (no answer found); the ELLE interview (seen only through secondary pages)
+Target length: 30 minutes, 6 chapters

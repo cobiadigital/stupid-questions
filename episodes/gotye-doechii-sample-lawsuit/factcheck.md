@@ -1,37 +1,34 @@
-# Fact-check: gotye-doechii-sample-lawsuit (round 2)
+# Fact-check: gotye-doechii-sample-lawsuit (second pass)
 
-## Round 1 summary
-Four changes were required: (1) soften "mirror image" in Chapter 4 to a hedge; (2) drop "Gotye's own" company wording for SNS Records; (3) use the "insist[ing]" bracket in the March 21 quote; (4) change "was needed from both" to "came from both" for Mannis-Gardner's Billboard statement. Round 1 also ruled the Ninth Circuit and Quincy Jones general-knowledge items acceptable.
-
-## Round 2: confirmation of required changes
-1. Mirror image: FIXED. Script ch. 4 now reads "this case may turn out to be the mirror image"; article reads "may turn out to be the mirror image". Consistent with q3 ("unknown from the sources") and with the Chapter 5 hedge.
-2. SNS Records: FIXED. Script and article say "SNS Records, an Australian company that holds it by assignment from Gotye". Matches S1 (assignment; Australian proprietary company) and q1/q3 notes.
-3. March 21 quote: FIXED. Script and article both read "The UK is insist[ing] that they clear this sample separately", matching S1.
-4. Mannis-Gardner: FIXED. Script and article say consent "came from both" sides, because the track was sampled (script: "not re-played"; article: "rather than interpolated"). Matches S9 and q3.
-
-## Re-check of full script and article
-Re-verified against S1 (complaint.txt), research notes and sources.md: dates and sequence of March 2 through May 30 emails, offer terms (80/50, 15%/$15,000/75%, 12%/$20,000/60%, $400 AFM fee), the Quincy Jones/UMe role, Republic/UMG ownership, "close out this sample clearance", "falsely insisted", "stonewalled", "regretfully", "honor the contributions", stream counts (2.6 billion, 640 million, nearly 13 million), No. 9 peak, eight weeks at No. 1 and 59 weeks, docket (ten entries, 5 defendants, no judge), MLC shares (40/40/20), Billboard $1.165 million estimate and 30% assumption, precedent cases (Grand Upright, Bitter Sweet Symphony, Bridgeport, VMG Salsoul, Bonfá 45%/50%), Spotify guide quotes, "ten months" and "about eighteen months" intervals. All supported. Attribution to the complaint is kept throughout. No new problems introduced by the edits. The article's source list entries all exist in research/sources.md.
+Scope: the revised script.md against the 13 required changes from the first pass, plus the new and changed passages. Complaint material was checked against sources/complaint.txt. article.md is the report, published verbatim.
 
 ## Required changes
 None.
 
+## First-pass items
+All 13 were made: the leverage passage (1), the March 8 confirmation and paperwork request (2), the March 17 order (3), "treatment of the underlying sample" (4), Ye and three companies (5), the Bonfa permission line (6), the Billboard what-if (7), the reason for the rush (8), the outro (9), "after the request reached him" (10), the "tried repeatedly to settle" wording (11), "Neither artist speaks" (12), and naming Variety and The Hollywood Reporter (13).
+
 ## Disputed (needs a ruling)
-None.
+- None.
 
 ## Coverage
-- q1 (dispute): Chapters 1, 2, 3, 5, 6 ✓
-- q2 (precedent): Chapter 4 ✓
-- q3 (two clearances): Chapters 2 and 5 ✓
-- q4 (money): Chapters 3 and 5, unknowns stated ✓
-- q5 (breakdown): Chapter 6 ✓
-- q6 (how pros mess up): Chapter 3 and 6 ✓
-- q7 (personal vs legal): Chapter 6 ✓
-- q8 (cautionary tale): Chapter 6 ✓
-- Intro reads every part of Ben's question ✓
-- Unavailable sources mentioned on air (no Doechii/Capitol/UMG/Top Dawg statement, license drafts and emails, Billboard syndicated copy, NPR, court opinion summaries) ✓
+- q1: Chapters 1-2 and 5. Answered.
+- q2: Chapters 4-5. Answered.
+- q3: Chapter 2. Answered.
+- q4: Chapters 3-5. Answered.
+- q5: Chapters 3-4. Answered.
+- q6: Chapters 2-6. Answered.
+- q7: Chapter 6. Answered.
+- q8: Chapter 6 and outro. Answered.
+- Intro reads every part of the question: yes.
+- Every unavailable source in outline.md is mentioned on air: yes.
 
-## Notes for next time (optional)
-- "Late nineties" for Bitter Sweet Symphony and "an Australian music outlet" for The Music Network are true but not in the notes (q2 mentions a 1997-era settlement). Add to notes if reused.
-- Script says "not re-played" where S9 says "interpolated"; acceptable paraphrase.
+## Article
+No change. article.md is identical to research/report.md (checked in the first pass). Report errors are listed in research/verification.md.
+
+## Notes for next time (optional, not blocking)
+- "That February Grammy win" (Chapter 4) means February 2025. Adding the year would keep it apart from the 2026 thank-you.
+- "Billboard's, ... and The Hollywood Reporter's stories among them" repeats "stories".
+- Outside this check's scope: episode.json mentions precedents "from Biz Markie", who is not in the script.
 
 VERDICT: PASS

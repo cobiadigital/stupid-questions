@@ -4,7 +4,7 @@
   "subtitle": "Two copyrights, two days, and one word that meant different things to different people.",
   "short_name": "The Gotye-Doechii sample case",
   "description_short": "A Grammy thank-you for \"clearing the sample\" and a federal lawsuit ten months later. What does \"cleared\" actually mean when a hit is built on someone else's recording?",
-  "description_long": "In February 2026 Doechii thanked Gotye for clearing the sample behind her song \"Anxiety.\" In December, Gotye sued. Working from the complaint and press reports, this episode follows the emails, the offers and the go-betweens, explains the two copyrights every recorded song carries, revisits the big sampling precedents from Biz Markie to \"Bitter Sweet Symphony,\" and asks whether this is a personal feud or a paperwork problem. Most of the negotiation detail is allegation from one side.",
+  "description_long": "In February 2026 Doechii thanked Gotye for clearing the sample behind her song \"Anxiety.\" In December, Gotye sued. This episode follows the clearance emails quoted in the complaint, explains the two copyrights every recorded song carries, looks at what earlier sampling fights can tell us, and asks whether this is a personal feud or a legal hurdle. A complaint is one side's account, and no court has ruled on it.",
   "categories": [
     "Music",
     "Law",
@@ -16,20 +16,20 @@
     "sampling",
     "sample clearance",
     "copyright",
-    "master rights",
-    "publishing",
+    "master recording",
+    "music publishing",
     "Anxiety",
     "Somebody That I Used to Know",
-    "Bitter Sweet Symphony"
+    "Top Dawg Entertainment"
   ],
-  "theme": "\"Cleared\" is a word people say, not a contract: one hit had two sets of rights, one got sorted and one didn't, and a record that went out before the paperwork left a celebrated sample unpaid and headed for court.",
+  "theme": "A sample isn't cleared when the people who want it say so, or when the person using it says thank you; it's cleared when the owner signs, and a hit can live its whole life in the gap between those two things.",
   "question_display": "The news has portrayed the Dec 11 lawsuit between Gotye and Doechii as if \"Somebody That I Used to Know\" was used without permission. The details paint a very interesting picture of the current legal situation of sampling in music creation.\n\n- From reports and court filings, what is this dispute about?\n- What is the legal precedent for claiming royalties for a song that uses your previously produced content (the Rolling Stones and \"Bitter Sweet Symphony,\" etc.)?\n- Explain the two lines of clearance (publishing and master).\n- How much money is at stake (streams, physical copies, licensing, etc.)?\n- What are the possible explanations for the breakdown in dealmaking?\n- How do two A-list artists with labels and lawyers mess up so badly?\n- Is this a personal issue, or a legal hurdle that is being portrayed in the media as a personal slight?\n- What is the cautionary tale for artists in the future?",
   "shape": "narrative",
-  "research_date": "2026-12-14",
+  "research_date": "2026-12-24",
   "read_time_minutes": 30,
-  "listen_time_minutes": 25,
+  "listen_time_minutes": 29,
   "youtube_title": "Gotye vs. Doechii: What Does \"Cleared\" Really Mean?",
-  "youtube_description": "Doechii thanked Gotye for clearing the sample on \"Anxiety.\" Ten months later, he sued. We go through the complaint, the emails and the legal precedents to ask what \"cleared\" actually means, and why two copyrights make all the difference.",
+  "youtube_description": "Doechii thanked Gotye for clearing the sample on \"Anxiety.\" Ten months later, he sued. We go through the emails quoted in the complaint, the two copyrights in every recorded song and some earlier sampling fights to ask what \"cleared\" actually means.",
   "youtube_tags": [
     "Gotye",
     "Doechii",
@@ -43,50 +43,59 @@
   ],
   "chapters": [
     {
-      "title": "Thank You to Gotye",
-      "description": "A Grammy thank-you and a lawsuit ten months apart, and the two artists behind them."
+      "title": "Thank you for clearing the sample",
+      "description": "A Grammy thank-you, a federal lawsuit ten months later, and the question of what was actually agreed."
     },
     {
-      "title": "Urgent and Unique",
-      "description": "An email two days before release, and the two kinds of rights every sample needs."
+      "title": "Urgent and unique",
+      "description": "A clearance request arrives just before release, and we look at the two kinds of rights a sample involves."
     },
     {
-      "title": "Release First, Paper Later",
-      "description": "The offers, counteroffers and go-betweens, as told by the complaint."
+      "title": "Fifteen points and four hundred dollars",
+      "description": "The offers and counteroffers, as told by the complaint, translated into plain English."
     },
     {
-      "title": "Get a License or Do Not Sample",
-      "description": "The landmark sampling cases and Gotye's own history with a sample."
+      "title": "Not approved at this time",
+      "description": "Weeks of follow-up after release, and the legal question of whether emails can make a deal."
     },
     {
-      "title": "The Half That Was Cleared",
-      "description": "What the public registry shows, what the lawsuit asks for, and what is at stake."
+      "title": "Solely responsible",
+      "description": "The lawsuit, the public statements that followed, and earlier fights over borrowed music."
     },
     {
-      "title": "Personal, or Paperwork?",
-      "description": "Reading the record for feud versus process, and what artists can take from it."
+      "title": "Two downbeats and two offbeats",
+      "description": "Feud or legal hurdle, and what artists can take from the case."
     }
   ],
-  "show_notes": "Doechii thanked Gotye backstage at the Grammys for clearing the sample on \"Anxiety.\" Ten months later Gotye filed suit, saying it was never cleared. Working from the complaint and press coverage, we ask what \"cleared\" means, how a hit can have two sets of rights, and whether this is a personal feud or a paperwork failure. Almost all negotiation details are allegations from Gotye's side; the defendants have not responded in court.\n\nTopics covered\n\n- The Grammy thank-you and the December 2026 complaint\n- Publishing versus master: the two lines of clearance\n- The March 2025 offers and the chain of go-betweens\n- Biz Markie, \"Bitter Sweet Symphony,\" Bridgeport and the \"Vogue\" case\n- What the songwriting registry shows, and the money at stake\n- Feud or paperwork, and the cautionary tale",
+  "show_notes": "Doechii thanked Gotye at the Grammys for clearing the sample on \"Anxiety.\" Ten months later, Gotye filed suit, saying he had not been paid for it. We follow the clearance trail and ask whether this is a personal feud or a legal hurdle. The negotiation details come largely from the plaintiffs' complaint, and no court has ruled.\n\nTopics covered\n\n- The Grammy thank-you and the December 2026 lawsuit\n- Publishing and master: the two lines of clearance\n- The March 2025 offers, counteroffers and go-betweens\n- When an email exchange might, or might not, make a license\n- \"Bitter Sweet Symphony\" and other sampling and song-use fights\n- What is at stake, and what the public does not know\n- The defendants' public statements\n- The cautionary tale for artists",
   "unavailable_sources": [
-    "Billboard's June 2025 story on \"Anxiety\" (read only through a syndicated copy)",
-    "NPR's report on the \"Bitter Sweet Symphony\" saga"
+    "Billboard's story on the defendants' December 2026 statements (statements quoted via other outlets)",
+    "Rolling Stone's story on the statements",
+    "Variety's story on the statements",
+    "The Hollywood Reporter's story on the statements",
+    "ELLE's May 2025 interview with Doechii (seen only through other sites quoting it)",
+    "The court docket after December 13, 2026"
   ],
   "lexicon": [
     {
       "term": "Gotye",
       "say": "GO-tee-ay",
-      "note": "Stage name of Wouter De Backer; Belgian-Australian, pronounced like the French 'Gauthier'. Recurs if the show returns to him."
-    },
-    {
-      "term": "Bonfá",
-      "say": "bon-FAH",
-      "note": "Brazilian guitarist Luiz Bonfá."
+      "note": "Stage name of Wouter De Backer; pronounced like the French 'Gauthier'. Recurs if the show returns to him."
     },
     {
       "term": "Doechii",
       "say": "DOH-chee",
-      "note": "Rapper Jaylah Hickmon; two syllables, the double i is silent."
+      "note": "Rapper Jaylah Hickmon. Recurs if the show returns to her."
+    },
+    {
+      "term": "Bonfa",
+      "say": "bohn-FAH",
+      "note": "Brazilian guitarist Luiz Bonfa (Bonfá)."
+    },
+    {
+      "term": "Wouter",
+      "say": "VOW-ter",
+      "note": "Gotye's Dutch-origin first name."
     }
   ],
   "image": {
