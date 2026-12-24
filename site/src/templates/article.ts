@@ -46,6 +46,15 @@ function renderChapters(chapters: Chapter[]): string {
 
 // Ben's question (lightly copy-edited at packaging). Plain text with "- " list lines;
 // everything is escaped, nothing is rendered as HTML.
+// Narration moved from ElevenLabs to Google Gemini TTS on 2026-12-24, and
+// every episode (re)published since then is Gemini-voiced. Report episodes
+// name their voice in a credit line under the article.
+const GEMINI_TTS_FROM = "2026-12-24";
+
+export function narratedByElevenLabs(publishDate: string | null | undefined): boolean {
+  return !!publishDate && publishDate < GEMINI_TTS_FROM;
+}
+
 export function renderQuestion(question: string | null | undefined): string {
   if (!question || !question.trim()) return "";
   const blocks: string[] = [];
@@ -150,10 +159,10 @@ export function articlePage(
             class="inline-flex items-center gap-1 text-blue-600 hover:text-blue-800 font-medium">
             Discuss on Bluesky &rarr;
           </a>
-          <a href="https://try.elevenlabs.io/al2p2usj5fxp"
+          ${narratedByElevenLabs(article.publish_date) ? `<a href="https://try.elevenlabs.io/al2p2usj5fxp"
             class="inline-flex items-center gap-1 text-gray-500 hover:text-gray-700">
             Voice by ElevenLabs
-          </a>
+          </a>` : ""}
         </div>
       </footer>
     </article>`;
