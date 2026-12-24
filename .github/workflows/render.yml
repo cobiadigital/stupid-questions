@@ -57,7 +57,7 @@ jobs:
       - name: Check secrets are set
         run: |
           missing=()
-          for name in ELEVENLABS_API_KEY GOOGLE_API_KEY; do
+          for name in GOOGLE_API_KEY; do
             [ -n "${!name}" ] || missing+=("$name")
           done
           if [ "${{ inputs.publish }}" = "true" ]; then

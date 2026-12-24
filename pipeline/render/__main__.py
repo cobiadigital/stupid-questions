@@ -9,7 +9,8 @@ Reads episodes/<slug>/script.md and episode.json (which must pass
 committed) and render.json (committed). TTS is cached per segment on a hash
 of its exact text, so reruns only pay for what changed.
 
-Environment: ELEVENLABS_API_KEY, ELEVENLABS_VOICE_ID, GOOGLE_API_KEY; and for
+Environment: GOOGLE_API_KEY (cover, and Gemini narration), ELEVENLABS_API_KEY
+and ELEVENLABS_VOICE_ID (only when config/voice.json picks ElevenLabs); and for
 --publish: CF_ACCOUNT_ID, CF_API_TOKEN, CF_D1_DATABASE_ID, R2_ACCESS_KEY_ID,
 R2_SECRET_ACCESS_KEY, optional CF_R2_BUCKET and SITE_URL.
 """
@@ -96,7 +97,8 @@ def render(d: Path, *, redo_image: bool = False, skip_image: bool = False) -> di
 
     # Refuse to start narration that would cross the ceiling.
     chars = pending_chars(plan)
-    projected = log.total() + costs.price_usage({"tts_characters": chars}, "elevenlabs", log.prices)
+    service = tts.cost_service()
+    projected = log.total() + costs.price_usage({"tts_characters": chars}, service, log.prices)
     if chars and projected > float(log.prices.get("ceiling_usd") or 0):
         raise costs.CostCeilingExceeded(projected, float(log.prices["ceiling_usd"]))
 
@@ -105,7 +107,7 @@ def render(d: Path, *, redo_image: bool = False, skip_image: bool = False) -> di
         print(f"tts: {path.name}", flush=True)
         billed += tts.synthesize_cached(text, path)
     if billed:
-        log.record("tts", "elevenlabs", {"tts_characters": billed})
+        log.record("tts", service, {"tts_characters": billed})
 
     final = audio_dir / f"{d.name}.mp3"
     chapters = [(script.chapters[i][0], plan[1 + 2 * i][1], plan[2 + 2 * i][1])

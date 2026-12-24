@@ -28,7 +28,7 @@ COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 # Stage outputs in order, for `status`.
 STAGES = [
     ("question", "question.md"),
-    ("research", "research/sources.md"),
+    ("research", "research/sources.md"),  # report mode: report intake writes it
     ("digest", "research/digest.md"),
     ("story_editor", "outline.md"),
     ("writer", "script.md"),
@@ -131,7 +131,16 @@ def episode_dir(slug_or_path: str) -> Path:
     return EPISODES_DIR / slug_or_path
 
 
-def new_episode(slug: str, question: str, root: Path = EPISODES_DIR) -> Path:
+REPORT = "research/report.md"
+
+
+def is_report_mode(d: Path) -> bool:
+    """True when the episode started from a Gemini Deep Research report."""
+    return (d / REPORT).exists()
+
+
+def new_episode(slug: str, question: str, root: Path = EPISODES_DIR,
+                report: str | None = None) -> Path:
     if not SLUG_RE.match(slug):
         raise ValueError("slug must be lowercase words joined by hyphens")
     if not question.strip():
@@ -141,6 +150,12 @@ def new_episode(slug: str, question: str, root: Path = EPISODES_DIR) -> Path:
         raise FileExistsError(f"{d} already exists")
     (d / "research").mkdir(parents=True)
     (d / "question.md").write_text(question.strip() + "\n", encoding="utf-8")
+    if report is not None:
+        if not report.strip():
+            raise ValueError("report is empty")
+        # The report is published as the article exactly as Ben exported it.
+        (d / REPORT).write_text(report, encoding="utf-8")
+        (d / "article.md").write_text(report, encoding="utf-8")
     CostLog(d).new_run()
     return d
 
@@ -158,6 +173,9 @@ def check(d: Path) -> list[str]:
             problems.append(f"missing {rel}")
     if problems:
         return problems
+
+    if is_report_mode(d) and (d / "article.md").read_bytes() != (d / REPORT).read_bytes():
+        problems.append("article.md must be the Deep Research report verbatim (research/report.md)")
 
     fc = (d / "factcheck.md").read_text(encoding="utf-8").strip().splitlines()
     if not fc or fc[-1].strip() != "VERDICT: PASS":
@@ -231,6 +249,8 @@ def main(argv: list[str] | None = None) -> int:
     g = p.add_mutually_exclusive_group(required=True)
     g.add_argument("--question-file")
     g.add_argument("--question")
+    p.add_argument("--report-file", help="Gemini Deep Research report (.md): becomes research/report.md "
+                                        "and, verbatim, article.md")
     for name in ("status", "check"):
         p = sub.add_parser(name)
         p.add_argument("episode", help="slug or folder")
@@ -239,7 +259,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "new":
         q = Path(args.question_file).read_text(encoding="utf-8") if args.question_file else args.question
         try:
-            d = new_episode(args.slug, q)
+            report = Path(args.report_file).read_text(encoding="utf-8") if args.report_file else None
+            d = new_episode(args.slug, q, report=report)
         except (ValueError, FileExistsError) as e:
             print(f"error: {e}", file=sys.stderr)
             return 2

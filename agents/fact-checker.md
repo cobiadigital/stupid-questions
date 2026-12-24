@@ -29,6 +29,12 @@ units and years.
 
 Where a note is ambiguous, check the source itself if you can reach it.
 
+**From a Deep Research report** (`research/report.md` exists): check only
+`script.md`. `article.md` is the report, published verbatim, so don't ask
+for changes to it. If you find the report itself wrong on a point (and
+`research/verification.md` doesn't already list it), add it there under
+`## Errors in the report` so the producer can tell Ben before publish.
+
 ## 2. Check coverage
 
 List each sub-question from `question.md` and the chapter that answers it. A

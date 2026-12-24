@@ -86,6 +86,46 @@ class ChunkTests(unittest.TestCase):
     def test_repo_voice_config_is_valid_json(self):
         self.assertIsInstance(tts.voice_id(), str)
 
+    def test_provider_and_voice_key(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "voice.json"
+            self.assertEqual(tts.provider(path), "elevenlabs")  # no file
+            path.write_text('{"provider": "Gemini", "gemini": {"voice": "Kore"}}')
+            self.assertEqual(tts.provider(path), "gemini")
+            self.assertEqual(tts.gemini_settings(path)["voice"], "Kore")
+            self.assertEqual(tts.cost_service(path), "gemini-3.8-flash-tts")
+            path.write_text('{"provider": "say"}')
+            with self.assertRaises(RuntimeError):
+                tts.provider(path)
+
+    def test_repo_voice_config_is_priced(self):
+        prices = json.loads((costs.REPO_ROOT / "config" / "prices.json").read_text())
+        self.assertIn(tts.cost_service(), prices["services"])
+
+    def test_changing_voice_changes_digest(self):
+        a = tts.digest("hello")
+        with mock.patch.object(tts, "gemini_settings",
+                               return_value={"model": "m", "voice": "Other", "style": ""}), \
+             mock.patch.object(tts, "provider", return_value="gemini"):
+            self.assertNotEqual(tts.digest("hello"), a)
+
+    @unittest.skipUnless(HAVE_FFMPEG, "needs ffmpeg")
+    def test_gemini_wav_chunks_become_one_mp3(self):
+        def fake_wav(text, settings):
+            secs = max(1.0, len(text) / 20)
+            r = subprocess.run(["ffmpeg", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
+                                "-t", f"{secs:.2f}", "-f", "wav", "-"], check=True, capture_output=True)
+            return r.stdout
+        text = "\n\n".join("Sentence number %d is right here." % i for i in range(150))
+        with tempfile.TemporaryDirectory() as tmp, \
+             mock.patch.object(tts, "provider", return_value="gemini"), \
+             mock.patch.object(tts, "_gemini_request", side_effect=fake_wav) as req:
+            out = Path(tmp) / "seg.mp3"
+            billed = tts.synthesize(text, out)
+            self.assertEqual(billed, sum(len(c) for c in tts.chunk_text(text, tts.GEMINI_MAX_CHARS)))
+            self.assertGreater(req.call_count, 1)
+            self.assertGreater(audio.duration(out), len(text) / 40)
+
 
 class ImagePromptTests(unittest.TestCase):
     def test_prompt_uses_fixed_style_and_episode_subject(self):
