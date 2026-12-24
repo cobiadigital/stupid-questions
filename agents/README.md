@@ -8,6 +8,7 @@ can tune them from his phone after listening to an episode.
 |---|---|---|
 | Research, tangents, digest and gap check | `research.md` | Sonnet 5.5 |
 | Report intake (instead of research, when Ben sends a Gemini Deep Research `.md`) | `report-intake.md` | Sonnet 5.5 |
+| Report adapter (report mode: the report read aloud, tables narrated; replaces story editor and writer) | `report-adapter.md` | Sonnet 5.5 |
 | Story editor | `story-editor.md` | Opus 5.5 |
 | Writer | `writer.md` | Opus 5.5 |
 | Fact-check and coverage | `fact-checker.md` | Sonnet 5.5 (Opus rules on disputes) |

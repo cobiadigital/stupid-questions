@@ -328,6 +328,23 @@
       "estimated": false,
       "prices_version": "2026-12-24",
       "recorded_at": "2026-12-24T20:17:17Z"
+    },
+    {
+      "run_id": "20261224T192814Z-841e1b",
+      "stage": "writer",
+      "model": "claude-sonnet-5-5",
+      "input_tokens": 17503,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "output_tokens": 11975,
+      "web_searches": 0,
+      "tts_characters": 0,
+      "images": 0,
+      "usd": 0.154756,
+      "billing": "subscription",
+      "estimated": true,
+      "prices_version": "2026-12-24",
+      "recorded_at": "2026-12-24T20:48:12Z"
     }
   ]
 }

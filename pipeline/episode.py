@@ -167,8 +167,11 @@ def status(d: Path) -> list[tuple[str, bool]]:
 def check(d: Path) -> list[str]:
     """Problems that would stop a render. Empty list means ready."""
     problems: list[str] = []
-    for rel in ("question.md", "research/sources.md", "outline.md", "script.md",
-                "article.md", "factcheck.md", "episode.json"):
+    required = ["question.md", "research/sources.md", "outline.md", "script.md",
+                "article.md", "factcheck.md", "episode.json"]
+    if is_report_mode(d):
+        required.remove("outline.md")  # report-adapter.md has no story editor
+    for rel in required:
         if not (d / rel).exists():
             problems.append(f"missing {rel}")
     if problems:

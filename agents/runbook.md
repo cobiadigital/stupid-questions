@@ -23,11 +23,15 @@ standing instruction to use subagents for these stages.
 - **From a Gemini Deep Research report**: Ben ran Deep Research himself and
   exported the result from Google Docs as `.md`. The report **is** the
   article: it is published word for word as `article.md`. It replaces stage 1
-  (use `report-intake.md` instead of `research.md`), and the writer writes
-  only `script.md`, under all the usual rules. Ben may send the file in the
+  (use `report-intake.md` instead of `research.md`). There is no story
+  editor or writer: `report-adapter.md` turns the report itself into
+  `script.md`, in the report's own words, and the fact-checker checks that
+  adaptation. Ben may send the file in the
   thread, attach it, or share it through Google Drive (read it with the
   Drive connector's download tool, as markdown). Save his message's question,
-  or the report's own question if he gives none, as `question.md`.
+  or the report's own question if he gives none, as `question.md`. When
+  he gives none, packaging sets `question_by_ben: false` so nothing credits
+  the wording to him.
 
 ## Stages
 
@@ -36,6 +40,7 @@ standing instruction to use subagents for these stages.
 | 0 | Set up | this file | producer | `question.md`, `costs.json` |
 | 1 | Research | `research.md` | Sonnet | `research/` |
 | 2 | Digest and steer window | `research.md` | Sonnet, then producer | `research/digest.md` |
+| 3–4 | Report adapter (report mode, replaces 3 and 4) | `report-adapter.md` | Sonnet | `script.md` |
 | 3 | Story editor | `story-editor.md` | **Opus** | `outline.md` |
 | 4 | Writer | `writer.md` | **Opus** | `script.md`, `article.md` |
 | 5 | Fact-check and coverage | `fact-checker.md` | Sonnet (Opus rules on disputes) | `factcheck.md` |
@@ -92,6 +97,9 @@ After the window, the producer says one line in the thread ("Writing now. Next
 you'll hear it.") and from here on posts nothing about content.
 
 ### 3–6. Story editor, writer, fact-check, packaging
+
+From a report, skip the story editor and writer: run `report-adapter.md`
+(Sonnet) instead, then the fact-checker and packaging as below.
 
 Run each stage's subagent in order with its brief. Each brief ends with the
 command that logs its cost. After the fact-check:
