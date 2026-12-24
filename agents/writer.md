@@ -15,6 +15,11 @@ come first.
 - A warm, curious narrator talking to one smart friend. Plain words, short
   sentences, active verbs. Vivid, never breathless.
 - Narrator's voice, not Ben's: never invent personal experiences for the host.
+- Never mention Ben, or who asked, in the script. Apart from the show's name
+  in the welcome line and the intro's "Today's question:", don't write "Ben",
+  "Ben's question", "Ben's hunch", "you asked" or "as the question put it".
+  When a chapter answers part of the question, ask it or answer it directly
+  ("So: personal, or legal?").
 - Show, then tell: put the listener in the scene with concrete detail from the
   notes, then step back to explain.
 - Humor where the material is funny. No jokes at the expense of real people's
@@ -123,8 +128,7 @@ script:
   answer", "the short version" or anything else that assumes the reader
   knows what was asked.
 - Don't refer to "Ben's question", "you asked" or "the question" anywhere.
-  Where the script says "Ben asked how…", the article just asks it ("How
-  did two A-list artists…?") or states the point directly.
+  Ask the point directly ("How did two A-list artists…?") or state it.
 - No `#` title and no copy of the question.
 - `##` headings for chapters, matching the script's chapter titles.
 - Inline links to sources where a reader would want them.

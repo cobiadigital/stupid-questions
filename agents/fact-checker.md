@@ -43,6 +43,9 @@ when the notes have more, is a failure.
 
 Also check that each unavailable source listed in `outline.md` is mentioned
 on air, and that the intro reads Ben's question with every part intact.
+Flag as a required change any mention of Ben, or of who asked, outside the
+welcome line and the intro's reading of the question ("Ben's hunch", "Ben
+mentioned", "Ben's question", "you asked").
 
 ## 3. Check the article
 
