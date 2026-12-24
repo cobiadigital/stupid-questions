@@ -23,6 +23,8 @@
   ],
   "theme": "Eighteenth-century Britain's upheavals were the engine of its literature, and its greatest writers argued back.",
   "question_display": "What was the literary world of eighteenth-century London like for Alexander Pope, Jonathan Swift and John Gay, and what became of it in the hands of Samuel Johnson and Oliver Goldsmith?\n\n- Who were Pope, Swift and Gay, and what did they do together?\n- What was going on in London around them (print, party politics, coffeehouses, the South Sea Bubble)?\n- How did writers actually make money?\n- How had Britain changed by the time Johnson and Goldsmith came along?\n- What did Johnson and Goldsmith think of the older three, and what did they keep or change?",
+  "question_by_ben": false,
+  "script_model": "claude-opus-5-6",
   "shape": "explainer",
   "research_date": "2026-12-24",
   "read_time_minutes": 30,
@@ -41,28 +43,12 @@
   ],
   "chapters": [
     {
-      "title": "Satire, Commerce, and Moral Order",
-      "description": "Three satirists and the London that made them."
-    },
-    {
       "title": "The Scriblerian Triumvirate",
-      "description": "A club of wits, and what set its members apart."
+      "description": "Pope, Swift and Gay, the club they formed, and what set each of them apart."
     },
     {
-      "title": "Print, Coffeehouses, and Grub Street",
-      "description": "Press freedom, copyright, coffeehouses and hack writing."
-    },
-    {
-      "title": "Party Warfare and Walpole's Oligarchy",
-      "description": "How a change of monarch turned literature into opposition."
-    },
-    {
-      "title": "Ancients, Moderns, and the Augustan Age",
-      "description": "The quarrel over old and new learning, and what \"Augustan\" means."
-    },
-    {
-      "title": "The South Sea Shock of 1720",
-      "description": "National debt, the Bubble, and what it did to each of the three."
+      "title": "The Early Eighteenth-Century Crucible",
+      "description": "Print, party warfare, the quarrel over old and new learning, and the South Sea crash of 1720."
     },
     {
       "title": "The Political Economy of Authorship",
@@ -70,19 +56,11 @@
     },
     {
       "title": "A Transformed Britain",
-      "description": "War, enclosure, circulating libraries and the rise of feeling."
+      "description": "War, enclosure, circulating libraries and the rise of feeling after 1745."
     },
     {
-      "title": "Samuel Johnson, the Moral Arbiter",
-      "description": "Johnson's early career, his criticism, and his verdicts on Pope, Swift and Gay."
-    },
-    {
-      "title": "Oliver Goldsmith and Laughing Comedy",
-      "description": "Goldsmith's village, his vicar and his fight for laughing comedy."
-    },
-    {
-      "title": "Five Writers, Side by Side",
-      "description": "The five writers compared by standing, income, work and targets."
+      "title": "Johnson and Goldsmith",
+      "description": "What the next generation thought of the last, and how all five writers compare."
     },
     {
       "title": "An Enduring Literary Lineage",
@@ -201,6 +179,16 @@
       "term": "opera seria",
       "say": "opera SEH-ree-uh",
       "note": "Italian serious opera"
+    },
+    {
+      "term": "con amore",
+      "say": "kon ah-MOR-ay",
+      "note": "Italian: with love"
+    },
+    {
+      "term": "la bagatelle",
+      "say": "lah bag-uh-TELL",
+      "note": "French"
     },
     {
       "term": "knockt",
