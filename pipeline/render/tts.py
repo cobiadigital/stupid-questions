@@ -162,7 +162,9 @@ def _gemini_request(text: str, settings: dict) -> bytes:
     key = os.environ.get("GOOGLE_API_KEY", "")
     if not key:
         raise RuntimeError("GOOGLE_API_KEY must be set for Gemini narration")
-    client = genai.Client(api_key=key)
+    # TTS fields (speechConfig, speechMetadata) exist only in v1beta; the SDK's
+    # default v1 endpoint rejects them as unknown.
+    client = genai.Client(api_key=key, http_options=types.HttpOptions(api_version="v1beta"))
     part = types.Part(text=text)
     if settings["style"]:
         part.speech_metadata = types.SpeechMetadata(style=settings["style"])
