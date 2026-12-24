@@ -1,4 +1,10 @@
 {
+  "provider": "gemini",
+  "gemini": {
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Aoede",
+    "style": "A warm, curious podcast host telling a true story. Unhurried and conversational."
+  },
   "elevenlabs_voice_id": "R3QJYqqioGZ3Zw1ia9En",
-  "note": "The show's ElevenLabs narrator voice (ElevenLabs > Voices > the voice > Copy voice ID). Empty means use the ELEVENLABS_VOICE_ID secret."
+  "note": "provider is gemini or elevenlabs. Gemini voices are listed at ai.google.dev/gemini-api/docs/speech-generation; keep style short, long direction makes the voice drift. Changing provider, voice or style re-records every segment on the next render. elevenlabs_voice_id: ElevenLabs > Voices > the voice > Copy voice ID; empty means use the ELEVENLABS_VOICE_ID secret."
 }
