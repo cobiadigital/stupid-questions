@@ -2,6 +2,8 @@
 
 ## Errors in the report
 
+Seven corrections (these plus "proper words in proper places", given back to Swift) were applied to report.md and article.md, pending Ben's OK.
+
 The article publishes these verbatim. The script should follow the source.
 
 **1. Watt's condenser (plain wrong)**
@@ -14,70 +16,49 @@ The article publishes these verbatim. The script should follow the source.
 - Source: the passage was left out of the early editions and not included until 1899 [S231]. So it was not in the 1726 book at all, and Faulkner was not alone.
 - Suggested: "Swift wrote that victory into Part III of *Gulliver's Travels* ... an allegory so sensitive that it was left out of the book in 1726 and not printed until 1899."
 
-**3. Odyssey earnings (overstated)**
-- Report: "roughly another **£5,000 net** from the *Odyssey* (1725–1726, even after paying collaborators Elijah Fenton £200 and William Broome £400)"; the table adds "~£10,000 net from Homer".
-- Source: copyright money and subscriptions brought "the translators' total to about 4,500l."; Pope paid Broome £500 and Fenton probably £200 [S214]. That leaves Pope about £3,800. Wikipedia does give "approximately £5,000" [S249], so the sources differ on the total, but the £5,000 is not net of the collaborators on the DNB figures.
-- Suggested: "and several thousand more from the *Odyssey* (1725-1726), after paying his collaborators William Broome and Elijah Fenton"; table: "~£9,000 from Homer".
-
-**4. Iliad subscribers (minor)**
+**3. Iliad subscribers (minor)**
 - Report: "Pope's roughly 575 to 657 noble and gentry subscribers"
 - Source: "The subscribers were five hundred and seventy-five." and "The copies for which subscriptions were given were six hundred and fifty-four" [S114].
 - Suggested: "Pope's 575 subscribers, who took 654 sets"
 
-**5. South Sea rise (minor)**
+**4. South Sea rise (minor)**
 - Report: "South Sea stock climbed to £310 by early April and surged tenfold to an unsustainable peak near £1,000"
-- Source: £128 in January, £175 in February, £330 in March, £1,000 in early August [S94]. From January that is about eightfold.
+- Source: £128 in January, £175 in February, £330 in March, £1,000 in early August [S94]. From January that is about eightfold (a tenfold rise needs a starting point near £100).
 - Suggested: "South Sea stock climbed from £128 in January to a peak near £1,000"
 
-**6. Johnson's journey (minor)**
-- Report: "Samuel Johnson—who walked to London in 1737"
-- Source: Johnson and Garrick set out together on 2 March 1737; Garrick later said "we rode and tied" (sharing a horse, taking turns to ride and walk), which the editor treats as some embellishment [S220].
-- Suggested: "who came to London in 1737"
-
-**7. Senate of Lilliput (overstated)**
-- Report: "Upon arriving in London in 1737 with his former pupil David Garrick, he disguised parliamentary coverage for *The Gentleman's Magazine* as "Debates in the Senate of Lilliput""
-- Source: Boswell says William Guthrie wrote the debates first; Johnson revised them and later did them whole [S221]. The device was the magazine's, not Johnson's.
-- Suggested: "In London he went to work on *The Gentleman's Magazine*'s thinly disguised parliamentary reports, the "Debates in the Senate of Lilliput," an unmistakable Swiftian borrowing"
-
-**8. Drapier's coinage (overstated)**
+**5. Drapier's coinage (overstated)**
 - Report: "a patent to mint debased copper coinage for Ireland"
 - Source: the coins were alleged to be underweight and of poor material, but "assays had found they were not so" before Parliament approved them [S228]. Swift believed they were inferior.
 - Suggested: "a patent to mint copper coinage for Ireland, which the Irish believed was debased"
 
-**9. Drapier quotation joined (minor)**
-- Report: urging citizens to "refuse this filthy trash" *because* "It is no treason to rebel against Mr. Wood"
-- Source: both are in Letter I, as separate sentences; the "because" is the report's [S105].
-- Suggested: "urging Irish citizens to "refuse this filthy trash" and assuring them that "It is no treason to rebel against Mr. Wood""
-
-**10. Gay's lottery post (minor)**
-- Report: "a £150/year lottery commissionership with Whitehall lodgings (1722–1729)"
-- Source: the commissionership was "a post which he held from 1722 to 1731" [S210]. (Lodgings dates not checked.)
-- Suggested: "a £150-a-year lottery commissionership (1722-1731) and, for a time, Whitehall lodgings"
-
-**11. Twickenham (minor)**
+**6. Twickenham (minor)**
 - Report: "his leased Twickenham villa and famous grotto (from 1718)"
 - Source: "In 1719 he bought the lease of a house there" [S213].
 - Suggested: "(from 1719)"
 
-**12. What the Scriblerus Club was for (overstated)**
-- Report: "Whereas the Scriblerians assembled inside St. James's Palace under Tory ministerial sponsorship for partisan combat"
-- Source: the club's project was satire of false learning [S8], which the report's own first section also says.
-- Suggested: "under a Tory minister's patronage to mock false learning"
-
 ## Disputed or thin (not listed as errors)
 
+Moved down from the first-pass error list:
+- **Odyssey earnings.** Report: "roughly another £5,000 net ... even after paying collaborators Elijah Fenton £200 and William Broome £400". The DNB has about £4,500 as "the translators' total", with £500 to Broome and probably £200 to Fenton [S214], which would leave Pope about £3,800. Wikipedia gives Pope approximately £5,000 [S249]. The two cannot both be net figures; I cannot say which is right. A safe wording is "several thousand pounds more". The table's "~£10,000 net from Homer" depends on the same figure.
+- **Gay's lottery post.** Report: "(1722–1729)". The DNB has the commissionership 1722 to 1731 [S210]. The report's dates may refer to the Whitehall lodgings, which I did not check.
+- **Johnson "walked to London".** He and Garrick set out together [S220]; Garrick said "we rode and tied", which means partly walking.
+- **Senate of Lilliput.** Report says Johnson "disguised parliamentary coverage" under that name. William Guthrie wrote the debates first and Johnson took them over [S221]; the page does not say who chose the Lilliput name or when.
+- **Drapier quotations.** "refuse this filthy trash" and "It is no treason to rebel against Mr. Wood" are both in Letter I [S105] as separate sentences; the "because" joining them is the report's.
+- **Scriblerus "for partisan combat".** The club's project was satire of false learning [S8], though the DNB calls it "an informal association of the tory wits" [S62].
+
+Others:
+- **"proper words in proper places"** is Swift's own line, from A Letter to a Young Clergyman: "Proper words, in proper places, make the true difinition of a style." [S265]. The report puts it inside Johnson's praise without saying so. Whether Johnson quotes it in the Life of Swift is unknown (that Life was not readable). The script should give it to Swift.
 - £310 "by early April": [S94] has £330 in March, [S209] "almost £350" by end of April. Not reconciled.
-- Gay's advisers: the report has Pope and Swift urging him to "sell out and buy a secure annuity". In [S189] Swift and Pope advised an annuity, and friends later urged him to sell; Johnson says "His friends persuaded him to sell his share" without naming them [S208].
-- "on the exact same day": Boswell says London "came out on the same morning" as Pope's satire [S221]. Modern bibliographies may give dates a few days apart; I found nothing either way.
-- Beggar's Opera run: 62 nights [S235]; the Dunciad note Johnson quotes says sixty-three [S208].
-- Gay's estate: Johnson says three thousand pounds [S208]; DNB about £6,000 [S212]; Nokes "more than £6,000" [S217].
-- "deluge of authors": the words are in the voice of Martinus Scriblerus in the Dunciad's apparatus, not Pope in his own person [S244]. The text seen reads "a deluge of Authors covered the land".
-- Goldsmith "£100 a year under Ralph Griffiths ... and John Newbery": £100 a year confirmed for Newbery's Public Ledger only [S216].
-- Vicar "to Francis Newbery for £60": Boswell's account gives a bookseller and sixty pounds [S224]; the buyer's name not confirmed.
-- March 1756 arrest for £5 18s: a note in Boswell 1756 cites a letter to Richardson of 19 February 1756 [S226]; Harvard/Dickinson pages say March, about £5 [search only]. Exact date and sum not confirmed from the letter.
-- Goldsmith's Enquiry: report has "There cannot be perhaps imagined"; Black prints "there cannot perhaps be imagined" [S243]. May be an edition difference.
-- Garrick's couplet: report has "He wrote like an Angel, but talked like poor Poll"; the line begins "Who wrote like an angel" [S248].
-- Johnson's "querulous and fastidious, arrogant and malignant" is about Swift's discontent and how he writes of himself and others [S219].
+- Gay's advisers: in [S189] Lewis, Arbuthnot, Swift and Pope advised on what to do with his money, and friends later urged him to sell; Johnson does not name them [S208].
+- London and Pope's satire "on the exact same day": Boswell says "on the same morning" [S221]. No modern bibliographic dates found.
+- Beggar's Opera run: 62 nights [S235]; the Dunciad note says sixty-three [S208].
+- Gay's estate: Johnson £3,000 [S208]; DNB about £6,000 [S212]; Nokes "more than £6,000" [S217].
+- "deluge of authors": Scriblerus's voice, not Pope's own [S244]; the text seen reads "a deluge of Authors covered the land".
+- Goldsmith "£100 a year under Ralph Griffiths ... and John Newbery": confirmed for Newbery only [S216].
+- Enclosure "roughly 5.9 million acres": 18% confirmed [S277] and 22% [S149]; the acreage not seen. Parliament's page gives 6.8 million acres for 1604-1914 [S276].
+- Goldsmith's Enquiry: "cannot be perhaps imagined" (report) against "cannot perhaps be imagined" [S243]; may be an edition difference.
+- Garrick's couplet: report has "He wrote like an Angel, but talked like poor Poll"; [S248] has "Who wrote like an angel, and talk'd like poor Poll".
+- "The Bubble": the text read is headed "The South-Sea Project" and dated 1721 [S266].
 
 ## Spot checks
 
@@ -85,7 +66,7 @@ WebFetch returns text through a summarising step, so "confirmed" means the short
 
 | claim | source | result |
 |---|---|---|
-| "The Beggars Opera hath knockt down Gulliver..." (Swift to Gay, 1728) | none opened | **couldn't reach**. Do not voice without a source |
+| "The Beggars Opera hath knockt down Gulliver..." (Swift to Gay, 1728) | paderborn scan shows only the letter's heading | **couldn't reach**. Do not voice |
 | "too Philosophical for me" (Swift on Essay on Man) | none | couldn't reach |
 | Pope 4 ft 6 in | S37, S215 | confirmed (Reynolds's figure per DNB) |
 | "a deluge of authors" | S244 | confirmed in substance; speaker is Scriblerus |
@@ -109,13 +90,25 @@ WebFetch returns text through a summarising step, so "confirmed" means the short
 | Vanity: 15 guineas; "patron" for "garret" | S225, S26 | confirmed |
 | London: ten guineas; "He will soon be deterre" | S221 | confirmed |
 | Johnson on Pope: "frequent astonishment", "If Pope be not a poet", "penury of knowledge", "tuned the English tongue" | S218 | confirmed |
-| "most exquisite example of ludicrous poetry", "poetical wonder", "gave no pain to those who had provoked him" | none | couldn't reach (Pope life cut off) |
-| "borrowed so little", "proper words in proper places", "vigour of mind" | none | couldn't reach (Swift life cut off) |
+| "most exquisite example of ludicrous poetry" | S264 | confirmed |
+| "that poetical wonder ... no age or nation can pretend to equal"; "he gave no pain to those who had provoked him" | none | **couldn't reach** (long pages cut off at about 120,000 characters) |
+| "borrowed so little" | none | **couldn't reach** |
+| "vigour of mind" (Tale of a Tub) | S267, S268 | confirmed, said at The Club in 1775 (Boswell) |
+| "proper words in proper places" | S265 | Swift's own phrase; see above |
+| "querulous and fastidious, arrogant and malignant" | S267, S219 | confirmed |
 | "big men and little men" | S240 | confirmed |
 | Gay: "general favourite", "playfellow rather than a partner", highwaymen, "without any moral purpose" | S208 | confirmed (edition spells "housebreakers", "playhouse") |
 | Deserted Village closing four lines are Johnson's | S205 | confirmed |
 | Goldsmith's Enquiry bookseller sentence | S243 | confirmed (word order above) |
 | The Club, February 1764, Turk's Head, "Esto perpetua" | S154 | confirmed |
 | Scriblerus met at Arbuthnot's lodging, 1713-14 | S8 | confirmed |
+| "gulf where thousands fell" (The Bubble) | S266 | confirmed |
+| 16 March 1756 arrest for £5 18s | S263, S262 | confirmed; Richardson sent six guineas (the DNB prints 5l. 13s.) |
+| Vicar: Francis Newbery published it; Collins bought a third share for 20 guineas | S270, S258 | consistent with the report's £60 sale |
+| National debt £74.6m (1756), £132.6m (1763) | S272, S134 | confirmed |
+| Bank of England £1.2m at 8% | S19 | confirmed; the 27 July date not checked |
+| Donaldson v Becket, 22 February 1774 | S130 | confirmed |
+| Harley and the 1711 South Sea charter | S94 | confirmed (Lord Treasurer from May, charter in September) |
+| Pasquin at the Haymarket, 1736; Licensing Act 1737 | S278, S281 | confirmed |
 
-Not checked at all: war-debt and interest figures, enclosure acreage, country banks, London population, circulating-library figures (including the 40% estimate), Warton, Weinbrot, Colley, Goldgar, Cowan, Sitter, Williams and other modern-scholar quotations, the Bank of England loan terms, Donaldson v Becket.
+Not checked: London population 630,000/740,000; 5.9 million acres; country banks; debt interest £4.4m; circulating libraries (including the 40% estimate); Warton's quotation; Goldsmith's 24 November 1759 essay; Fielding's "H. Scriblerus Secundus" and the Historical Register; Weinbrot, Colley, Goldgar, Cowan, Sitter, Williams and other modern-scholar quotations.

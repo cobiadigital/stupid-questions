@@ -22,7 +22,7 @@ S1-S207 are the report's works-cited list in order (built by script). The report
 | S16 | View - Hansraj College | | | https://www.hansrajcollege.ac.in/hCPanel/uploads/elearning/elearning_document/CC_to_18_cen_poetry.pdf | other | via report |
 | S17 | Habermas and the English Public Sphere Reconsidered | | | https://journals.openedition.org/jihi/991?lang=it | other | via report |
 | S18 | Donaldson v. Becket - University of Glasgow Library Blog | | | https://universityofglasgowlibrary.wordpress.com/tag/donaldson-v-becket/ | other | via report |
-| S19 | History of the British national debt - Wikipedia | | | https://en.wikipedia.org/wiki/History_of_the_British_national_debt | reference | via report |
+| S19 | History of the British national debt - Wikipedia | | | https://en.wikipedia.org/wiki/History_of_the_British_national_debt | reference | full text |
 | S20 | The Hanoverian Succession and the Downfall of the Tory Party | | | https://www.alistairlexden.org.uk/news/hanoverian-succession-and-downfall-tory-party-tercentenary-essay | other | via report |
 | S21 | Alexander Pope :: People - The Grub Street Project | | | https://www.grubstreetproject.net/people/85/ | other | via report |
 | S22 | SUNY Potsdam | | | https://dspace.sunyconnect.suny.edu/bitstreams/80f638c4-4099-4e09-9a91-032912b6c9cb/download | other | via report |
@@ -32,7 +32,7 @@ S1-S207 are the report's works-cited list in order (built by script). The report
 | S26 | The Vanity of Human Wishes - Wikipedia | | | https://en.wikipedia.org/wiki/The_Vanity_of_Human_Wishes | reference | full text |
 | S27 | Goldsmith's "The Deserted Village" Analysis / PDF - Scribd | | | https://www.scribd.com/document/895959997/The-Deserted-Village-1770 | other | via report |
 | S28 | Analysis of She Stoops to Conquer / PDF - Scribd | | | https://www.scribd.com/document/976159388/She-Stoops-to-Conquer-1 | other | via report |
-| S29 | Financial costs of the Seven Years' War - Wikipedia | | | https://en.wikipedia.org/wiki/Financial_costs_of_the_Seven_Years%27_War | reference | via report |
+| S29 | Financial costs of the Seven Years' War - Wikipedia | | | https://en.wikipedia.org/wiki/Financial_costs_of_the_Seven_Years%27_War | reference | full text |
 | S30 | Scriblerus Club - Oxford Reference | | | https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100449300?p=emailA2OpsRP/1naEM&d=/10.1093/oi/authority.20110803100449300 | other | via report |
 | S31 | Describing eighteenth-century British satire - CentAUR | | | https://centaur.reading.ac.uk/82590/1/BULLARD%20Describing%20Satire%20%281%29.pdf | other | via report |
 | S32 | CATHOLIC ENCYCLOPEDIA: Alexander Pope - New Advent | | | https://www.newadvent.org/cathen/12258c.htm | other | via report |
@@ -76,7 +76,7 @@ S1-S207 are the report's works-cited list in order (built by script). The report
 | S70 | Swift's Remains (Chapter 6) - Reading Swift's Poetry | | | https://www.cambridge.org/core/books/reading-swifts-poetry/swifts-remains/59F2BC446455DF8D7C1F80842682CE92 | book | via report |
 | S71 | Top 49 papers published in the topic of Honour in 1981 - SciSpace | | | https://scispace.com/topics/honour-3vz51oxe/1981 | other | via report |
 | S72 | Fielding's theatrical career | | | https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/47A6D0DAC1CF7CCA79A3E349892C1534/9781139001427c02_p17-37_CBO.pdf/fieldings-theatrical-career.pdf | other | via report |
-| S73 | Licensing Act 1737 - Wikipedia | | | https://en.wikipedia.org/wiki/Licensing_Act_1737 | reference | via report |
+| S73 | Licensing Act 1737 - Wikipedia | | | https://en.wikipedia.org/wiki/Licensing_Act_1737 | reference | full text |
 | S74 | The Battle of the Books: History and Literature in the Augustan Age | | | https://dokumen.pub/the-battle-of-the-books-history-and-literature-in-the-augustan-age.html | other | via report |
 | S75 | Swift, The Battle of the Books - Jack Lynch | | | https://jacklynch.net/Texts/battle.html | other | via report |
 | S76 | The Battle of the Books in Modern English - AmblesideOnline | | | https://www.amblesideonline.org/battle-paraphrase | other | via report |
@@ -133,11 +133,11 @@ S1-S207 are the report's works-cited list in order (built by script). The report
 | S127 | Oliver Goldsmith / Penny's poetry pages Wiki / Fandom | | | https://pennyspoetry.fandom.com/wiki/Oliver_Goldsmith | other | via report |
 | S128 | Oliver Goldsmith / seamus dubhghaill | | | https://seamusdubhghaill.com/tag/oliver-goldsmith/ | other | via report |
 | S129 | An Enquiry Into the Present State of Polite Learning in Europe | | | https://books.google.com/books/about/An_Enquiry_Into_the_Present_State_of_Pol.html?id=70wJAAAAQAAJ | book | via report |
-| S130 | Donaldson v Becket - Wikipedia | | | https://en.wikipedia.org/wiki/Donaldson_v_Becket | reference | via report |
+| S130 | Donaldson v Becket - Wikipedia | | | https://en.wikipedia.org/wiki/Donaldson_v_Becket | reference | full text |
 | S131 | Donaldson v. Beckett - The History of Copyright | | | https://www.copyrighthistory.com/donaldson.html | other | via report |
 | S132 | the 250th anniversary of Donaldson v Beckett / Faculty of Laws | | | https://www.ucl.ac.uk/laws/events/2024/feb/recording-battle-booksellers-250th-anniversary-donaldson-v-beckett | other | via report |
 | S133 | Donaldson v. Beckett and the Cheap Literature Hypothesis | | | https://earlybookmarket.com/cheap-literature.html | other | via report |
-| S134 | HOLLOW VICTORY? BRITAIN'S PUBLIC DEBT AND THE SEVEN | | | https://www.ebhsoc.org/journal/index.php/ebhs/article/download/215/198/431 | other | via report |
+| S134 | HOLLOW VICTORY? BRITAIN'S PUBLIC DEBT AND THE SEVEN | | | https://www.ebhsoc.org/journal/index.php/ebhs/article/download/215/198/431 | other | full text |
 | S135 | The memory of Lord Clive in Britain and beyond: imperial hero and | | | https://www.manchesterhive.com/downloadpdf/9781526111890/9781526111890.00016.xml | book | via report |
 | S136 | The East India Company, 1600-1858 - A Short History With Documents | | | https://www.scribd.com/document/601451017/The-East-India-Company-1600-1858-a-Short-History-With-Documents | other | via report |
 | S137 | Graph of British National Debt - The American Revolution Institute | | | https://www.americanrevolutioninstitute.org/wp-content/uploads/2026/05/Graph-of-British-National-Debt.pdf | other | via report |
@@ -152,11 +152,11 @@ S1-S207 are the report's works-cited list in order (built by script). The report
 | S146 | The Project Gutenberg eBook of The Political History Of England Vol | | | https://www.gutenberg.org/cache/epub/25232/pg25232-images.html | preprint | via report |
 | S147 | 1760s - Wikipedia | | | https://en.wikipedia.org/wiki/1760s | reference | via report |
 | S148 | The Making of the English Working Class / The Ted K Archive | | | https://www.thetedkarchive.com/library/e-p-thompson-the-making-of-the-english-working-class | other | via report |
-| S149 | THE ENCLOSURE OF ENGLISH COMMON LANDS, 1475-1839 | | | https://faculty.econ.ucdavis.edu/faculty/gclark/papers/chrono.pdf | other | via report |
+| S149 | THE ENCLOSURE OF ENGLISH COMMON LANDS, 1475-1839 | | | https://faculty.econ.ucdavis.edu/faculty/gclark/papers/chrono.pdf | other | full text |
 | S150 | Lessons from England's Land Enclosures 1750-1830 - GitHub Pages | | | https://walkerdray.github.io/pdfs/defclosures.pdf | other | via report |
 | S151 | Property Rights and Parliament in Industrializing Britain Daniel | | | https://www.nber.org/system/files/working_papers/w15697/w15697.pdf | preprint | via report |
 | S152 | The Enclosure Act / World History - Lumen Learning | | | https://courses.lumenlearning.com/suny-worldhistory/chapter/25-1-3-the-enclosure-act/ | other | via report |
-| S153 | Enclosure of Rural England Boosted Productivity and Inequality | | | https://www.nber.org/digest/202204/enclosure-rural-england-boosted-productivity-and-inequality | preprint | via report |
+| S153 | Enclosure of Rural England Boosted Productivity and Inequality | | | https://www.nber.org/digest/202204/enclosure-rural-england-boosted-productivity-and-inequality | preprint | full text |
 | S154 | The Club (dining club) - Wikipedia | | | https://en.wikipedia.org/wiki/The_Club_(dining_club) | reference | full text |
 | S155 | (Macmillan History of Literature) Harry Blamires (Auth.) / PDF / Aristotle | | | https://www.scribd.com/document/446893358/Macmillan-History-of-Literature-Harry-Blamires-auth-A-History-of-Literary-Criticism-1991-Macmillan-Education-UK-1-pdf | other | via report |
 | S156 | circulating libraries in eighteenth-century - BACAS | | | https://www.bacas.org.uk/wp-content/uploads/2017/08/MS2-17-22.pdf | other | via report |
@@ -256,3 +256,32 @@ S1-S207 are the report's works-cited list in order (built by script). The report
 | S250 | The Beggar's Opera: first production (student project) | University of Michigan | | https://public.websites.umich.edu/~ece/student_projects/beggars_opera/prod.html | other | full text |
 | S251 | Boswell's Life, 1755 | James Boswell, ed. Jack Lynch | 1791 | https://jacklynch.net/Texts/BLJ/blj55.html | primary document | full text |
 | S252 | Goldsmith to George Colman, January 1773 | Letters of Oliver Goldsmith, Cambridge | 1773 | https://cambridge.org/core/books/letters-of-oliver-goldsmith/to-george-colman-london-january-1773/B00B2E85F4212B9C2162504E1EAB747E | primary document | full text |
+| S253 | DNB vol. 21, p. 92 image: Gay | Dictionary of National Biography | 1890 | https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3ADictionary_of_National_Biography_volume_21.djvu/92 | reference | full text |
+| S254 | DNB vol. 46, p. 124 image: Pope | Dictionary of National Biography | 1896 | https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3ADictionary_of_National_Biography_volume_46.djvu/124 | reference | full text |
+| S255 | DNB vol. 46, p. 125 image: Pope | Dictionary of National Biography | 1896 | https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3ADictionary_of_National_Biography_volume_46.djvu/125 | reference | full text |
+| S256 | DNB vol. 46, p. 126 image: Pope | Dictionary of National Biography | 1896 | https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3ADictionary_of_National_Biography_volume_46.djvu/126 | reference | full text |
+| S257 | DNB vol. 46, p. 127 image: Pope | Dictionary of National Biography | 1896 | https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3ADictionary_of_National_Biography_volume_46.djvu/127 | reference | full text |
+| S258 | DNB vol. 22, p. 97 image: Goldsmith | Dictionary of National Biography | 1890 | https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3ADictionary_of_National_Biography_volume_22.djvu/97 | reference | full text |
+| S259 | DNB vol. 22, p. 98 image: Goldsmith | Dictionary of National Biography | 1890 | https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3ADictionary_of_National_Biography_volume_22.djvu/98 | reference | full text |
+| S260 | DNB vol. 22, p. 99 image: Goldsmith | Dictionary of National Biography | 1890 | https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3ADictionary_of_National_Biography_volume_22.djvu/99 | reference | full text |
+| S261 | DNB vol. 30, p. 42 image: Johnson | Dictionary of National Biography | 1892 | https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3ADictionary_of_National_Biography_volume_30.djvu/42 | reference | full text |
+| S262 | DNB vol. 30, p. 44 image: Johnson | Dictionary of National Biography | 1892 | https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3ADictionary_of_National_Biography_volume_30.djvu/44 | reference | full text |
+| S263 | Johnsonian Miscellanies I, p. 431 image: letter to Richardson, 16 March 1756 | ed. G. B. Hill | 1897 | https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3AJohnsonian_Miscellanies_I.djvu/431 | primary document | full text |
+| S264 | Lives of the Most Eminent English Poets, vol. 4: Pope | Samuel Johnson | 1781 | https://en.wikisource.org/wiki/The_Lives_of_the_Most_Eminent_English_Poets/Volume_4/Pope | primary document | full text (part) |
+| S265 | A Letter to a Young Clergyman | Jonathan Swift | 1720 | https://en.wikisource.org/wiki/The_Works_of_the_Rev._Jonathan_Swift/Volume_5/A_Letter_to_a_Young_Clergyman | primary document | full text |
+| S266 | The South-Sea Project (also printed as The Bubble) | Jonathan Swift | 1721 | https://www.readbookonline.org/readOnLine/38588 | primary document | full text |
+| S267 | Johnson's Quarrel with Swift (blog) |  | 2011 | https://johnsonsquarrelwithswift.blogspot.com/2011 | other | full text (part) |
+| S268 | Reading Experience Database 21504 (Boswell, 1775) | Open University |  | https://www.open.ac.uk/Arts/reading/UK/record_details.php?id=21504 | other | full text |
+| S269 | The English Humourists: Swift | W. M. Thackeray | 1853 | https://en.wikisource.org/wiki/The_English_Humourists_of_the_Eighteenth_Century/Swift | book | full text |
+| S270 | Francis Newbery (publisher) | Wikipedia |  | https://en.wikipedia.org/wiki/Francis_Newbery_(publisher) | reference | full text |
+| S271 | The Journal to Stella | Jonathan Swift | 1710 | https://gutenberg.org/files/4208/4208-h/4208-h.htm | primary document | full text (part) |
+| S272 | Financial costs of the Seven Years' War (same page as S29) | Wikipedia | | https://en.wikipedia.org/wiki/Financial_costs_of_the_Seven_Years%27_War | reference | full text |
+| S273 | Massacre of St George's Fields | Wikipedia | | https://en.wikipedia.org/wiki/Massacre_of_St_George%27s_Fields | reference | full text |
+| S274 | Gordon Riots | Wikipedia | | https://en.wikipedia.org/wiki/Gordon_riots | reference | full text |
+| S275 | Johnson on the Gordon Riots (blog quoting letter of 10 June 1780) | Anecdotal Evidence | 2020 | https://evidenceanecdotal.blogspot.com/2020/06/the-prisons-of-mind-have-been-opened.html | other | full text |
+| S276 | Enclosing the land | UK Parliament, Living Heritage | | https://webtest.parliament.uk/about/living-heritage/transformingsociety/towncountry/landscape/overview/enclosingland | government | full text |
+| S277 | Parliamentary enclosure (article) | M. Turner, Economic History Society | | https://files.ehs.org.uk/wp-content/uploads/2020/07/29061004/Turner3b.pdf | peer-reviewed | full text |
+| S278 | Pasquin (play) | Wikipedia | | https://en.wikipedia.org/wiki/Pasquin_(play) | reference | full text |
+| S279 | Lavinia Fenton | Wikipedia | | https://en.wikipedia.org/wiki/Lavinia_Fenton | reference | full text |
+| S280 | Edmund Curll | Wikipedia | | https://en.wikipedia.org/wiki/Edmund_Curll | reference | full text |
+| S281 | Licensing Act 1737 (same page as S73) | Wikipedia | | https://en.wikipedia.org/wiki/Licensing_Act_1737 | reference | full text |

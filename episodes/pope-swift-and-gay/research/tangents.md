@@ -11,3 +11,9 @@
 - Chesterfield displaying the insulting letter on his table [S223].
 - Johnson doubted Swift wrote A Tale of a Tub [S224].
 - A Lilliput device in Parliament reporting that Johnson inherited from Guthrie [S221].
+
+## Added in the second pass
+- **Polly Peachum eloped.** Lavinia Fenton went from fifteen shillings to running off with the Duke of Bolton within three months of the first night, and later married him [S279].
+- **Pope conned a bookseller into publishing him.** He sent a go-between under a false name to sell Curll his own letters [S255]; he had already slipped Curll an emetic [S280].
+- **Gulliver was also a false-name operation** [S238].
+- **Swift's "proper words in proper places"** is often quoted as praise of him; it is his own line [S265].
