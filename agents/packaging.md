@@ -51,6 +51,14 @@ Inputs in `episodes/<slug>/`: `question.md`, `outline.md`, `script.md`,
   (in quotes). Keep his wording, voice, order and `- ` list lines. Don't
   rephrase, add or drop anything. It is shown under the article; the raw
   `question.md` stays as he wrote it.
+- **Report episodes** (`research/report.md` exists): if Ben sent the report
+  without a question of his own, add `"question_by_ben": false` so the site
+  shows no "question Ben asked". `theme` can be one sentence from the
+  report's opening (there is no outline). The render step adds a credit line
+  (Deep Research, the Claude model that wrote `script.md`, the TTS voice) to
+  the show notes and below the published article; if the script was not
+  written by the latest `writer` row in `costs.json`, set `"script_model"`
+  to the model id that did.
 - `chapters` must match the `## Chapter N: <title>` headings in `script.md`,
   in order and word for word.
 - `read_time_minutes`: words in `article.md` ÷ 230, rounded.

@@ -135,6 +135,15 @@ class EpisodeFolderTests(unittest.TestCase):
         (d / "article.md").write_text("# Report, edited\n")
         self.assertIn("verbatim", "\n".join(episode.check(d)))
 
+    def test_report_mode_needs_no_outline(self):
+        d = self.make_ready()
+        (d / "research" / "report.md").write_text("# Report\n")
+        (d / "article.md").write_text("# Report\n")
+        (d / "outline.md").unlink()
+        self.assertEqual(episode.check(d), [])
+        (d / "research" / "report.md").unlink()
+        self.assertIn("missing outline.md", episode.check(d))
+
     def test_status(self):
         d = episode.new_episode("why-cats-knead", "q", root=self.root)
         st = dict(episode.status(d))

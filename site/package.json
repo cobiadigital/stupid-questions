@@ -1,6 +1,6 @@
 {
   "name": "research-publisher",
-  "version": "0.3.9",
+  "version": "0.3.11",
   "private": true,
   "scripts": {
     "dev": "wrangler dev",

@@ -108,5 +108,6 @@
       "two interlocking keys"
     ],
     "accent": "sepia"
-  }
+  },
+  "script_model": "claude-opus-5-5"
 }

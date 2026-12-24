@@ -127,6 +127,31 @@ class ChunkTests(unittest.TestCase):
             self.assertGreater(audio.duration(out), len(text) / 40)
 
 
+class CreditTests(unittest.TestCase):
+    def test_model_name(self):
+        self.assertEqual(render_cli.model_name("claude-opus-5-5"), "Claude Opus 5.5")
+        self.assertEqual(render_cli.model_name("claude-sonnet-5"), "Claude Sonnet 5")
+
+    def test_credit_only_for_reports(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp) / "ep"
+            (d / "research").mkdir(parents=True)
+            self.assertEqual(render_cli.credit(d, {}), "")
+            (d / "research" / "report.md").write_text("# R\n")
+            costs.CostLog(d).record("writer", "claude-sonnet-5-5", {"input_tokens": 1})
+            with mock.patch.object(tts, "provider", return_value="gemini"), \
+                 mock.patch.object(tts, "gemini_settings",
+                                   return_value={"model": "m-tts", "voice": "Aoede", "style": ""}):
+                c = render_cli.credit(d, {})
+                self.assertIn("Claude Sonnet 5.5 adapted it for listening", c)
+                self.assertIn("Google Gemini TTS (m-tts, voice Aoede)", c)
+                (d / "outline.md").write_text("x")
+                c = render_cli.credit(d, {"script_model": "claude-opus-5-5"})
+                self.assertIn("Claude Opus 5.5 rewrote it as an audio narrative", c)
+            notes = render_cli.show_notes({"show_notes": "N"}, [], c)
+            self.assertTrue(notes.rstrip().endswith(c))
+
+
 class ImagePromptTests(unittest.TestCase):
     def test_prompt_uses_fixed_style_and_episode_subject(self):
         p = image.build_prompt({"subject": "a ball of yarn", "marginal_sketches": ["a paw"], "accent": "teal"})
