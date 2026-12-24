@@ -1,41 +1,41 @@
 {
-  "rendered_at": "2026-12-14T02:25:01Z",
-  "duration_s": 1613.23,
-  "listen_minutes": 27,
+  "rendered_at": "2026-12-24T20:17:27Z",
+  "duration_s": 1581.83,
+  "listen_minutes": 26,
   "chapters": [
     {
       "title": "Introduction",
       "start_s": 0.0
     },
     {
-      "title": "Thank You to Gotye",
-      "start_s": 74.575
+      "title": "Thank you for clearing the sample",
+      "start_s": 76.25
     },
     {
-      "title": "Urgent and Unique",
-      "start_s": 240.746
+      "title": "Urgent and unique",
+      "start_s": 226.755
     },
     {
-      "title": "Release First, Paper Later",
-      "start_s": 477.602
+      "title": "Fifteen points and four hundred dollars",
+      "start_s": 447.396
     },
     {
-      "title": "Get a License or Do Not Sample",
-      "start_s": 757.076
+      "title": "Not approved at this time",
+      "start_s": 672.902
     },
     {
-      "title": "The Half That Was Cleared",
-      "start_s": 1039.913
+      "title": "Solely responsible",
+      "start_s": 904.662
     },
     {
-      "title": "Personal, or Paperwork?",
-      "start_s": 1323.352
+      "title": "Two downbeats and two offbeats",
+      "start_s": 1277.741
     },
     {
       "title": "Outro",
-      "start_s": 1574.828
+      "start_s": 1547.324
     }
   ],
-  "tts_characters_billed": 0,
-  "pronunciation_changes": 17
+  "tts_characters_billed": 25393,
+  "pronunciation_changes": 18
 }
