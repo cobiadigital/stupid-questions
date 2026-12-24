@@ -29,9 +29,16 @@ units and years.
 
 Where a note is ambiguous, check the source itself if you can reach it.
 
-**From a Deep Research report** (`research/report.md` exists): check only
-`script.md`. `article.md` is the report, published verbatim, so don't ask
-for changes to it. If you find the report itself wrong on a point (and
+**From a Deep Research report** (`research/report.md` exists): the script
+is an adaptation of `article.md` by `report-adapter.md`, so check the
+adaptation instead of sections 1 and 2. Compare `script.md` with
+`article.md` section by section. Required changes: any substantive sentence
+dropped, summarized, paraphrased or reordered; any table or chart narrated
+with a wrong, missing or invented number; any added claim, commentary or
+mention of Ben; anything that breaks the brief's format. Where the script
+departs from the article because `research/verification.md` lists an error,
+check it follows the source. `article.md` is published verbatim, so don't
+ask for changes to it. If you find the report itself wrong on a point (and
 `research/verification.md` doesn't already list it), add it there under
 `## Errors in the report` so the producer can tell Ben before publish.
 

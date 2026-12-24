@@ -110,11 +110,9 @@ words a minute. Don't pad. A tight 22 minutes beats a baggy 35.
 
 ## article.md
 
-**From a Deep Research report** (`research/report.md` exists): skip this
-section. `article.md` is the report, published verbatim; do not touch it. The
-script still follows every rule above and is built from the outline and
-notes, not read off the report. Where the notes record that the report got
-something wrong (`research/verification.md`), the script follows the source.
+**From a Deep Research report** (`research/report.md` exists) this brief is
+not used: `report-adapter.md` writes the script from the report, and
+`article.md` is the report, published verbatim.
 
 Otherwise:
 

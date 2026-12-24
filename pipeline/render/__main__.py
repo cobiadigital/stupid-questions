@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -62,12 +63,50 @@ def pending_chars(plan: list[tuple[str, Path]]) -> int:
     return total
 
 
-def show_notes(meta: dict, markers: list[dict]) -> str:
+def model_name(model_id: str) -> str:
+    """claude-opus-5-5 -> Claude Opus 5.5"""
+    m = re.match(r"^claude-([a-z]+)-(\d+)(?:-(\d+))?$", model_id or "")
+    if not m:
+        return model_id
+    return f"Claude {m.group(1).title()} {m.group(2)}" + (f".{m.group(3)}" if m.group(3) else "")
+
+
+def script_model(d: Path, meta: dict) -> str:
+    """The Claude model that wrote script.md: episode.json's script_model, else
+    the latest writer row in costs.json."""
+    if meta.get("script_model"):
+        return meta["script_model"]
+    writers = [r for r in costs.CostLog(d).data["rows"] if r.get("stage") == "writer"]
+    return writers[-1]["model"] if writers else ""
+
+
+def voice_credit() -> str:
+    if tts.provider() == "gemini":
+        g = tts.gemini_settings()
+        return f"Google Gemini TTS ({g['model']}, voice {g['voice']})"
+    return "ElevenLabs"
+
+
+def credit(d: Path, meta: dict) -> str:
+    """How a report episode was made, for the show notes and the article page.
+    Empty for episodes researched from scratch."""
+    if not episode.is_report_mode(d):
+        return ""
+    verb = "rewrote it as an audio narrative" if (d / "outline.md").exists() \
+        else "adapted it for listening"
+    model = model_name(script_model(d, meta)) or "Claude"
+    return (f"This episode began as a Google Gemini Deep Research report. {model} {verb}, "
+            f"and it is narrated by {voice_credit()}.")
+
+
+def show_notes(meta: dict, markers: list[dict], credit_line: str = "") -> str:
     lines = [meta.get("show_notes", "").strip(), "", "**Chapters**", ""]
     descs = {c["title"]: c.get("description", "") for c in meta.get("chapters", [])}
     for m in markers:
         d = descs.get(m["title"])
         lines.append(f"- {hms(m['start_s'])} {m['title']}" + (f": {d}" if d else ""))
+    if credit_line:
+        lines += ["", credit_line]
     return "\n".join(lines).strip() + "\n"
 
 
@@ -115,7 +154,7 @@ def render(d: Path, *, redo_image: bool = False, skip_image: bool = False) -> di
     markers = audio.assemble(plan[0][1], chapters, plan[-1][1], final, audio_dir / "work")
     seconds = audio.duration(final)
 
-    notes = show_notes(meta, markers)
+    notes = show_notes(meta, markers, credit(d, meta))
     (d / "audio" / "show_notes.md").write_text(notes, encoding="utf-8")
 
     info = {
@@ -136,9 +175,17 @@ def publish(d: Path, info: dict, feed: str, publish_date: str | None) -> str:
     meta = json.loads((d / "episode.json").read_text(encoding="utf-8"))
     slug = meta["slug"]
     site_url = os.environ.get("SITE_URL", DEFAULT_SITE_URL).rstrip("/")
+    # The repo's article.md stays the report verbatim; the published copy
+    # carries the credit below a rule, visibly apart from the report.
+    credit_line = credit(d, meta)
+    article = d / "article.md"
+    if credit_line:
+        article = d / "audio" / "article_published.md"
+        article.write_text((d / "article.md").read_text(encoding="utf-8").rstrip()
+                           + f"\n\n---\n\n*{credit_line}*\n", encoding="utf-8")
     files = {
         "audio": d / "audio" / f"{slug}.mp3",
-        "article": d / "article.md",
+        "article": article,
         "show_notes": d / "audio" / "show_notes.md",
         "episode": d / "episode.json",
     }
@@ -149,10 +196,17 @@ def publish(d: Path, info: dict, feed: str, publish_date: str | None) -> str:
     pub.upload(files, slug)
 
     # The copy-edited question from packaging; Ben's raw words as a fallback.
+    # A report Ben sent without a question has question_by_ben false: the site
+    # then shows no "question Ben asked".
     question = (meta.get("question_display") or "").strip() or \
         (d / "question.md").read_text(encoding="utf-8").strip()
+    if meta.get("question_by_ben") is False:
+        question = ""
     date = publish_date or datetime.now(timezone.utc).strftime("%Y-%m-%d")
     row = pub.article_row(meta, question, date, feed, info["listen_minutes"], site_url)
+    if credit_line:
+        row["description_long"] = "\n\n".join(
+            p for p in ((meta.get("description_long") or "").strip(), credit_line) if p)
     if not cover.exists():
         row["thumbnail_url"] = None
     print("publish: writing D1", flush=True)
